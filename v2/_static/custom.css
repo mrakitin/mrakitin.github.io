@@ -68,12 +68,39 @@
     }
 }
 
-/* Gallery affiliation logos */
-.affil-logo {
-    height: 60px;
+/* Sphinx: gallery cards. MkDocs Material styles `.grid.cards` itself; in
+   Sphinx the same markup is a plain list, so items run together. Render each
+   list item as a bordered card in a responsive grid. */
+.bd-article .grid.cards > ul {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr));
+    gap: 1rem;
+    padding: 0;
+    margin: 1rem 0 2rem;
+}
+.bd-article .grid.cards > ul > li {
+    margin: 0;
+    padding: 1rem;
+    border: 1px solid var(--pst-color-border, #ddd);
+    border-radius: 0.5rem;
+    background: var(--pst-color-surface, transparent);
+}
+.bd-article .grid.cards > ul > li > :last-child {
+    margin-bottom: 0;
+}
+.bd-article .grid.cards hr {
+    margin: 0.75rem 0;
+}
+
+/* Gallery card logos — small and centered */
+.card-logo {
+    max-height: 140px;
+    max-width: 100%;
     width: auto;
+    height: auto;
     display: block;
-    margin: 0 auto 0.5rem;
+    margin: 1rem auto 0.5rem;
 }
 
 /* Gallery card images — fill card width */
