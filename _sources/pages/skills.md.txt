@@ -34,6 +34,10 @@ Linux (CentOS, SuSE, RedHat, Fedora, Ubuntu,
 Debian, Raspbian, *etc.*), Mac OS X, AIX, Solaris, HP-UX, Windows, DOS,
 z/OS
 
+**DevOps, CI/CD**
+Ansible, GitHub Actions, conda/conda-forge,
+conda-pack, pixi
+
 **Virtualization**
 Docker, Vagrant, VirtualBox, VMware
 

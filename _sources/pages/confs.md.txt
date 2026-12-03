@@ -65,7 +65,7 @@ Deutsches Elektronen-Synchrotron (DESY), Hamburg, Germany
 *Bridging Simulation and Reality: EPICS controls for xrt
 Beamline Digital Twins* (lightning talk, co-author; presented by R. Chernikov)
 [🔗](https://indico.stfc.ac.uk/event/1233/contributions/8408/)
-[https://indico.stfc.ac.uk/event/1233/contributions/8408/attachments/2775/4914/chernikov_xrt-epics-blop-2025.pptx](https://indico.stfc.ac.uk/event/1233/contributions/8408/attachments/2775/4914/chernikov_xrt-epics-blop-2025.pptx),
+[📊](https://indico.stfc.ac.uk/event/1233/contributions/8408/attachments/2775/4914/chernikov_xrt-epics-blop-2025.pptx),
 EPICS Collaboration Meeting (April 7–11, 2025),
 ISIS Neutron and Muon Source, Didcot, UK
 

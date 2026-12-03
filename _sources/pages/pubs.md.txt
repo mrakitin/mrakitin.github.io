@@ -104,9 +104,9 @@
 
 ## 2018
 
-**22.** <u>M. S. Rakitin</u>, P. Moeller, R. Nagler, B. Nash, D. L. Bruhwiler, D. Smalyuk, M. Zhernenkov, O. Chubar. ": an open-source cloud-based software interface for X-ray source and optics simulations." *Journal of Synchrotron Radiation*, 1877–1892 (2018). [DOI: 10.1107/S1600577518010986](https://doi.org/10.1107/S1600577518010986)
+**22.** <u>M. S. Rakitin</u>, P. Moeller, R. Nagler, B. Nash, D. L. Bruhwiler, D. Smalyuk, M. Zhernenkov, O. Chubar. "*Sirepo*: an open-source cloud-based software interface for X-ray source and optics simulations." *Journal of Synchrotron Radiation*, 1877–1892 (2018). [DOI: 10.1107/S1600577518010986](https://doi.org/10.1107/S1600577518010986)
 
-**21.** A. Blednykh, B. Bacha, G. Bassi, W. Cheng, O. Chubar, A. Derbenev, R. Lindberg, <u>M. Rakitin</u>, V. Smaluk, M. Zhernenkov, Y. K. Chen-Wiegart, L. Wiegart. "New aspects of longitudinal instabilities in electron storage rings (DOE Science Highlight)." *Scientific Reports*, 11918 (2018). [DOI: 10.1038/s41598-018-30306-y](https://doi.org/10.1038/s41598-018-30306-y)
+**21.** A. Blednykh, B. Bacha, G. Bassi, W. Cheng, O. Chubar, A. Derbenev, R. Lindberg, <u>M. Rakitin</u>, V. Smaluk, M. Zhernenkov, Y. K. Chen-Wiegart, L. Wiegart. "New aspects of longitudinal instabilities in electron storage rings *(DOE Science Highlight)*." *Scientific Reports*, 11918 (2018). [DOI: 10.1038/s41598-018-30306-y](https://doi.org/10.1038/s41598-018-30306-y)
 
 **20.** O. Chubar, C. Kitegi, Y. K. Chen-Wiegart, D. Hidas, Y. Hidaka, T. Tanabe, G. Williams, J. Thieme, T. Caswell, <u>M. Rakitin</u>, L. Wiegart, A. Fluerasu, L. Yang, S. Chodankar, M. Zhernenkov. "Spectrum-Based Alignment of In-Vacuum Undulators in a Low-Emittance Storage Ring." *Synchrotron Radiation News*, 4–8 (2018). [DOI: 10.1080/08940886.2018.1460173](https://doi.org/10.1080/08940886.2018.1460173)
 
@@ -114,11 +114,11 @@
 
 ## 2017
 
-**18.** <u>M. S. Rakitin</u>, O. Chubar, P. Moeller, R. Nagler, D. L. Bruhwiler. "Sirepo: a web-based interface for physical optics simulations - its deployment and use at NSLS-II (invited paper)." *Proc. SPIE, Advances in Computational Methods for X-Ray Optics IV (23 August 2017)*, 103880R (2017). [DOI: 10.1117/12.2274031](https://doi.org/10.1117/12.2274031)
+**18.** <u>M. S. Rakitin</u>, O. Chubar, P. Moeller, R. Nagler, D. L. Bruhwiler. "Sirepo: a web-based interface for physical optics simulations - its deployment and use at NSLS-II **(invited paper)**." *Proc. SPIE, Advances in Computational Methods for X-Ray Optics IV (23 August 2017)*, 103880R (2017). [DOI: 10.1117/12.2274031](https://doi.org/10.1117/12.2274031)
 
 **17.** O. Chubar, <u>M. Rakitin</u>, Y. Chen-Wiegart, A. Fluerasu, L. Wiegart. "Simulation of experiments with partially coherent x-rays using Synchrotron Radiation Workshop." *Proc. SPIE, Advances in Computational Methods for X-Ray Optics IV (23 August 2017)*, 1038811 (2017). [DOI: 10.1117/12.2274481](https://doi.org/10.1117/12.2274481)
 
-**16.** O. Chubar, <u>M. Rakitin</u>, Y. Chen-Wiegart, Y. S. Chu, A. Fluerasu, D. Hidas, L. Wiegart. "Main functions, recent updates, and applications of Synchrotron Radiation Workshop code (invited paper)." *Proc. SPIE, Advances in Computational Methods for X-Ray Optics IV (23 August 2017)*, 1038805 (2017). [DOI: 10.1117/12.2274285](https://doi.org/10.1117/12.2274285)
+**16.** O. Chubar, <u>M. Rakitin</u>, Y. Chen-Wiegart, Y. S. Chu, A. Fluerasu, D. Hidas, L. Wiegart. "Main functions, recent updates, and applications of Synchrotron Radiation Workshop code **(invited paper)**." *Proc. SPIE, Advances in Computational Methods for X-Ray Optics IV (23 August 2017)*, 1038805 (2017). [DOI: 10.1117/12.2274285](https://doi.org/10.1117/12.2274285)
 
 **15.** L. Wiegart, <u>M. Rakitin</u>, A. Fluerasu, O. Chubar. "X-ray optical simulations supporting advanced commissioning of the coherent hard x-ray beamline at NSLS-II." *Proc. SPIE, Advances in Computational Methods for X-Ray Optics IV (23 August 2017)*, 103880N (2017). [DOI: 10.1117/12.2274403](https://doi.org/10.1117/12.2274403)
 
@@ -134,7 +134,7 @@
 
 **10.** D. A. Mirzaev, A. A. Mirzoev, <u>M. S. Rakitin</u>. "Alloying Effects on Thermodynamic Characteristics of Hydrogen in BCC Iron." *Bulletin of the South Ural State University, Ser. Metallurgy*, 40–53 (2016). [DOI: 10.14529/met160405](https://doi.org/10.14529/met160405)
 
-**9.** Y. H. R. Chang, T. L. Yoon, T. L. Lim, <u>M. Rakitin</u>. "Thorough investigations of the structural and electronic properties of Al<sub>x</sub>In<sub>1-x</sub>N ternary compound via initio computations." *Journal of Alloys and Compounds*, 338–344 (2016). [DOI: 10.1016/j.jallcom.2016.04.281](https://doi.org/10.1016/j.jallcom.2016.04.281)
+**9.** Y. H. R. Chang, T. L. Yoon, T. L. Lim, <u>M. Rakitin</u>. "Thorough investigations of the structural and electronic properties of Al<sub>x</sub>In<sub>1-x</sub>N ternary compound via *ab initio* computations." *Journal of Alloys and Compounds*, 338–344 (2016). [DOI: 10.1016/j.jallcom.2016.04.281](https://doi.org/10.1016/j.jallcom.2016.04.281)
 
 **8.** M. M. Davari Esfahani, Z. Wang, A. R. Oganov, H. Dong, Q. Zhu, S. Wang, <u>M. S. Rakitin</u>, X. Zhou. "Superconductivity of novel tin hydrides (Sn<sub>n</sub>H<sub>m</sub>) under pressure." *Scientific Reports*, 22873 (2016). [DOI: 10.1038/srep22873](https://doi.org/10.1038/srep22873)
 
@@ -148,11 +148,11 @@
 
 ## 2012
 
-**5.** D. A. Mirzaev, A. A. Mirzoev, K. Y. Okishev, <u>M. S. Rakitin</u>. "Theory of hydrogen solubility in binary iron alloys based on initio calculation results." *Molecular Physics*, 1299–1304 (2012). [DOI: 10.1080/00268976.2011.645895](https://doi.org/10.1080/00268976.2011.645895)
+**5.** D. A. Mirzaev, A. A. Mirzoev, K. Y. Okishev, <u>M. S. Rakitin</u>. "Theory of hydrogen solubility in binary iron alloys based on *ab initio* calculation results." *Molecular Physics*, 1299–1304 (2012). [DOI: 10.1080/00268976.2011.645895](https://doi.org/10.1080/00268976.2011.645895)
 
 ## 2011
 
-**4.** A. V. Ursaeva, <u>M. S. Rakitin</u>, G. E. Ruzanova, A. A. Mirzoev. "initio study of hydrogen interaction with point defects in bcc iron." *Bulletin of the South Ural State University: Math., Mech. and Phys.*, 114–119 (2011). [Link](https://vestnik.susu.ru/mmph/issue/viewFile/46/22#page=114)
+**4.** A. V. Ursaeva, <u>M. S. Rakitin</u>, G. E. Ruzanova, A. A. Mirzoev. "*Ab initio* study of hydrogen interaction with point defects in bcc iron." *Bulletin of the South Ural State University: Math., Mech. and Phys.*, 114–119 (2011). [Link](https://vestnik.susu.ru/mmph/issue/viewFile/46/22#page=114)
 
 **3.** A. A. Mirzoev, D. A. Mirzaev, <u>M. S. Rakitin</u>. "Impurities influence on dissolution of hydrogen in bcc iron." *Bulletin of the South Ural State University: Math., Mech. and Phys.*, 77–83 (2011). [Link](https://vestnik.susu.ru/mmph/issue/viewFile/46/22#page=77)
 
