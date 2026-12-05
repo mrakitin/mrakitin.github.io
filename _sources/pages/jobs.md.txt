@@ -54,7 +54,7 @@ Upton, NY ([https://www.bnl.gov](https://www.bnl.gov), [DSSI](https://www.bnl.go
 
 ### Funded Projects (PI roles)
 
-- **LDRD Type B “Simulation-aided Instrument Optimization Using Artificial Intelligence and Machine Learning Methods”** (LDRD #22-031, FY2022–FY2024, Oct. 2021–Sep. 2023) — PI: M. Rakitin, co-PIs: Y. Du, M. Fedurin. BNL Laboratory-Directed Research and Development project, [https://www.osti.gov/biblio/1972474](https://www.osti.gov/biblio/1972474).
+- **LDRD Type B “Simulation-aided Instrument Optimization Using Artificial Intelligence and Machine Learning Methods”** (LDRD #22-031, FY2022–FY2023, Oct. 2021–Sep. 2023) — PI: M. Rakitin, co-PIs: Y. Du, M. Fedurin. BNL Laboratory-Directed Research and Development project, [https://www.osti.gov/biblio/1972474](https://www.osti.gov/biblio/1972474).
 
 - **DOE SBIR “X-ray Beamline Control with an Online Model for Automated Tuning and Reconfiguration”** (Award No. DE-SC0020593, 2020–2023) — PI at BNL (subcontract). Lead organization: RadiaSoft, LLC (PI: B. Nash).
 
