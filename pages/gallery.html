@@ -55,7 +55,7 @@
   <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
   <meta name="docsearch:version" content="" />
-    <meta name="docbuild:last-update" content="December 5, 2026 at 00:49 EST"/>
+    <meta name="docbuild:last-update" content="December 5, 2026 at 01:44 EST"/>
   
     
     <script src="../_static/searchtools.js"></script>
@@ -525,6 +525,12 @@
 <p>A laptop webcam wrapped as an Ophyd device via OpenCV, with frames saved to files and registered in Databroker, then collected with a Bluesky <code>count</code> plan. Live demo at the Berlin 2019 tutorial workshop; shown is one of the captured frames.</p>
 <p><span class="cv-date">2019</span></p>
 </li>
+<li><p><video class="card-image" src="https://mrakitin.github.io/_static/gallery/basler-ophyd-napari.mp4" poster="https://mrakitin.github.io/_static/gallery/basler-ophyd-napari.jpg" aria-label="Basler Camera Integration with Ophyd and Bluesky" autoplay muted loop playsinline controls></video></p>
+<hr>
+<p><strong><a class="reference external" href="https://github.com/BNL-ATF/ophyd-basler">Basler Camera Integration with Ophyd and Bluesky</a></strong></p>
+<p>An open-source (BSD-3-Clause) Ophyd integration for Basler cameras using the Pylon API, developed at BNL and <a class="reference external" href="https://pypi.org/project/ophyd-basler/">available on PyPI</a>, run under the Bluesky RunEngine. In the recording, <code>RE(bp.count([emulated_basler_camera], num=1000))</code> replays a series of images of a bouncing Gaussian beam through the Pylon emulation; an image callback streams every frame into a napari viewer while a live plot shows the per-frame mean intensity (<code>basler_cam_mean</code>) against time, one trace per scan.</p>
+<p><span class="cv-date">2023</span></p>
+</li>
 <li><p><img alt="Timepix4/TEMPUS Integration with Ophyd" class="card-image" src="../_images/tempus-hardware.jpg" /></p>
 <hr>
 <p><strong><a class="reference external" href="https://github.com/NSLS2/timepix4-http-servers">Timepix4/TEMPUS Integration with Ophyd</a></strong></p>
@@ -778,7 +784,7 @@
     <div class="footer-items__end">
       
         <div class="footer-item"><p class="last-updated">
-  Last updated on December 5, 2026 at 00:49 EST.
+  Last updated on December 5, 2026 at 01:44 EST.
 </p></div>
       
     </div>

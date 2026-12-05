@@ -32,6 +32,16 @@
 
     <span class="cv-date">2019</span>
 
+-   <video class="card-image" src="https://mrakitin.github.io/_static/gallery/basler-ophyd-napari.mp4" poster="https://mrakitin.github.io/_static/gallery/basler-ophyd-napari.jpg" aria-label="Basler Camera Integration with Ophyd and Bluesky" autoplay muted loop playsinline controls></video>
+
+    <hr>
+
+    **[Basler Camera Integration with Ophyd and Bluesky](https://github.com/BNL-ATF/ophyd-basler)**
+
+    An open-source (BSD-3-Clause) Ophyd integration for Basler cameras using the Pylon API, developed at BNL and [available on PyPI](https://pypi.org/project/ophyd-basler/), run under the Bluesky RunEngine. In the recording, <code>RE(bp.count([emulated_basler_camera], num=1000))</code> replays a series of images of a bouncing Gaussian beam through the Pylon emulation; an image callback streams every frame into a napari viewer while a live plot shows the per-frame mean intensity (<code>basler_cam_mean</code>) against time, one trace per scan.
+
+    <span class="cv-date">2023</span>
+
 -   ![Timepix4/TEMPUS Integration with Ophyd](../_static/gallery/tempus-hardware.jpg){ .card-image }
 
     <hr>
