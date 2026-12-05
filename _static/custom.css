@@ -284,3 +284,22 @@
     .news-preview-card > a { flex-direction: column; }
     .news-preview-thumb { width: 100%; height: 180px; min-width: unset; }
 }
+
+/* ── Awards page: certificate thumbnails (click opens the PDF) ─────────────── */
+.cert-thumb {
+    display: inline-block;
+    margin: 0.25rem 0 0.75rem;
+}
+.cert-thumb img {
+    width: 240px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15);
+    transition: box-shadow 0.15s ease;
+}
+.cert-thumb:hover img {
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.3);
+}

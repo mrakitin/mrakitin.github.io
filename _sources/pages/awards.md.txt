@@ -13,6 +13,8 @@
 Spotlight Award in recognition of exceptional job performance
 (Brookhaven National Lab, Upton, NY). [certificate](https://mrakitin.github.io/_static/certs/2024-09-Spotlight-Award.pdf)
 
+<a class="cert-thumb" href="../_static/certs/2024-09-Spotlight-Award.pdf"><img src="../_static/cert_thumbs/2024-09-Spotlight-Award.jpg" alt="Certificate (opens PDF)" loading="lazy"></a>
+
 
 ## 2022
 
@@ -31,13 +33,19 @@ U.S. Department of Energy National Virtual Biotechnology Laboratory Project
 “Molecular Design and Analysis to Inform Therapeutics Related to COVID-19”
 (part of the DOE COVID-19 Pandemic Response in 2020). [certificate](https://mrakitin.github.io/_static/certs/2021-02-03-DOE-NVBL-certificate.pdf)
 
+<a class="cert-thumb" href="../_static/certs/2021-02-03-DOE-NVBL-certificate.pdf"><img src="../_static/cert_thumbs/2021-02-03-DOE-NVBL-certificate.jpg" alt="Certificate (opens PDF)" loading="lazy"></a>
+
 **<span class="cv-date">Jan 2021</span>**
 Certificate of Completion of the course “Scientific & Numeric
 Computing with Python” (James Powell, DUTC). [certificate](https://mrakitin.github.io/_static/certs/2021-01-19..21-DUTC-Numeric-computing.pdf)
 
+<a class="cert-thumb" href="../_static/certs/2021-01-19..21-DUTC-Numeric-computing.pdf"><img src="../_static/cert_thumbs/2021-01-19..21-DUTC-Numeric-computing.jpg" alt="Certificate (opens PDF)" loading="lazy"></a>
+
 **<span class="cv-date">Jan 2021</span>**
 Certificate of Completion of the course “Expert Level Python”
 (James Powell, DUTC). [certificate](https://mrakitin.github.io/_static/certs/2021-01-25..28-DUTC-Expert-Python.pdf)
+
+<a class="cert-thumb" href="../_static/certs/2021-01-25..28-DUTC-Expert-Python.pdf"><img src="../_static/cert_thumbs/2021-01-25..28-DUTC-Expert-Python.jpg" alt="Certificate (opens PDF)" loading="lazy"></a>
 
 
 ## 2020
@@ -52,6 +60,8 @@ Spotlight Award in recognition of exceptional job performance
 **<span class="cv-date">2018</span>**
 Spotlight Award in recognition of exceptional job performance
 (Brookhaven National Lab, Upton, NY). [certificate](https://mrakitin.github.io/_static/certs/2018-05-Spotlight-Award.pdf)
+
+<a class="cert-thumb" href="../_static/certs/2018-05-Spotlight-Award.pdf"><img src="../_static/cert_thumbs/2018-05-Spotlight-Award.jpg" alt="Certificate (opens PDF)" loading="lazy"></a>
 
 
 ## 2012
