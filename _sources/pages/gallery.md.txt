@@ -186,6 +186,16 @@
 
     <span class="cv-date">Oct 2013 – Dec 2015</span>
 
+-   ![Protein Secondary-Structure Prediction with USPEX and Tinker](../_static/gallery/uspex-tinker-heredity.png){ .card-image }
+
+    <hr>
+
+    **Protein Secondary-Structure Prediction with USPEX and Tinker**
+
+    An interface between the [USPEX](https://uspex-team.org/en/uspex) evolutionary structure-prediction code and the [Tinker](https://dasher.wustl.edu/tinker/) molecular modeling package, used to predict the secondary structure of polypeptides from sequence by global energy minimization (CHARMM22 force field, implicit solvent). USPEX variation operators (random, heredity, swap, secondary switch, shift borders) evolve populations of conformations. Work done as a postdoc in the Oganov lab, Stony Brook University.
+
+    <span class="cv-date">2014</span>
+
 -   ![Stokes Random-Cell Generator API](../_static/gallery/USPEX-api.png){ .card-image }
 
     <hr>
