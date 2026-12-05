@@ -39,12 +39,14 @@ html_theme = "pydata_sphinx_theme"
 html_theme_options = {
     "github_url":        "https://github.com/mrakitin",
     "navbar_end":        ["theme-switcher", "navbar-icon-links"],
+    # Icon-only search (Ctrl/Cmd+K still works) so all nav links fit on one row.
+    "navbar_persistent": ["search-button"],
     "secondary_sidebar_items": ["sidebar-pdf", "page-toc"],
     "footer_start":      ["copyright"],
     "footer_end":        ["last-updated"],
     "show_toc_level":    2,
     "navigation_depth":  2,
-    "header_links_before_dropdown": 6,
+    "header_links_before_dropdown": 8,
     "logo": {
         "text": "Max Rakitin",
         "image_light": "_static/profile.jpg",
@@ -56,6 +58,11 @@ html_theme_options = {
         ' — powered by MkDocs Material theme.'
     ),
 }
+
+# Drop the primary (left) sidebar: every page is top-level and already in the
+# navbar, so "Section Navigation" was always empty. The navbar links still show
+# in the mobile drawer.
+html_sidebars = {"**": []}
 
 html_title  = "Max Rakitin — CV"
 html_short_title = "CV"
