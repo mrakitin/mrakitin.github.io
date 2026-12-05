@@ -23,7 +23,7 @@
 
 ## Data Acquisition & Beamline Automation
 
-<nav class="proj-index" aria-label="Data Acquisition &amp; Beamline Automation"><a href="#bluesky-ecosystem">Bluesky Ecosystem</a> <a href="#ophyd-integrations-with-other-systems">Ophyd Integrations with Other Systems</a> <a href="#laptop-webcam-as-an-ophyd-device">Laptop Webcam as an Ophyd Device</a> <a href="#basler-camera-integration-with-ophyd-and-bluesky">Basler Camera Integration with Ophyd and Bluesky</a> <a href="#timepix4-tempus-integration-with-ophyd">Timepix4/TEMPUS Integration with Ophyd</a> <a href="#python-epics-iocs-caproto">Python EPICS IOCs (caproto)</a> <a href="#bluesky-queue-server">Bluesky Queue Server</a> <a href="#mcp-servers-for-bluesky-queue-server-and-tiled">MCP Servers for Bluesky Queue Server and Tiled</a> <a href="#flyscanning">Flyscanning</a></nav>
+<nav class="proj-index" aria-label="Data Acquisition &amp; Beamline Automation"><a href="#bluesky-ecosystem">Bluesky Ecosystem</a> <a href="#ophyd-integrations">Ophyd Integrations</a> <a href="#laptop-webcam-as-an-ophyd-device">Laptop Webcam as an Ophyd Device</a> <a href="#basler-camera-integration-with-ophyd-and-bluesky">Basler Camera Integration with Ophyd and Bluesky</a> <a href="#timepix4-tempus-integration-with-ophyd">Timepix4/TEMPUS Integration with Ophyd</a> <a href="#python-epics-iocs-caproto">Python EPICS IOCs (caproto)</a> <a href="#bluesky-queue-server">Bluesky Queue Server</a> <a href="#mcp-servers-for-bluesky-queue-server-and-tiled">MCP Servers for Bluesky Queue Server and Tiled</a> <a href="#flyscanning">Flyscanning</a></nav>
 
 <div class="proj-grid">
 <article class="proj-card" id="bluesky-ecosystem">
@@ -33,9 +33,9 @@
 <details class="proj-more"><summary>More</summary><p>Architecture overview of the Bluesky experiment orchestration ecosystem: the bluesky Run Engine, the ophyd hardware abstraction layer, streaming of "documents" to visualization, processing, and storage, and Tiled for access to saved data. Member of the Bluesky <a href="https://github.com/bluesky/governance/blob/main/TECHNICAL-STEERING-COMMITTEE.md">Technical Steering Committee</a>. See <a href="https://blueskyproject.io">blueskyproject.io</a> and <a href="https://doi.org/10.1080/08940886.2019.1608121">Allan et al., Synchrotron Radiat. News <strong>32</strong>, 19 (2019)</a>.</p></details>
 <p class="proj-years">2017 – present</p>
 </article>
-<article class="proj-card" id="ophyd-integrations-with-other-systems">
-<p class="proj-title"><a href="https://blueskyproject.io/ophyd/">Ophyd Integrations with Other Systems</a></p>
-<div class="proj-media"><img src="../_static/gallery/ophyd-integrations.png" alt="Ophyd Integrations with Other Systems" loading="lazy"></div>
+<article class="proj-card" id="ophyd-integrations">
+<p class="proj-title"><a href="https://blueskyproject.io/ophyd/">Ophyd Integrations</a></p>
+<div class="proj-media"><img src="../_static/gallery/ophyd-integrations.png" alt="Ophyd Integrations" loading="lazy"></div>
 <p class="proj-summary">Ophyd integrations connecting Bluesky to EPICS and non-EPICS systems: Vista, Sirepo, Basler cameras, OpenCV streams, and a webcam.</p>
 <details class="proj-more"><summary>More</summary><p>Ophyd as the device-abstraction layer connecting Bluesky to EPICS and non-EPICS systems. I developed the integrations with EPICS (ophyd), Vista (atfdb), Sirepo (Sirepo-Bluesky), Basler cameras via pypylon (Ophyd-Basler), OpenCV video streams (VideoStream), and a <a href="https://github.com/mrakitin/Berlin-2019-tutorials-workshop/blob/master/demo/LaptopCam.ipynb">laptop webcam</a> (OpenCV-based demo from the Berlin 2019 tutorial workshop); Tango support comes via ophyd-async.</p></details>
 <p class="proj-years">2017 – present</p>
