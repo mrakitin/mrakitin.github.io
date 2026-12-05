@@ -77,10 +77,10 @@
 </article>
 <article class="proj-card" id="flyscanning">
 <p class="proj-title">Flyscanning</p>
-<div class="proj-media proj-media--empty" aria-hidden="true"></div>
-<p class="proj-summary">Flyscanning at NSLS-II: SRX with the undulator and monochromator in sync, and ISS/QAS for in situ and operando X-ray absorption spectroscopy.</p>
-<details class="proj-more"><summary>More</summary><p><strong>SRX:</strong> flyscanning at the NSLS-II SRX beamline with real-time synchronization of the insertion device and the monochromator. See <a href="https://doi.org/10.1016/j.nima.2022.166505">Hidas et al., Nucl. Instrum. Methods Phys. Res. A <strong>1031</strong>, 166505 (2022)</a>.<br><br><strong>ISS/QAS:</strong> flyscanning for in situ and operando X-ray absorption spectroscopy at the NSLS-II ISS and QAS beamlines. See <a href="https://doi.org/10.1107/S160057752200460X">Leshchev et al., J. Synchrotron Rad. <strong>29</strong>, 1095 (2022)</a>.</p></details>
-<p class="proj-years">2019 – 2022</p>
+<div class="proj-media"><img src="../_static/gallery/flyscanning-pandabox.jpg" alt="Flyscanning" loading="lazy"></div>
+<p class="proj-summary">Flyscanning at NSLS-II beamlines: SRX, ISS/QAS, and HEX, where a standardized ophyd-async and PandABox stack went into production in 2024.</p>
+<details class="proj-more"><summary>More</summary><p><strong>SRX:</strong> flyscanning at the NSLS-II SRX beamline with real-time synchronization of the insertion device and the monochromator. See <a href="https://doi.org/10.1016/j.nima.2022.166505">Hidas et al., Nucl. Instrum. Methods Phys. Res. A <strong>1031</strong>, 166505 (2022)</a>.<br><br><strong>ISS/QAS:</strong> flyscanning for in situ and operando X-ray absorption spectroscopy at the NSLS-II ISS and QAS beamlines. See <a href="https://doi.org/10.1107/S160057752200460X">Leshchev et al., J. Synchrotron Rad. <strong>29</strong>, 1095 (2022)</a>.<br><br><strong>HEX:</strong> a full-stack, standardized flyscanning solution for beamlines. I contributed to <a href="https://github.com/bluesky/ophyd-async">ophyd-async</a> (flyscanning integrations with areaDetector and the <a href="https://pandablocks.github.io/">PandABox</a>), to the core <a href="https://github.com/bluesky/bluesky">bluesky</a> codebase to simplify fast scanning, and to the integration and production rollout at the NSLS-II HEX beamline (2024). Shown: PandABox units on the test bench.</p></details>
+<p class="proj-years">2019 – 2024</p>
 </article>
 </div>
 
