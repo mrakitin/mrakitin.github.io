@@ -54,11 +54,11 @@ Brookhaven National Laboratory, Upton, NY
 
 pages/about
 pages/gallery
+pages/awards
 pages/jobs
 pages/edu
 pages/pubs
 pages/confs
-pages/awards
 pages/skills
 pages/langs
 pages/refs
