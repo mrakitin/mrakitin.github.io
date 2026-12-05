@@ -303,3 +303,31 @@
 .cert-thumb:hover img {
     box-shadow: 0 3px 12px rgba(0, 0, 0, 0.3);
 }
+
+/* ── Awards page: per-award anchors (#award-YYYY-MM); highlight the target ─── */
+.award-anchor {
+    scroll-margin-top: 5rem;
+}
+.award-anchor:target + strong .cv-date {
+    background: rgba(255, 214, 0, 0.45);
+    border-radius: 3px;
+    padding: 0 0.2em;
+}
+
+/* ── Awards page: news/citation snippets under an award (click opens source) ─ */
+.award-snippet {
+    display: inline-block;
+    max-width: 640px;
+    margin: 0.25rem 0 0.75rem;
+}
+.award-snippet img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15);
+}
+.award-snippet:hover img {
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.3);
+}

@@ -9,64 +9,66 @@
 
 ## 2024
 
-**<span class="cv-date">Sep 2024</span>**
+<a class="award-anchor" id="award-2024-09"></a>**<span class="cv-date">Sep 2024</span>**
 Spotlight Award in recognition of exceptional job performance
-(Brookhaven National Lab, Upton, NY). [certificate](https://mrakitin.github.io/_static/certs/2024-09-Spotlight-Award.pdf)
+(Brookhaven National Lab, Upton, NY).
 
 <a class="cert-thumb" href="../_static/certs/2024-09-Spotlight-Award.pdf"><img src="../_static/cert_thumbs/2024-09-Spotlight-Award.jpg" alt="Certificate (opens PDF)" loading="lazy"></a>
 
 
 ## 2022
 
-**<span class="cv-date">Nov 2022</span>**
+<a class="award-anchor" id="award-2022-11"></a>**<span class="cv-date">Nov 2022</span>**
 Engineering Award for distinguished contributions to
 Brookhaven National Laboratory's engineering objectives (a member of a team)
 — one of Brookhaven Lab's pinnacle awards (Brookhaven National Lab, Upton,
 NY). [news article](https://www.bnl.gov/newsroom/news.php?a=221590)
 
+<a class="award-snippet" href="https://www.bnl.gov/newsroom/news.php?a=221590"><img src="../_static/award_images/2022-11-Engineering-Award-BNL-news.png" alt="BNL Newsroom: the Bluesky team's 2022 Engineering Award citation" loading="lazy"></a>
+
 
 ## 2021
 
-**<span class="cv-date">Feb 2021</span>**
+<a class="award-anchor" id="award-2021-02"></a>**<span class="cv-date">Feb 2021</span>**
 Certificate of Recognition for scientific contribution to the
 U.S. Department of Energy National Virtual Biotechnology Laboratory Project
 “Molecular Design and Analysis to Inform Therapeutics Related to COVID-19”
-(part of the DOE COVID-19 Pandemic Response in 2020). [certificate](https://mrakitin.github.io/_static/certs/2021-02-03-DOE-NVBL-certificate.pdf)
+(part of the DOE COVID-19 Pandemic Response in 2020).
 
 <a class="cert-thumb" href="../_static/certs/2021-02-03-DOE-NVBL-certificate.pdf"><img src="../_static/cert_thumbs/2021-02-03-DOE-NVBL-certificate.jpg" alt="Certificate (opens PDF)" loading="lazy"></a>
 
-**<span class="cv-date">Jan 2021</span>**
+<a class="award-anchor" id="award-2021-01"></a>**<span class="cv-date">Jan 2021</span>**
 Certificate of Completion of the course “Scientific & Numeric
-Computing with Python” (James Powell, DUTC). [certificate](https://mrakitin.github.io/_static/certs/2021-01-19..21-DUTC-Numeric-computing.pdf)
+Computing with Python” (James Powell, DUTC).
 
 <a class="cert-thumb" href="../_static/certs/2021-01-19..21-DUTC-Numeric-computing.pdf"><img src="../_static/cert_thumbs/2021-01-19..21-DUTC-Numeric-computing.jpg" alt="Certificate (opens PDF)" loading="lazy"></a>
 
-**<span class="cv-date">Jan 2021</span>**
+<a class="award-anchor" id="award-2021-01-2"></a>**<span class="cv-date">Jan 2021</span>**
 Certificate of Completion of the course “Expert Level Python”
-(James Powell, DUTC). [certificate](https://mrakitin.github.io/_static/certs/2021-01-25..28-DUTC-Expert-Python.pdf)
+(James Powell, DUTC).
 
 <a class="cert-thumb" href="../_static/certs/2021-01-25..28-DUTC-Expert-Python.pdf"><img src="../_static/cert_thumbs/2021-01-25..28-DUTC-Expert-Python.jpg" alt="Certificate (opens PDF)" loading="lazy"></a>
 
 
 ## 2020
 
-**<span class="cv-date">2020</span>**
+<a class="award-anchor" id="award-2020"></a>**<span class="cv-date">2020</span>**
 Spotlight Award in recognition of exceptional job performance
 (Brookhaven National Lab, Upton, NY)
 
 
 ## 2018
 
-**<span class="cv-date">2018</span>**
+<a class="award-anchor" id="award-2018"></a>**<span class="cv-date">2018</span>**
 Spotlight Award in recognition of exceptional job performance
-(Brookhaven National Lab, Upton, NY). [certificate](https://mrakitin.github.io/_static/certs/2018-05-Spotlight-Award.pdf)
+(Brookhaven National Lab, Upton, NY).
 
 <a class="cert-thumb" href="../_static/certs/2018-05-Spotlight-Award.pdf"><img src="../_static/cert_thumbs/2018-05-Spotlight-Award.jpg" alt="Certificate (opens PDF)" loading="lazy"></a>
 
 
 ## 2012
 
-**<span class="cv-date">2012</span>**
+<a class="award-anchor" id="award-2012"></a>**<span class="cv-date">2012</span>**
 Certificate of summer school on computer simulations and massive
 calculations in modern physics with invited lectors from the US (Chelyabinsk,
 Russia)
@@ -74,28 +76,28 @@ Russia)
 
 ## 2010
 
-**<span class="cv-date">2010</span>**
+<a class="award-anchor" id="award-2010"></a>**<span class="cv-date">2010</span>**
 Certificate of summer school on computational material sciences
 (San-Sebastian, Spain)
 
-**<span class="cv-date">2010</span>**
+<a class="award-anchor" id="award-2010-2"></a>**<span class="cv-date">2010</span>**
 Scholarship of the University President (Chelyabinsk, Russia)
 
 
 ## 2009
 
-**<span class="cv-date">2009</span>**
+<a class="award-anchor" id="award-2009"></a>**<span class="cv-date">2009</span>**
 Certificate of courses on high-performance computational systems
 (Nizhny Novgorod, Russia)
 
-**<span class="cv-date">2009–2010</span>**
+<a class="award-anchor" id="award-2009-2010"></a>**<span class="cv-date">2009–2010</span>**
 State contract (grant) on Federal Programme “Scientific
 and pedagogical staff for an innovative Russia” (Moscow, Russia)
 
 
 ## 2007
 
-**<span class="cv-date">2007</span>**
+<a class="award-anchor" id="award-2007"></a>**<span class="cv-date">2007</span>**
 Diploma of the 13th All-Russian Physics Students
 Conference for the talk “Computer simulation of hydrogen atom in bcc iron”
 (Rostov-on-Don, Russia)
@@ -103,8 +105,8 @@ Conference for the talk “Computer simulation of hydrogen atom in bcc iron”
 
 ## 2006
 
-**<span class="cv-date">2006</span>**
+<a class="award-anchor" id="award-2006"></a>**<span class="cv-date">2006</span>**
 Summa cum laude in Bachelor's studies (Chelyabinsk, Russia)
 
-**<span class="cv-date">2006</span>**
+<a class="award-anchor" id="award-2006-2"></a>**<span class="cv-date">2006</span>**
 Scholarship of the President of Russia
