@@ -31,7 +31,7 @@
 
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8f2a1f02" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
-    <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=1292867f" />
+    <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=7d7a5550" />
   
   <!-- So that users can add custom icons -->
   <script defer src="../_static/scripts/fontawesome.js?digest=75c7c72ae941e8b558d8"></script>
@@ -55,7 +55,7 @@
   <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
   <meta name="docsearch:version" content="" />
-    <meta name="docbuild:last-update" content="December 5, 2026 at 02:13 EST"/>
+    <meta name="docbuild:last-update" content="December 5, 2026 at 02:30 EST"/>
   
     
     <script src="../_static/searchtools.js"></script>
@@ -506,193 +506,222 @@
 <h1>Projects<a class="headerlink" href="#projects" title="Link to this heading">#</a></h1>
 <section id="data-acquisition-beamline-automation">
 <h2>Data Acquisition &amp; Beamline Automation<a class="headerlink" href="#data-acquisition-beamline-automation" title="Link to this heading">#</a></h2>
-<div class="grid cards" markdown>
-<ul>
-<li><p><img alt="Bluesky Ecosystem" class="card-image" src="../_images/bluesky-overview.png" /></p>
-<hr>
-<p><strong><a class="reference external" href="https://blueskyproject.io">Bluesky Ecosystem</a></strong></p>
-<p>Architecture overview of the Bluesky experiment orchestration ecosystem: the bluesky Run Engine, the ophyd hardware abstraction layer, streaming of “documents” to visualization, processing, and storage, and Tiled for access to saved data. Member of the Bluesky <a class="reference external" href="https://github.com/bluesky/governance/blob/main/TECHNICAL-STEERING-COMMITTEE.md">Technical Steering Committee</a>. See <a class="reference external" href="https://blueskyproject.io">blueskyproject.io</a> and <a class="reference external" href="https://doi.org/10.1080/08940886.2019.1608121">Allan et al., Synchrotron Radiat. News <strong>32</strong>, 19 (2019)</a>.</p>
-<p><span class="cv-date">Nov 2017 – present</span></p>
-</li>
-<li><p><img alt="Ophyd Integrations with Other Systems" class="card-image" src="../_images/ophyd-integrations.png" /></p>
-<hr>
-<p><strong><a class="reference external" href="https://blueskyproject.io/ophyd/">Ophyd Integrations with Other Systems</a></strong></p>
-<p>Ophyd as the device-abstraction layer connecting Bluesky to EPICS and non-EPICS systems. I developed the integrations with EPICS (ophyd), Vista (atfdb), Sirepo (Sirepo-Bluesky), Basler cameras via pypylon (Ophyd-Basler), OpenCV video streams (VideoStream), and a <a class="reference external" href="https://github.com/mrakitin/Berlin-2019-tutorials-workshop/blob/master/demo/LaptopCam.ipynb">laptop webcam</a> (OpenCV-based demo from the Berlin 2019 tutorial workshop); Tango support comes via ophyd-async.</p>
-</li>
-<li><p><img alt="Laptop Webcam as an Ophyd Device" class="card-image" src="../_images/laptop-webcam-ophyd.png" /></p>
-<hr>
-<p><strong><a class="reference external" href="https://github.com/mrakitin/Berlin-2019-tutorials-workshop/blob/master/demo/LaptopCam.ipynb">Laptop Webcam as an Ophyd Device</a></strong></p>
-<p>A laptop webcam wrapped as an Ophyd device via OpenCV, with frames saved to files and registered in Databroker, then collected with a Bluesky <code>count</code> plan. Live demo at the Berlin 2019 tutorial workshop; shown is one of the captured frames.</p>
-<p><span class="cv-date">2019</span></p>
-</li>
-<li><p><video class="card-image" src="https://mrakitin.github.io/_static/gallery/basler-ophyd-napari.mp4" poster="https://mrakitin.github.io/_static/gallery/basler-ophyd-napari.jpg" aria-label="Basler Camera Integration with Ophyd and Bluesky" autoplay muted loop playsinline controls></video></p>
-<hr>
-<p><strong><a class="reference external" href="https://github.com/BNL-ATF/ophyd-basler">Basler Camera Integration with Ophyd and Bluesky</a></strong></p>
-<p>An open-source (BSD-3-Clause) Ophyd integration for Basler cameras using the Pylon API, developed at BNL and <a class="reference external" href="https://pypi.org/project/ophyd-basler/">available on PyPI</a>, run under the Bluesky RunEngine. In the recording, <code>RE(bp.count([emulated_basler_camera], num=1000))</code> replays a series of images of a bouncing Gaussian beam through the Pylon emulation; an image callback streams every frame into a napari viewer while a live plot shows the per-frame mean intensity (<code>basler_cam_mean</code>) against time, one trace per scan.</p>
-<p><span class="cv-date">2023</span></p>
-</li>
-<li><p><img alt="Timepix4/TEMPUS Integration with Ophyd" class="card-image" src="../_images/tempus-hardware.jpg" /></p>
-<hr>
-<p><strong><a class="reference external" href="https://github.com/NSLS2/timepix4-http-servers">Timepix4/TEMPUS Integration with Ophyd</a></strong></p>
-<p>Integration of the Timepix4-based TEMPUS event-driven X-ray detector with the Ophyd/Bluesky stack via <a class="reference external" href="https://github.com/NSLS2/timepix4-http-servers">custom HTTP servers</a> communicating with the detector’s FPGA: a lightweight server on the detector head (embedded Linux), a FastAPI proxy server on the DCU, and a Timepix4 Ophyd device. Detector reference: <a class="reference external" href="https://doi.org/10.1107/S1600577524005319">Correa et al., J. Synchrotron Rad. <strong>31</strong>, 1209 (2024)</a>.</p>
-</li>
-<li><p><img alt="Python EPICS IOCs (caproto)" class="card-logo" src="../_images/caproto.svg" /></p>
-<hr>
-<p><strong><a class="reference external" href="https://github.com/NSLS2/nsls2-python-iocs/">Python EPICS IOCs (caproto)</a></strong></p>
-<p>EPICS IOCs written in Python with caproto, exposing non-EPICS hardware and data-saving logic as PVs: the <a class="reference external" href="https://github.com/NSLS2/hextools/blob/v0.2.0/src/hextools/germ/caproto_ioc.py">GeRM detector IOC</a> for the NSLS-II HEX beamline (hextools), and the <a class="reference external" href="https://github.com/NSLS2/nsls2-python-iocs/">nsls2-python-iocs</a> collection (e.g., Zebra and axis IOCs used at SRX).</p>
-</li>
-<li><p><img alt="Bluesky Queue Server" class="card-image" src="../_images/qserver-diagram.png" /></p>
-<hr>
-<p><strong><a class="reference external" href="https://blueskyproject.io/bluesky-queueserver/">Bluesky Queue Server</a></strong></p>
-<p>Backend development of the <a class="reference external" href="https://github.com/bluesky/bluesky-queueserver">Bluesky Queue Server</a>, a service for queued, remotely controlled execution of Bluesky plans used for beamline control at NSLS-II. See <a class="reference external" href="https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD053">Gavrilov et al., ICALEPCS’25, THPD053, 1706 (2025)</a>. Organized the Bluesky and Bluesky-Queueserver <a class="reference external" href="https://conference.sns.gov/event/448/page/3139-workgroups-and-training">tutorials</a> at the EPICS Collaboration Meeting, Oak Ridge National Laboratory (Sep 2024).</p>
-</li>
-<li><p><img alt="MCP Servers for Bluesky Queue Server and Tiled" class="card-image" src="../_images/bluesky-mcp-servers.png" /></p>
-<hr>
-<p><strong><a class="reference external" href="https://github.com/mrakitin/bluesky-queueserver-mcp">MCP Servers for Bluesky Queue Server and Tiled</a></strong></p>
-<p>Unofficial Model Context Protocol (MCP) servers for the <a class="reference external" href="https://github.com/mrakitin/bluesky-queueserver-mcp">Bluesky Queue Server</a> and <a class="reference external" href="https://github.com/mrakitin/bluesky-tiled-mcp">Tiled</a>, letting a user ask an LLM to execute a Bluesky plan and visualize the results. Shown: a local LLM in LM Studio queues and runs a <code>count</code> plan, then retrieves the run from Tiled and plots it. Related APS work: <a class="reference external" href="https://github.com/BCDA-APS/bait_mcp">bait_mcp</a>.</p>
-<p><span class="cv-date">2026</span></p>
-</li>
-<li><p><img alt="Autonomous Beamline Alignment (BLOP)" class="card-image" src="../_images/TES-blop-alignment.png" /></p>
-<hr>
-<p><strong><a class="reference external" href="https://doi.org/10.1107/S1600577524008993">Autonomous Beamline Alignment (BLOP)</a></strong></p>
-<p>Bayesian-optimization alignment of the NSLS-II TES (8-BM) beamline optics (2023): six degrees of freedom (KB mirror translations/rotations and toroidal mirror pitch/translation) are tuned to maximize flux density. Manual 6D alignment went from 1+ hour to about 5 minutes; for comparison, a grid scan over 4 axes took ~16 hours. From <a class="reference external" href="https://doi.org/10.1107/S1600577524008993">Morris et al., J. Synchrotron Rad. <strong>31</strong>, 1446 (2024)</a>.</p>
-<p><span class="cv-date">2020 – present</span></p>
-</li>
-<li><p><img alt="Color and Phase on Demand" class="card-image" src="../_images/XPD-color-phase-on-demand.png" /></p>
-<hr>
-<p><strong>Color and Phase on Demand</strong></p>
-<p>Autonomous closed-loop materials-discovery pipeline at the NSLS-II XPD beamline: the Bluesky Queue Server dispatches experiments, Kafka/ZMQ streams Bluesky documents referencing live detector data, Tiled retrieves and serves structured results, and a Blop Bayesian-optimization agent selects the next experimental conditions, with no human intervention between iterations. Flow synthesis of CsPbX<sub>3</sub> perovskite nanocrystals tuned across emission colors; setup figure courtesy of Cheng-Hung Lin, Hui Zhong, and Sanjit Ghose (XPD).</p>
-</li>
-<li><p><strong>Flyscanning</strong></p>
-<p><strong>SRX:</strong> flyscanning at the NSLS-II SRX beamline with real-time synchronization of the insertion device and the monochromator. See <a class="reference external" href="https://doi.org/10.1016/j.nima.2022.166505">Hidas et al., Nucl. Instrum. Methods Phys. Res. A <strong>1031</strong>, 166505 (2022)</a>.<br><br><strong>ISS/QAS:</strong> flyscanning for in situ and operando X-ray absorption spectroscopy at the NSLS-II ISS and QAS beamlines. See <a class="reference external" href="https://doi.org/10.1107/S160057752200460X">Leshchev et al., J. Synchrotron Rad. <strong>29</strong>, 1095 (2022)</a>.</p>
-</li>
-</ul>
+<nav class="proj-index" aria-label="Data Acquisition &amp; Beamline Automation"><a href="#bluesky-ecosystem">Bluesky Ecosystem</a> <a href="#ophyd-integrations-with-other-systems">Ophyd Integrations with Other Systems</a> <a href="#laptop-webcam-as-an-ophyd-device">Laptop Webcam as an Ophyd Device</a> <a href="#basler-camera-integration-with-ophyd-and-bluesky">Basler Camera Integration with Ophyd and Bluesky</a> <a href="#timepix4-tempus-integration-with-ophyd">Timepix4/TEMPUS Integration with Ophyd</a> <a href="#python-epics-iocs-caproto">Python EPICS IOCs (caproto)</a> <a href="#bluesky-queue-server">Bluesky Queue Server</a> <a href="#mcp-servers-for-bluesky-queue-server-and-tiled">MCP Servers for Bluesky Queue Server and Tiled</a> <a href="#autonomous-beamline-alignment-blop">Autonomous Beamline Alignment (BLOP)</a> <a href="#color-and-phase-on-demand">Color and Phase on Demand</a> <a href="#flyscanning">Flyscanning</a></nav>
+<div class="proj-grid">
+<article class="proj-card" id="bluesky-ecosystem">
+<p class="proj-title"><a href="https://blueskyproject.io">Bluesky Ecosystem</a></p>
+<div class="proj-media"><img src="../_static/gallery/bluesky-overview.png" alt="Bluesky Ecosystem" loading="lazy"></div>
+<p class="proj-summary">Python framework for experiment orchestration at light sources: Run Engine, Ophyd devices, streamed documents, and Tiled data access.</p>
+<details class="proj-more"><summary>More</summary><p>Architecture overview of the Bluesky experiment orchestration ecosystem: the bluesky Run Engine, the ophyd hardware abstraction layer, streaming of "documents" to visualization, processing, and storage, and Tiled for access to saved data. Member of the Bluesky <a href="https://github.com/bluesky/governance/blob/main/TECHNICAL-STEERING-COMMITTEE.md">Technical Steering Committee</a>. See <a href="https://blueskyproject.io">blueskyproject.io</a> and <a href="https://doi.org/10.1080/08940886.2019.1608121">Allan et al., Synchrotron Radiat. News <strong>32</strong>, 19 (2019)</a>.</p></details>
+<p class="proj-years">2017 – present</p>
+</article>
+<article class="proj-card" id="ophyd-integrations-with-other-systems">
+<p class="proj-title"><a href="https://blueskyproject.io/ophyd/">Ophyd Integrations with Other Systems</a></p>
+<div class="proj-media"><img src="../_static/gallery/ophyd-integrations.png" alt="Ophyd Integrations with Other Systems" loading="lazy"></div>
+<p class="proj-summary">Ophyd integrations connecting Bluesky to EPICS and non-EPICS systems: Vista, Sirepo, Basler cameras, OpenCV streams, and a webcam.</p>
+<details class="proj-more"><summary>More</summary><p>Ophyd as the device-abstraction layer connecting Bluesky to EPICS and non-EPICS systems. I developed the integrations with EPICS (ophyd), Vista (atfdb), Sirepo (Sirepo-Bluesky), Basler cameras via pypylon (Ophyd-Basler), OpenCV video streams (VideoStream), and a <a href="https://github.com/mrakitin/Berlin-2019-tutorials-workshop/blob/master/demo/LaptopCam.ipynb">laptop webcam</a> (OpenCV-based demo from the Berlin 2019 tutorial workshop); Tango support comes via ophyd-async.</p></details>
+<p class="proj-years">2017 – present</p>
+</article>
+<article class="proj-card" id="laptop-webcam-as-an-ophyd-device">
+<p class="proj-title"><a href="https://github.com/mrakitin/Berlin-2019-tutorials-workshop/blob/master/demo/LaptopCam.ipynb">Laptop Webcam as an Ophyd Device</a></p>
+<div class="proj-media"><img src="../_static/gallery/laptop-webcam-ophyd.png" alt="Laptop Webcam as an Ophyd Device" loading="lazy"></div>
+<p class="proj-summary">A laptop webcam wrapped as an Ophyd device via OpenCV and driven by a Bluesky count plan; live demo at Berlin 2019.</p>
+<details class="proj-more"><summary>More</summary><p>A laptop webcam wrapped as an Ophyd device via OpenCV, with frames saved to files and registered in Databroker, then collected with a Bluesky <code>count</code> plan. Live demo at the Berlin 2019 tutorial workshop; shown is one of the captured frames.</p></details>
+<p class="proj-years">2019</p>
+</article>
+<article class="proj-card" id="basler-camera-integration-with-ophyd-and-bluesky">
+<p class="proj-title"><a href="https://github.com/BNL-ATF/ophyd-basler">Basler Camera Integration with Ophyd and Bluesky</a></p>
+<div class="proj-media"><video src="https://mrakitin.github.io/_static/gallery/basler-ophyd-napari.mp4" poster="https://mrakitin.github.io/_static/gallery/basler-ophyd-napari.jpg" aria-label="Basler Camera Integration with Ophyd and Bluesky" autoplay muted loop playsinline controls></video></div>
+<p class="proj-summary">Open-source Ophyd integration for Basler cameras (Pylon API), streaming frames into napari with live plots under the Bluesky RunEngine.</p>
+<details class="proj-more"><summary>More</summary><p>An open-source (BSD-3-Clause) Ophyd integration for Basler cameras using the Pylon API, developed at BNL and <a href="https://pypi.org/project/ophyd-basler/">available on PyPI</a>, run under the Bluesky RunEngine. In the recording, <code>RE(bp.count([emulated_basler_camera], num=1000))</code> replays a series of images of a bouncing Gaussian beam through the Pylon emulation; an image callback streams every frame into a napari viewer while a live plot shows the per-frame mean intensity (<code>basler_cam_mean</code>) against time, one trace per scan.</p></details>
+<p class="proj-years">2023</p>
+</article>
+<article class="proj-card" id="timepix4-tempus-integration-with-ophyd">
+<p class="proj-title"><a href="https://github.com/NSLS2/timepix4-http-servers">Timepix4/TEMPUS Integration with Ophyd</a></p>
+<div class="proj-media"><img src="../_static/gallery/tempus-hardware.jpg" alt="Timepix4/TEMPUS Integration with Ophyd" loading="lazy"></div>
+<p class="proj-summary">Timepix4/TEMPUS event-driven X-ray detector integrated with Ophyd and Bluesky via custom HTTP servers talking to its FPGA.</p>
+<details class="proj-more"><summary>More</summary><p>Integration of the Timepix4-based TEMPUS event-driven X-ray detector with the Ophyd/Bluesky stack via <a href="https://github.com/NSLS2/timepix4-http-servers">custom HTTP servers</a> communicating with the detector's FPGA: a lightweight server on the detector head (embedded Linux), a FastAPI proxy server on the DCU, and a Timepix4 Ophyd device. Detector reference: <a href="https://doi.org/10.1107/S1600577524005319">Correa et al., J. Synchrotron Rad. <strong>31</strong>, 1209 (2024)</a>.</p></details>
+<p class="proj-years">2025</p>
+</article>
+<article class="proj-card" id="python-epics-iocs-caproto">
+<p class="proj-title"><a href="https://github.com/NSLS2/nsls2-python-iocs/">Python EPICS IOCs (caproto)</a></p>
+<div class="proj-media proj-media--logo"><img src="../_static/gallery/caproto.svg" alt="Python EPICS IOCs (caproto)" loading="lazy"></div>
+<p class="proj-summary">EPICS IOCs written in Python with caproto, exposing non-EPICS hardware and data saving as PVs at NSLS-II beamlines.</p>
+<details class="proj-more"><summary>More</summary><p>EPICS IOCs written in Python with caproto, exposing non-EPICS hardware and data-saving logic as PVs: the <a href="https://github.com/NSLS2/hextools/blob/v0.2.0/src/hextools/germ/caproto_ioc.py">GeRM detector IOC</a> for the NSLS-II HEX beamline (hextools), and the <a href="https://github.com/NSLS2/nsls2-python-iocs/">nsls2-python-iocs</a> collection (e.g., Zebra and axis IOCs used at SRX).</p></details>
+<p class="proj-years">2024 – present</p>
+</article>
+<article class="proj-card" id="bluesky-queue-server">
+<p class="proj-title"><a href="https://blueskyproject.io/bluesky-queueserver/">Bluesky Queue Server</a></p>
+<div class="proj-media"><img src="../_static/gallery/qserver-diagram.png" alt="Bluesky Queue Server" loading="lazy"></div>
+<p class="proj-summary">Backend development of the Bluesky Queue Server for queued, remotely controlled execution of Bluesky plans at NSLS-II.</p>
+<details class="proj-more"><summary>More</summary><p>Backend development of the <a href="https://github.com/bluesky/bluesky-queueserver">Bluesky Queue Server</a>, a service for queued, remotely controlled execution of Bluesky plans used for beamline control at NSLS-II. See <a href="https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD053">Gavrilov et al., ICALEPCS'25, THPD053, 1706 (2025)</a>. Organized the Bluesky and Bluesky-Queueserver <a href="https://conference.sns.gov/event/448/page/3139-workgroups-and-training">tutorials</a> at the EPICS Collaboration Meeting, Oak Ridge National Laboratory (Sep 2024).</p></details>
+<p class="proj-years">2020 – present</p>
+</article>
+<article class="proj-card" id="mcp-servers-for-bluesky-queue-server-and-tiled">
+<p class="proj-title"><a href="https://github.com/mrakitin/bluesky-queueserver-mcp">MCP Servers for Bluesky Queue Server and Tiled</a></p>
+<div class="proj-media"><img src="../_static/gallery/bluesky-mcp-servers.png" alt="MCP Servers for Bluesky Queue Server and Tiled" loading="lazy"></div>
+<p class="proj-summary">MCP servers for the Bluesky Queue Server and Tiled, so an LLM can run Bluesky plans and plot the results.</p>
+<details class="proj-more"><summary>More</summary><p>Unofficial Model Context Protocol (MCP) servers for the <a href="https://github.com/mrakitin/bluesky-queueserver-mcp">Bluesky Queue Server</a> and <a href="https://github.com/mrakitin/bluesky-tiled-mcp">Tiled</a>, letting a user ask an LLM to execute a Bluesky plan and visualize the results. Shown: a local LLM in LM Studio queues and runs a <code>count</code> plan, then retrieves the run from Tiled and plots it. Related APS work: <a href="https://github.com/BCDA-APS/bait_mcp">bait_mcp</a>.</p></details>
+<p class="proj-years">2026</p>
+</article>
+<article class="proj-card" id="autonomous-beamline-alignment-blop">
+<p class="proj-title"><a href="https://doi.org/10.1107/S1600577524008993">Autonomous Beamline Alignment (BLOP)</a></p>
+<div class="proj-media"><img src="../_static/gallery/TES-blop-alignment.png" alt="Autonomous Beamline Alignment (BLOP)" loading="lazy"></div>
+<p class="proj-summary">Bayesian-optimization alignment of six beamline-optics axes at NSLS-II TES: from over an hour by hand to about five minutes.</p>
+<details class="proj-more"><summary>More</summary><p>Bayesian-optimization alignment of the NSLS-II TES (8-BM) beamline optics (2023): six degrees of freedom (KB mirror translations/rotations and toroidal mirror pitch/translation) are tuned to maximize flux density. Manual 6D alignment went from 1+ hour to about 5 minutes; for comparison, a grid scan over 4 axes took ~16 hours. From <a href="https://doi.org/10.1107/S1600577524008993">Morris et al., J. Synchrotron Rad. <strong>31</strong>, 1446 (2024)</a>.</p></details>
+<p class="proj-years">2020 – present</p>
+</article>
+<article class="proj-card" id="color-and-phase-on-demand">
+<p class="proj-title">Color and Phase on Demand</p>
+<div class="proj-media"><img src="../_static/gallery/XPD-color-phase-on-demand.png" alt="Color and Phase on Demand" loading="lazy"></div>
+<p class="proj-summary">Autonomous closed-loop discovery at NSLS-II XPD: a Bayesian agent steers perovskite nanocrystal flow synthesis toward target emission colors.</p>
+<details class="proj-more"><summary>More</summary><p>Autonomous closed-loop materials-discovery pipeline at the NSLS-II XPD beamline: the Bluesky Queue Server dispatches experiments, Kafka/ZMQ streams Bluesky documents referencing live detector data, Tiled retrieves and serves structured results, and a Blop Bayesian-optimization agent selects the next experimental conditions, with no human intervention between iterations. Flow synthesis of CsPbX<sub>3</sub> perovskite nanocrystals tuned across emission colors; setup figure courtesy of Cheng-Hung Lin, Hui Zhong, and Sanjit Ghose (XPD).</p></details>
+<p class="proj-years">2024 – present</p>
+</article>
+<article class="proj-card" id="flyscanning">
+<p class="proj-title">Flyscanning</p>
+<div class="proj-media proj-media--empty" aria-hidden="true"></div>
+<p class="proj-summary">Flyscanning at NSLS-II: SRX with the undulator and monochromator in sync, and ISS/QAS for in situ and operando X-ray absorption spectroscopy.</p>
+<details class="proj-more"><summary>More</summary><p><strong>SRX:</strong> flyscanning at the NSLS-II SRX beamline with real-time synchronization of the insertion device and the monochromator. See <a href="https://doi.org/10.1016/j.nima.2022.166505">Hidas et al., Nucl. Instrum. Methods Phys. Res. A <strong>1031</strong>, 166505 (2022)</a>.<br><br><strong>ISS/QAS:</strong> flyscanning for in situ and operando X-ray absorption spectroscopy at the NSLS-II ISS and QAS beamlines. See <a href="https://doi.org/10.1107/S160057752200460X">Leshchev et al., J. Synchrotron Rad. <strong>29</strong>, 1095 (2022)</a>.</p></details>
+<p class="proj-years">2019 – 2022</p>
+</article>
 </div>
 </section>
 <section id="data-analysis-hpc">
 <h2>Data Analysis &amp; HPC<a class="headerlink" href="#data-analysis-hpc" title="Link to this heading">#</a></h2>
-<div class="grid cards" markdown>
-<ul>
-<li><p><img alt="ATSAS Pipelines" class="card-image" src="../_images/atsas-pipelines.png" /></p>
-<hr>
-<p><strong><a class="reference external" href="https://github.com/NSLS-II-LIX/atsas-pipelines">ATSAS Pipelines</a></strong></p>
-<p>Python package for running ATSAS small-angle scattering tools (e.g., DAMMIF bead-model reconstructions) in parallel with Dask, on a local cluster or via Slurm on the NSLS-II computing cluster, for the NSLS-II LIX beamline. See the <a class="reference external" href="https://github.com/NSLS-II-LIX/atsas-pipelines">GitHub repo</a> and <a class="reference external" href="https://nsls-ii-lix.github.io/atsas-pipelines/index.html">documentation</a>, and Section 6.4, “Modeling pipeline”, of <a class="reference external" href="https://doi.org/10.1107/S160057752100521X">Yang et al., J. Synchrotron Rad. <strong>28</strong>, 1237 (2021)</a>.</p>
-<p><span class="cv-date">2019 – 2022</span></p>
-</li>
-<li><p><img alt="Bluesky and Raydata" class="card-image" src="../_images/raydata.png" /></p>
-<hr>
-<p><strong><a class="reference external" href="https://doi.org/10.1109/SCW63240.2024.00271">Bluesky and Raydata</a></strong></p>
-<p>Integration of experiment orchestration (Bluesky) with data analysis workflows (Raydata) at NSLS-II, generalizing support for analysis workflows across diverse user communities and beamlines, toward adaptive, automated experimental techniques tailored to specific research domains. Principal Investigator on the BNL side (subcontract) of the SBIR project. See <a class="reference external" href="https://doi.org/10.1109/SCW63240.2024.00271">Wijesinghe et al., SC24-W, 2162 (2024)</a>. Shown: Raydata metadata view for an XPCS SAXS analysis at CHX, from <a class="reference external" href="https://doi.org/10.18429/JACoW-ICALEPCS2021-FRBR02">Cook et al., ICALEPCS’21, 1059 (2021)</a>.</p>
-<p><span class="cv-date">2021 – 2024</span></p>
-</li>
-</ul>
+<nav class="proj-index" aria-label="Data Analysis &amp; HPC"><a href="#atsas-pipelines">ATSAS Pipelines</a> <a href="#bluesky-and-raydata">Bluesky and Raydata</a></nav>
+<div class="proj-grid">
+<article class="proj-card" id="atsas-pipelines">
+<p class="proj-title"><a href="https://github.com/NSLS-II-LIX/atsas-pipelines">ATSAS Pipelines</a></p>
+<div class="proj-media"><img src="../_static/gallery/atsas-pipelines.png" alt="ATSAS Pipelines" loading="lazy"></div>
+<p class="proj-summary">Python package running ATSAS small-angle scattering tools in parallel with Dask, locally or via Slurm, for the NSLS-II LIX beamline.</p>
+<details class="proj-more"><summary>More</summary><p>Python package for running ATSAS small-angle scattering tools (e.g., DAMMIF bead-model reconstructions) in parallel with Dask, on a local cluster or via Slurm on the NSLS-II computing cluster, for the NSLS-II LIX beamline. See the <a href="https://github.com/NSLS-II-LIX/atsas-pipelines">GitHub repo</a> and <a href="https://nsls-ii-lix.github.io/atsas-pipelines/index.html">documentation</a>, and Section 6.4, "Modeling pipeline", of <a href="https://doi.org/10.1107/S160057752100521X">Yang et al., J. Synchrotron Rad. <strong>28</strong>, 1237 (2021)</a>.</p></details>
+<p class="proj-years">2019 – 2022</p>
+</article>
+<article class="proj-card" id="bluesky-and-raydata">
+<p class="proj-title"><a href="https://doi.org/10.1109/SCW63240.2024.00271">Bluesky and Raydata</a></p>
+<div class="proj-media"><img src="../_static/gallery/raydata.png" alt="Bluesky and Raydata" loading="lazy"></div>
+<p class="proj-summary">Bluesky experiment orchestration integrated with Raydata analysis workflows at NSLS-II; PI on the BNL side of the SBIR project.</p>
+<details class="proj-more"><summary>More</summary><p>Integration of experiment orchestration (Bluesky) with data analysis workflows (Raydata) at NSLS-II, generalizing support for analysis workflows across diverse user communities and beamlines, toward adaptive, automated experimental techniques tailored to specific research domains. Principal Investigator on the BNL side (subcontract) of the SBIR project. See <a href="https://doi.org/10.1109/SCW63240.2024.00271">Wijesinghe et al., SC24-W, 2162 (2024)</a>. Shown: Raydata metadata view for an XPCS SAXS analysis at CHX, from <a href="https://doi.org/10.18429/JACoW-ICALEPCS2021-FRBR02">Cook et al., ICALEPCS'21, 1059 (2021)</a>.</p></details>
+<p class="proj-years">2021 – 2024</p>
+</article>
 </div>
 </section>
 <section id="simulations-scientific-web-apps">
 <h2>Simulations &amp; Scientific Web Apps<a class="headerlink" href="#simulations-scientific-web-apps" title="Link to this heading">#</a></h2>
-<div class="grid cards" markdown>
-<ul>
-<li><p><img alt="Sirepo" class="card-image" src="../_images/Sirepo.jpg" /></p>
-<hr>
-<p><strong><a class="reference external" href="https://www.sirepo.com">Sirepo</a></strong></p>
-<p>Sirepo — a cloud-based web interface for X-ray source and optics simulations powered by SRW, developed at RadiaSoft / NSLS-II. Enables browser-based setup, execution, and visualization of synchrotron beamline simulations. See <a class="reference external" href="https://doi.org/10.1107/S1600577518010986">Rakitin et al., J. Synchrotron Rad. <strong>25</strong>, 1877 (2018)</a>.</p>
-<p><span class="cv-date">Dec 2015 – present</span></p>
-</li>
-<li><p><img alt="Facility-wide Sirepo Deployment at NSLS-II" class="card-logo" src="../_images/sirepo-logo.png" /></p>
-<hr>
-<p><strong><a class="reference external" href="https://doi.org/10.1117/12.2274031">Facility-wide Sirepo Deployment at NSLS-II</a></strong></p>
-<p>Production deployment of the facility-wide Sirepo services at NSLS-II. See <a class="reference external" href="https://doi.org/10.1117/12.2274031">Rakitin et al., Proc. SPIE <strong>10388</strong>, 103880R (2017)</a> and <a class="reference external" href="https://doi.org/10.1107/S1600577518010986">Rakitin et al., J. Synchrotron Rad. <strong>25</strong>, 1877 (2018)</a>.</p>
-</li>
-<li><p><img alt="Sirepo-Bluesky" class="card-image" src="../_images/sirepo-bluesky-run.png" /></p>
-<hr>
-<p><strong><a class="reference external" href="https://nsls-ii.github.io/sirepo-bluesky/">Sirepo-Bluesky</a></strong></p>
-<p><a class="reference external" href="https://github.com/NSLS-II/sirepo-bluesky">Sirepo-Bluesky</a>: a digital twin of synchrotron beamlines, running Sirepo simulations through Bluesky plans as virtual beamline devices. See <a class="reference external" href="https://doi.org/10.1117/12.2678030">Rakitin et al., Proc. SPIE <strong>12697</strong>, 126970D (2023)</a>.</p>
-</li>
-<li><p><img alt="srwpy: pip-installable SRW" class="card-logo" src="../_images/pypi-logo.svg" /></p>
-<hr>
-<p><strong><a class="reference external" href="https://pypi.org/project/srwpy/">srwpy: pip-installable SRW</a></strong></p>
-<p>Packaged the Synchrotron Radiation Workshop (SRW) physical-optics code for Python as <a class="reference external" href="https://pypi.org/project/srwpy/">srwpy</a> on PyPI, so it installs with <code>pip install srwpy</code> instead of building from source. Releases from 2018 (v0.0.1) to 2026 (v4.2.1). Source code: <a class="reference external" href="https://github.com/ochubar/SRW">ochubar/SRW</a>.</p>
-<p><span class="cv-date">Nov 2018 – present</span></p>
-</li>
-<li><p><img alt="TkInter GUI for SRW" class="card-image" src="../_images/SRW-gui.png" /></p>
-<hr>
-<p><strong><a class="reference external" href="https://github.com/mrakitin/SRW-gui">TkInter GUI for SRW</a></strong></p>
-<p>Prototype desktop GUI for Synchrotron Radiation Workshop (SRW), developed as a job-interview demo at BNL.</p>
-<p><span class="cv-date">Jul 2015</span></p>
-</li>
-<li><p><img alt="USPEX Rewrite from Matlab to Python" class="card-logo" src="../_images/uspex-logo.png" /></p>
-<hr>
-<p><strong><a class="reference external" href="https://uspex-team.org/en/uspex">USPEX Rewrite from Matlab to Python</a></strong></p>
-<p>Main developer of the rewrite of the <a class="reference external" href="https://uspex-team.org/en/uspex">USPEX</a> crystal structure prediction code from Matlab to Python (NumPy, SciPy, TkInter), refactoring and porting 70,000+ lines of Matlab code, while maintaining the Matlab/Octave releases (USPEX 9.4.1–9.4.4) and the nightly CI system testing interfaces with VASP, GULP, LAMMPS, CASTEP, Quantum Espresso, SIESTA, CP2K, and other codes.</p>
-<p><span class="cv-date">Oct 2013 – Dec 2015</span></p>
-</li>
-<li><p><img alt="Protein Secondary-Structure Prediction with USPEX and Tinker" class="card-image" src="../_images/uspex-tinker-heredity.png" /></p>
-<hr>
-<p><strong>Protein Secondary-Structure Prediction with USPEX and Tinker</strong></p>
-<p>An interface between the <a class="reference external" href="https://uspex-team.org/en/uspex">USPEX</a> evolutionary structure-prediction code and the <a class="reference external" href="https://dasher.wustl.edu/tinker/">Tinker</a> molecular modeling package, used to predict the secondary structure of polypeptides from sequence by global energy minimization (CHARMM22 force field, implicit solvent). USPEX variation operators (random, heredity, swap, secondary switch, shift borders) evolve populations of conformations. Work done as a postdoc in the Oganov lab, Stony Brook University.</p>
-<p><span class="cv-date">2014</span></p>
-</li>
-<li><p><img alt="Stokes Random-Cell Generator API" class="card-image" src="../_images/USPEX-api.png" /></p>
-<hr>
-<p><strong><a class="reference external" href="https://uspex.stonybrook.edu">Stokes Random-Cell Generator API</a></strong></p>
-<p>Simplified REST API for on-the-fly generation of random crystal cells, part of USPEX online utilities at Stony Brook University.</p>
-<p><span class="cv-date">Jun 2015</span></p>
-</li>
-<li><p><img alt="USPEX Online Tools and Utilities" class="card-image" src="../_images/USPEX-tools.png" /></p>
-<hr>
-<p><strong><a class="reference external" href="https://uspex-team.org/en/uspex/tools">USPEX Online Tools and Utilities</a></strong></p>
-<p>Web-based utilities for pre- and post-processing of USPEX crystal-structure-prediction calculations: structure fingerprints, POSCAR/CIF/XSF format converters, hardness and EELS calculators, substrate preparation, and a USPEX input generator.</p>
-<p><span class="cv-date">2014 – 2015</span></p>
-</li>
-<li><p><img alt="Mat3ra (Exabyte Inc.) Consulting" class="card-image" src="../_images/mat3ra-materials-bank.png" /></p>
-<hr>
-<p><strong><a class="reference external" href="https://mat3ra.com">Mat3ra (Exabyte Inc.) Consulting</a></strong></p>
-<p>Scientific and software consulting for <a class="reference external" href="https://mat3ra.com">Mat3ra</a>, a cloud-based materials modeling platform for DFT and <em>ab initio</em> simulations: REST API integrations connecting customer simulation environments to the platform, Jupyter notebook examples of the platform’s API, and Materials Project API integration for automated retrieval of reference structures. Shown: a Materials Bank entry with its lattice, basis, and 3D structure viewer.</p>
-<p><span class="cv-date">Jun 2023 – May 2024</span></p>
-</li>
-</ul>
+<nav class="proj-index" aria-label="Simulations &amp; Scientific Web Apps"><a href="#sirepo">Sirepo</a> <a href="#facility-wide-sirepo-deployment-at-nsls-ii">Facility-wide Sirepo Deployment at NSLS-II</a> <a href="#sirepo-bluesky">Sirepo-Bluesky</a> <a href="#srwpy-pip-installable-srw">srwpy: pip-installable SRW</a> <a href="#tkinter-gui-for-srw">TkInter GUI for SRW</a> <a href="#uspex-rewrite-from-matlab-to-python">USPEX Rewrite from Matlab to Python</a> <a href="#protein-secondary-structure-prediction-with-uspex-and-tinker">Protein Secondary-Structure Prediction with USPEX and Tinker</a> <a href="#stokes-random-cell-generator-api">Stokes Random-Cell Generator API</a> <a href="#uspex-online-tools-and-utilities">USPEX Online Tools and Utilities</a> <a href="#mat3ra-exabyte-inc-consulting">Mat3ra (Exabyte Inc.) Consulting</a></nav>
+<div class="proj-grid">
+<article class="proj-card" id="sirepo">
+<p class="proj-title"><a href="https://www.sirepo.com">Sirepo</a></p>
+<div class="proj-media"><img src="../_static/gallery/Sirepo.jpg" alt="Sirepo" loading="lazy"></div>
+<p class="proj-summary">Browser-based interface for X-ray source and optics simulations powered by SRW: set up, run, and visualize beamline simulations.</p>
+<details class="proj-more"><summary>More</summary><p>Sirepo — a cloud-based web interface for X-ray source and optics simulations powered by SRW, developed at RadiaSoft / NSLS-II. Enables browser-based setup, execution, and visualization of synchrotron beamline simulations. See <a href="https://doi.org/10.1107/S1600577518010986">Rakitin et al., J. Synchrotron Rad. <strong>25</strong>, 1877 (2018)</a>.</p></details>
+<p class="proj-years">2015 – present</p>
+</article>
+<article class="proj-card" id="facility-wide-sirepo-deployment-at-nsls-ii">
+<p class="proj-title"><a href="https://doi.org/10.1117/12.2274031">Facility-wide Sirepo Deployment at NSLS-II</a></p>
+<div class="proj-media proj-media--logo"><img src="../_static/gallery/sirepo-logo.png" alt="Facility-wide Sirepo Deployment at NSLS-II" loading="lazy"></div>
+<p class="proj-summary">Production deployment of the facility-wide Sirepo services at NSLS-II. See <a href="https://doi.org/10.1117/12.2274031">Rakitin et al., Proc. SPIE <strong>10388</strong>, 103880R (2017)</a> and <a href="https://doi.org/10.1107/S1600577518010986">Rakitin et al., J. Synchrotron Rad. <strong>25</strong>, 1877 (2018)</a>.</p>
+<p class="proj-years">2016 – present</p>
+</article>
+<article class="proj-card" id="sirepo-bluesky">
+<p class="proj-title"><a href="https://nsls-ii.github.io/sirepo-bluesky/">Sirepo-Bluesky</a></p>
+<div class="proj-media"><img src="../_static/gallery/sirepo-bluesky-run.png" alt="Sirepo-Bluesky" loading="lazy"></div>
+<p class="proj-summary"><a href="https://github.com/NSLS-II/sirepo-bluesky">Sirepo-Bluesky</a>: a digital twin of synchrotron beamlines, running Sirepo simulations through Bluesky plans as virtual beamline devices. See <a href="https://doi.org/10.1117/12.2678030">Rakitin et al., Proc. SPIE <strong>12697</strong>, 126970D (2023)</a>.</p>
+<p class="proj-years">2020 – 2023</p>
+</article>
+<article class="proj-card" id="srwpy-pip-installable-srw">
+<p class="proj-title"><a href="https://pypi.org/project/srwpy/">srwpy: pip-installable SRW</a></p>
+<div class="proj-media proj-media--logo"><img src="../_static/gallery/pypi-logo.svg" alt="srwpy: pip-installable SRW" loading="lazy"></div>
+<p class="proj-summary">Packaged the SRW physical-optics code for PyPI as srwpy, so it installs with pip; releases from 2018 to 2026.</p>
+<details class="proj-more"><summary>More</summary><p>Packaged the Synchrotron Radiation Workshop (SRW) physical-optics code for Python as <a href="https://pypi.org/project/srwpy/">srwpy</a> on PyPI, so it installs with <code>pip install srwpy</code> instead of building from source. Releases from 2018 (v0.0.1) to 2026 (v4.2.1). Source code: <a href="https://github.com/ochubar/SRW">ochubar/SRW</a>.</p></details>
+<p class="proj-years">2018 – present</p>
+</article>
+<article class="proj-card" id="tkinter-gui-for-srw">
+<p class="proj-title"><a href="https://github.com/mrakitin/SRW-gui">TkInter GUI for SRW</a></p>
+<div class="proj-media"><img src="../_static/gallery/SRW-gui.png" alt="TkInter GUI for SRW" loading="lazy"></div>
+<p class="proj-summary">Prototype desktop GUI for Synchrotron Radiation Workshop (SRW), developed as a job-interview demo at BNL.</p>
+<p class="proj-years">2015</p>
+</article>
+<article class="proj-card" id="uspex-rewrite-from-matlab-to-python">
+<p class="proj-title"><a href="https://uspex-team.org/en/uspex">USPEX Rewrite from Matlab to Python</a></p>
+<div class="proj-media proj-media--logo"><img src="../_static/gallery/uspex-logo.png" alt="USPEX Rewrite from Matlab to Python" loading="lazy"></div>
+<p class="proj-summary">Main developer of the USPEX rewrite from Matlab to Python (70,000+ lines), while maintaining releases and the nightly CI.</p>
+<details class="proj-more"><summary>More</summary><p>Main developer of the rewrite of the <a href="https://uspex-team.org/en/uspex">USPEX</a> crystal structure prediction code from Matlab to Python (NumPy, SciPy, TkInter), refactoring and porting 70,000+ lines of Matlab code, while maintaining the Matlab/Octave releases (USPEX 9.4.1–9.4.4) and the nightly CI system testing interfaces with VASP, GULP, LAMMPS, CASTEP, Quantum Espresso, SIESTA, CP2K, and other codes.</p></details>
+<p class="proj-years">2015</p>
+</article>
+<article class="proj-card" id="protein-secondary-structure-prediction-with-uspex-and-tinker">
+<p class="proj-title">Protein Secondary-Structure Prediction with USPEX and Tinker</p>
+<div class="proj-media"><img src="../_static/gallery/uspex-tinker-heredity.png" alt="Protein Secondary-Structure Prediction with USPEX and Tinker" loading="lazy"></div>
+<p class="proj-summary">A USPEX–Tinker interface predicting the secondary structure of polypeptides from sequence by evolutionary global energy minimization.</p>
+<details class="proj-more"><summary>More</summary><p>An interface between the <a href="https://uspex-team.org/en/uspex">USPEX</a> evolutionary structure-prediction code and the <a href="https://dasher.wustl.edu/tinker/">Tinker</a> molecular modeling package, used to predict the secondary structure of polypeptides from sequence by global energy minimization (CHARMM22 force field, implicit solvent). USPEX variation operators (random, heredity, swap, secondary switch, shift borders) evolve populations of conformations. Work done as a postdoc in the Oganov lab, Stony Brook University.</p></details>
+<p class="proj-years">2014</p>
+</article>
+<article class="proj-card" id="stokes-random-cell-generator-api">
+<p class="proj-title"><a href="https://uspex.stonybrook.edu">Stokes Random-Cell Generator API</a></p>
+<div class="proj-media"><img src="../_static/gallery/USPEX-api.png" alt="Stokes Random-Cell Generator API" loading="lazy"></div>
+<p class="proj-summary">Simplified REST API for on-the-fly generation of random crystal cells, part of USPEX online utilities at Stony Brook University.</p>
+<p class="proj-years">2015</p>
+</article>
+<article class="proj-card" id="uspex-online-tools-and-utilities">
+<p class="proj-title"><a href="https://uspex-team.org/en/uspex/tools">USPEX Online Tools and Utilities</a></p>
+<div class="proj-media"><img src="../_static/gallery/USPEX-tools.png" alt="USPEX Online Tools and Utilities" loading="lazy"></div>
+<p class="proj-summary">Web-based utilities for pre- and post-processing of USPEX crystal-structure-prediction calculations: structure fingerprints, POSCAR/CIF/XSF format converters, hardness and EELS calculators, substrate preparation, and a USPEX input generator.</p>
+<p class="proj-years">2013 – 2015</p>
+</article>
+<article class="proj-card" id="mat3ra-exabyte-inc-consulting">
+<p class="proj-title"><a href="https://mat3ra.com">Mat3ra (Exabyte Inc.) Consulting</a></p>
+<div class="proj-media"><img src="../_static/gallery/mat3ra-materials-bank.png" alt="Mat3ra (Exabyte Inc.) Consulting" loading="lazy"></div>
+<p class="proj-summary">Consulting for Mat3ra's cloud materials-modeling platform: REST API integrations, Jupyter API examples, and Materials Project integration.</p>
+<details class="proj-more"><summary>More</summary><p>Scientific and software consulting for <a href="https://mat3ra.com">Mat3ra</a>, a cloud-based materials modeling platform for DFT and <em>ab initio</em> simulations: REST API integrations connecting customer simulation environments to the platform, Jupyter notebook examples of the platform's API, and Materials Project API integration for automated retrieval of reference structures. Shown: a Materials Bank entry with its lattice, basis, and 3D structure viewer.</p></details>
+<p class="proj-years">2023 – 2024</p>
+</article>
 </div>
 </section>
 <section id="devops">
 <h2>DevOps<a class="headerlink" href="#devops" title="Link to this heading">#</a></h2>
-<div class="grid cards" markdown>
-<ul>
-<li><p><img alt="Ansible Infrastructure Automation" class="card-logo" src="../_images/ansible-logo.png" /></p>
-<hr>
-<p><strong><a class="reference external" href="https://doi.org/10.1088/1742-6596/2380/1/012100">Ansible Infrastructure Automation</a></strong></p>
-<p>Infrastructure configuration, software deployments, and baseline runs across the NSLS-II infrastructure of 1,000+ hosts; the group directly owns about 100 of them. See <a class="reference external" href="https://doi.org/10.1088/1742-6596/2380/1/012100">Rakitin et al., J. Phys.: Conf. Ser. <strong>2380</strong>, 012100 (2022)</a>.</p>
-</li>
-<li><p><img alt="conda-pack CI/CD Pipeline" class="card-image" src="../_images/conda-pack-pipeline.svg" /></p>
-<hr>
-<p><strong><a class="reference external" href="https://nsls2-conda-envs.github.io/conda-pack-template/">conda-pack CI/CD Pipeline</a></strong></p>
-<p>CI/CD pipeline delivering packed conda environments to the experimental floor: built with GitHub Actions via <a class="reference external" href="https://github.com/nsls2-conda-envs/conda-pack-template">conda-pack-template</a> (<a class="reference external" href="https://nsls2-conda-envs.github.io/conda-pack-template/">docs</a>), published to <a class="reference external" href="https://doi.org/10.5281/zenodo.4057062">Zenodo</a> (43 released versions, 2020–2025), and deployed to the infrastructure with Ansible (e.g., <a class="reference external" href="https://github.com/NSLS2/nsls2-collection-tiled">nsls2-collection-tiled</a>). Validated by beamline integration tests: <a class="reference external" href="https://github.com/NSLS-II/profile-collection-ci">profile-collection-ci</a> (legacy) and <a class="reference external" href="https://github.com/NSLS2/gha-beamline-integration-test">gha-beamline-integration-test</a>.</p>
-<p><span class="cv-date">2020 – 2025</span></p>
-</li>
-<li><p><img alt="NSLS-II Collection Conda Environment on Zenodo" class="card-image" src="../_images/zenodo-nsls2-collection.png" /></p>
-<hr>
-<p><strong><a class="reference external" href="https://doi.org/10.5281/zenodo.4057062">NSLS-II Collection Conda Environment on Zenodo</a></strong></p>
-<p>Packed conda environments for the NSLS-II experimental floor, released on Zenodo: 43 versions (2020–2025), with 25,000+ downloads and 22 TB of data served across all versions (as of December 2026). Citable via the concept DOI <a class="reference external" href="https://doi.org/10.5281/zenodo.4057062">10.5281/zenodo.4057062</a>.</p>
-<p><span class="cv-date">2020 – 2025</span></p>
-</li>
-<li><p><img alt="Conda Packaging" class="card-image" src="../_images/nsls2forge-poster.png" /></p>
-<hr>
-<p><strong><a class="reference external" href="https://github.com/orgs/conda-forge/teams?query=%40mrakitin">Conda Packaging</a></strong></p>
-<p>Maintainer of over 100 <a class="reference external" href="https://github.com/orgs/conda-forge/teams?query=%40mrakitin">conda-forge feedstocks</a>. Supporting tooling: <a class="reference external" href="https://nsls-ii-forge.github.io/docs/utils.html">nsls2forge utilities</a> for feedstock dashboards, dependency graphs, and an auto-tick bot (poster from a SULI internship project I mentored).</p>
-</li>
-</ul>
+<nav class="proj-index" aria-label="DevOps"><a href="#ansible-infrastructure-automation">Ansible Infrastructure Automation</a> <a href="#conda-pack-ci-cd-pipeline">conda-pack CI/CD Pipeline</a> <a href="#nsls-ii-collection-conda-environment-on-zenodo">NSLS-II Collection Conda Environment on Zenodo</a> <a href="#conda-packaging">Conda Packaging</a></nav>
+<div class="proj-grid">
+<article class="proj-card" id="ansible-infrastructure-automation">
+<p class="proj-title"><a href="https://doi.org/10.1088/1742-6596/2380/1/012100">Ansible Infrastructure Automation</a></p>
+<div class="proj-media proj-media--logo"><img src="../_static/gallery/ansible-logo.png" alt="Ansible Infrastructure Automation" loading="lazy"></div>
+<p class="proj-summary">Ansible configuration, software deployments, and baseline runs across the NSLS-II infrastructure of 1,000+ hosts.</p>
+<details class="proj-more"><summary>More</summary><p>Infrastructure configuration, software deployments, and baseline runs across the NSLS-II infrastructure of 1,000+ hosts; the group directly owns about 100 of them. See <a href="https://doi.org/10.1088/1742-6596/2380/1/012100">Rakitin et al., J. Phys.: Conf. Ser. <strong>2380</strong>, 012100 (2022)</a>.</p></details>
+<p class="proj-years">2017 – present</p>
+</article>
+<article class="proj-card" id="conda-pack-ci-cd-pipeline">
+<p class="proj-title"><a href="https://nsls2-conda-envs.github.io/conda-pack-template/">conda-pack CI/CD Pipeline</a></p>
+<div class="proj-media"><img src="../_static/gallery/conda-pack-pipeline.svg" alt="conda-pack CI/CD Pipeline" loading="lazy"></div>
+<p class="proj-summary">CI/CD chain delivering packed conda environments to the experimental floor: GitHub Actions → Zenodo → Ansible, validated by beamline tests.</p>
+<details class="proj-more"><summary>More</summary><p>CI/CD pipeline delivering packed conda environments to the experimental floor: built with GitHub Actions via <a href="https://github.com/nsls2-conda-envs/conda-pack-template">conda-pack-template</a> (<a href="https://nsls2-conda-envs.github.io/conda-pack-template/">docs</a>), published to <a href="https://doi.org/10.5281/zenodo.4057062">Zenodo</a> (43 released versions, 2020–2025), and deployed to the infrastructure with Ansible (e.g., <a href="https://github.com/NSLS2/nsls2-collection-tiled">nsls2-collection-tiled</a>). Validated by beamline integration tests: <a href="https://github.com/NSLS-II/profile-collection-ci">profile-collection-ci</a> (legacy) and <a href="https://github.com/NSLS2/gha-beamline-integration-test">gha-beamline-integration-test</a>.</p></details>
+<p class="proj-years">2020 – 2025</p>
+</article>
+<article class="proj-card" id="nsls-ii-collection-conda-environment-on-zenodo">
+<p class="proj-title"><a href="https://doi.org/10.5281/zenodo.4057062">NSLS-II Collection Conda Environment on Zenodo</a></p>
+<div class="proj-media"><img src="../_static/gallery/zenodo-nsls2-collection.png" alt="NSLS-II Collection Conda Environment on Zenodo" loading="lazy"></div>
+<p class="proj-summary">Packed NSLS-II conda environments on Zenodo: 43 versions, 25,000+ downloads, and 22 TB served.</p>
+<details class="proj-more"><summary>More</summary><p>Packed conda environments for the NSLS-II experimental floor, released on Zenodo: 43 versions (2020–2025), with 25,000+ downloads and 22 TB of data served across all versions (as of December 2026). Citable via the concept DOI <a href="https://doi.org/10.5281/zenodo.4057062">10.5281/zenodo.4057062</a>.</p></details>
+<p class="proj-years">2020 – 2025</p>
+</article>
+<article class="proj-card" id="conda-packaging">
+<p class="proj-title"><a href="https://github.com/orgs/conda-forge/teams?query=%40mrakitin">Conda Packaging</a></p>
+<div class="proj-media"><img src="../_static/gallery/nsls2forge-poster.png" alt="Conda Packaging" loading="lazy"></div>
+<p class="proj-summary">Maintainer of 100+ conda-forge feedstocks, plus nsls2forge tooling for dashboards, dependency graphs, and an auto-tick bot.</p>
+<details class="proj-more"><summary>More</summary><p>Maintainer of over 100 <a href="https://github.com/orgs/conda-forge/teams?query=%40mrakitin">conda-forge feedstocks</a>. Supporting tooling: <a href="https://nsls-ii-forge.github.io/docs/utils.html">nsls2forge utilities</a> for feedstock dashboards, dependency graphs, and an auto-tick bot (poster from a SULI internship project I mentored).</p></details>
+<p class="proj-years">2017 – present</p>
+</article>
 </div>
 </section>
 <section id="qa-test-automation">
 <h2>QA &amp; Test Automation<a class="headerlink" href="#qa-test-automation" title="Link to this heading">#</a></h2>
-<div class="grid cards" markdown>
-<ul>
-<li><p><img alt="TEP Automated Testing System (TATS)" class="card-image" src="../_images/TATS.png" /></p>
-<hr>
-<p><strong>TEP Automated Testing System (TATS)</strong></p>
-<p>End-to-end automated testing framework for the TEP mainframe emulator product at Applied Technologies / Rocket Software.</p>
-<p><span class="cv-date">Aug 2011 – Oct 2013</span></p>
-</li>
-</ul>
+<nav class="proj-index" aria-label="QA &amp; Test Automation"><a href="#tep-automated-testing-system-tats">TEP Automated Testing System (TATS)</a></nav>
+<div class="proj-grid">
+<article class="proj-card" id="tep-automated-testing-system-tats">
+<p class="proj-title">TEP Automated Testing System (TATS)</p>
+<div class="proj-media"><img src="../_static/gallery/TATS.png" alt="TEP Automated Testing System (TATS)" loading="lazy"></div>
+<p class="proj-summary">End-to-end automated testing framework for the TEP mainframe emulator product at Applied Technologies / Rocket Software.</p>
+<p class="proj-years">2011 – 2013</p>
+</article>
 </div>
 </section>
 </section>
@@ -790,7 +819,7 @@
     <div class="footer-items__end">
       
         <div class="footer-item"><p class="last-updated">
-  Last updated on December 5, 2026 at 02:13 EST.
+  Last updated on December 5, 2026 at 02:30 EST.
 </p></div>
       
     </div>
