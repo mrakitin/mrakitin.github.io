@@ -6,6 +6,15 @@
 </div>
 
 
+**AI/ML**
+Bayesian and multi-objective optimization, Gaussian
+process (GP) surrogate models, active learning, BoTorch, GPyTorch, PyTorch,
+CNN-based denoising, autonomous experimentation (Bluesky-Adaptive)
+
+**Agentic AI, LLMs**
+MCP servers (FastMCP), LLM agents and tool
+use, agent orchestration, human-in-the-loop control, LM Studio
+
 **Data analysis, visualization**
 Python, NumPy, SciPy, Matplotlib,
 Bokeh, D3.js, Matlab/Octave, OriginPro, gnuplot, VESTA, XCrysDen, STM4, P4VASP,
