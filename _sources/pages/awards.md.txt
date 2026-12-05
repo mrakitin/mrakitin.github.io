@@ -11,7 +11,7 @@
 
 **<span class="cv-date">Sep 2024</span>**
 Spotlight Award in recognition of exceptional job performance
-(Brookhaven National Lab, Upton, NY)
+(Brookhaven National Lab, Upton, NY). [certificate](https://mrakitin.github.io/_static/certs/2024-09-Spotlight-Award.pdf)
 
 
 ## 2022
@@ -29,15 +29,15 @@ NY). [news article](https://www.bnl.gov/newsroom/news.php?a=221590)
 Certificate of Recognition for scientific contribution to the
 U.S. Department of Energy National Virtual Biotechnology Laboratory Project
 “Molecular Design and Analysis to Inform Therapeutics Related to COVID-19”
-(part of the DOE COVID-19 Pandemic Response in 2020)
+(part of the DOE COVID-19 Pandemic Response in 2020). [certificate](https://mrakitin.github.io/_static/certs/2021-02-03-DOE-NVBL-certificate.pdf)
 
 **<span class="cv-date">Jan 2021</span>**
 Certificate of Completion of the course “Scientific & Numeric
-Computing with Python” (James Powell, DUTC)
+Computing with Python” (James Powell, DUTC). [certificate](https://mrakitin.github.io/_static/certs/2021-01-19..21-DUTC-Numeric-computing.pdf)
 
 **<span class="cv-date">Jan 2021</span>**
 Certificate of Completion of the course “Expert Level Python”
-(James Powell, DUTC)
+(James Powell, DUTC). [certificate](https://mrakitin.github.io/_static/certs/2021-01-25..28-DUTC-Expert-Python.pdf)
 
 
 ## 2020
@@ -51,7 +51,7 @@ Spotlight Award in recognition of exceptional job performance
 
 **<span class="cv-date">2018</span>**
 Spotlight Award in recognition of exceptional job performance
-(Brookhaven National Lab, Upton, NY)
+(Brookhaven National Lab, Upton, NY). [certificate](https://mrakitin.github.io/_static/certs/2018-05-Spotlight-Award.pdf)
 
 
 ## 2012
