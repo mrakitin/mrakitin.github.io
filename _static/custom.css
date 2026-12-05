@@ -287,8 +287,10 @@
 
 /* ── Awards page: certificate thumbnails (click opens the PDF) ─────────────── */
 .cert-thumb {
-    display: inline-block;
-    margin: 0.25rem 0 0.75rem;
+    display: block;
+    width: fit-content;
+    max-width: 100%;
+    margin: 0.25rem auto 0.75rem;
 }
 .cert-thumb img {
     width: 240px;
@@ -458,9 +460,10 @@
 
 /* ── Awards page: news/citation snippets under an award (click opens source) ─ */
 .award-snippet {
-    display: inline-block;
-    max-width: 640px;
-    margin: 0.25rem 0 0.75rem;
+    display: block;
+    width: fit-content;
+    max-width: min(640px, 100%);
+    margin: 0.25rem auto 0.75rem;
 }
 .award-snippet img {
     width: 100%;
