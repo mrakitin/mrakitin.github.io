@@ -78,7 +78,7 @@ html_baseurl = "https://mrakitin.github.io/"
 # Copy PDF files into _static so they can be downloaded
 html_static_path = ["_static"]
 
-html_css_files = ["custom.css"]
+html_css_files = ["custom.css", "atoms-bg.css"]
 
 # Sidebar links to PDF downloads; default_mode sets the initial color scheme.
 html_context = {
