@@ -185,9 +185,9 @@ South Ural State University*, Chelyabinsk, Russia ([https://www.susu.ru/en](http
 
 ### Responsibilities
 
-- Development of bash/Python utilities for monitoring WIEN2k calculations in PBS/Torque and SLURM queues and for processing data of calculations, developing mail notification system for the calculations.
+- Development of bash/Python utilities for monitoring WIEN2k calculations in PBS/Torque and SLURM queues and for processing data of calculations, developing mail notification system for the calculations ([GitHub mrakitin/skif-bin](https://github.com/mrakitin/skif-bin)).
 
-- Installation of WIEN2k on a PC and on the university supercomputers (SKIF Ural, SKIF Aurora, Tornado).
+- Installation of WIEN2k on a PC and on the [university supercomputers](https://top500.org/site/50092/) ([SKIF Ural](https://top500.org/system/175584), [SKIF Aurora](https://top500.org/system/177384), [Tornado](https://supercomputer.susu.ru/en/us/tornado_susu/)).
 
 - Teaching and consulting students how to use WIEN2k both on a PC and on supercomputers.
 
