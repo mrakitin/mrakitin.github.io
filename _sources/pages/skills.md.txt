@@ -45,7 +45,8 @@ z/OS
 
 **DevOps, CI/CD**
 Ansible, GitHub Actions, conda/conda-forge,
-conda-pack, pixi
+conda-pack, pixi, Docker images (e.g.,
+[GitHub NSLS-II/debian-with-miniconda](https://github.com/NSLS-II/debian-with-miniconda))
 
 **Virtualization**
 Docker, Vagrant, VirtualBox, VMware

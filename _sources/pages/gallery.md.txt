@@ -207,7 +207,7 @@
 
 ## DevOps
 
-<nav class="proj-index" aria-label="DevOps"><a href="#ansible-infrastructure-automation">Ansible Infrastructure Automation</a> <a href="#conda-pack-ci-cd-pipeline">conda-pack CI/CD Pipeline</a> <a href="#nsls-ii-collection-conda-environment-on-zenodo">NSLS-II Collection Conda Environment on Zenodo</a> <a href="#conda-packaging">Conda Packaging</a></nav>
+<nav class="proj-index" aria-label="DevOps"><a href="#ansible-infrastructure-automation">Ansible Infrastructure Automation</a> <a href="#conda-pack-ci-cd-pipeline">conda-pack CI/CD Pipeline</a> <a href="#nsls-ii-collection-conda-environment-on-zenodo">NSLS-II Collection Conda Environment on Zenodo</a> <a href="#docker-image-for-building-conda-packages">Docker Image for Building Conda Packages</a> <a href="#conda-packaging">Conda Packaging</a></nav>
 
 <div class="proj-grid">
 <article class="proj-card" id="ansible-infrastructure-automation">
@@ -230,6 +230,13 @@
 <p class="proj-summary">Packed NSLS-II conda environments on Zenodo: 43 versions, 25,000+ downloads, and 22 TB served.</p>
 <details class="proj-more"><summary>More</summary><p>Packed conda environments for the NSLS-II experimental floor, released on Zenodo: 43 versions (2020–2025), with 25,000+ downloads and 22 TB of data served across all versions (as of December 2026). Citable via the concept DOI <a href="https://doi.org/10.5281/zenodo.4057062">10.5281/zenodo.4057062</a>.</p></details>
 <p class="proj-years">2020 – 2025</p>
+</article>
+<article class="proj-card" id="docker-image-for-building-conda-packages">
+<p class="proj-title"><a href="https://github.com/NSLS-II/debian-with-miniconda">Docker Image for Building Conda Packages</a></p>
+<div class="proj-media"><img src="../_static/gallery/debian-with-miniconda.svg" alt="Docker Image for Building Conda Packages" loading="lazy"></div>
+<p class="proj-summary">A Debian + Miniconda Docker image for building NSLS-II conda packages, rebuilt every weekday and pulled 111,000+ times from Docker Hub.</p>
+<details class="proj-more"><summary>More</summary><p>A Docker image with Debian 7, Miniconda, conda-build, and the system libraries that NSLS-II packages need (e.g., for xrt and hkl), used to build the <a href="https://github.com/NSLS-II/lightsource2-recipes">lightsource2-recipes</a> conda packages. A weekday cron job rebuilt it without cache and pushed <code>latest</code> and timestamped tags to <a href="https://hub.docker.com/r/nsls2/debian-with-miniconda">Docker Hub</a> (111,000+ pulls as of December 2026). Main contributor (2018–2019). Source: <a href="https://github.com/NSLS-II/debian-with-miniconda">NSLS-II/debian-with-miniconda</a>.</p></details>
+<p class="proj-years">2018 – 2019</p>
 </article>
 <article class="proj-card" id="conda-packaging">
 <p class="proj-title"><a href="https://github.com/orgs/conda-forge/teams?query=%40mrakitin">Conda Packaging</a></p>
