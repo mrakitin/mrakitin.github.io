@@ -16,7 +16,7 @@
 
 {% if pagename in page_pdfs %}
   {% set pdf_name, alt = page_pdfs[pagename] %}
-  {% set thumb = pdf_name | replace(".pdf", ".png") %}
+  {% set thumb = pdf_name | replace(".pdf", ".jpg") %}
   <div class="sidebar-pdf-widget">
     <a href="{{ pathto('_static/' + pdf_name, 1) }}">
       <img src="{{ pathto('_static/cv_thumbs/' + thumb, 1) }}" alt="{{ alt }}">
