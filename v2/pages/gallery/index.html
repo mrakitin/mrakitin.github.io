@@ -1021,7 +1021,7 @@
 </div>
 
 <h2 id="data-acquisition-beamline-automation">Data Acquisition &amp; Beamline Automation</h2>
-<nav class="proj-index" aria-label="Data Acquisition &amp; Beamline Automation"><a href="#bluesky-ecosystem">Bluesky Ecosystem</a> <a href="#ophyd-integrations">Ophyd Integrations</a> <a href="#laptop-webcam-as-an-ophyd-device">Laptop Webcam as an Ophyd Device</a> <a href="#basler-camera-integration-with-ophyd-and-bluesky">Basler Camera Integration with Ophyd and Bluesky</a> <a href="#timepix4-tempus-integration-with-ophyd">Timepix4/TEMPUS Integration with Ophyd</a> <a href="#python-epics-iocs-caproto">Python EPICS IOCs (caproto)</a> <a href="#germ-detector-simulator-zmq-in-udp-out">GeRM Detector Simulator: ZMQ In, UDP Out</a> <a href="#bluesky-queue-server">Bluesky Queue Server</a> <a href="#mcp-servers-for-bluesky-queue-server-and-tiled">MCP Servers for Bluesky Queue Server and Tiled</a> <a href="#flyscanning">Flyscanning</a></nav>
+<nav class="proj-index" aria-label="Data Acquisition &amp; Beamline Automation"><a href="#bluesky-ecosystem">Bluesky Ecosystem</a> <a href="#ophyd-integrations">Ophyd Integrations</a> <a href="#laptop-webcam-as-an-ophyd-device">Laptop Webcam as an Ophyd Device</a> <a href="#basler-camera-integration-with-ophyd-and-bluesky">Basler Camera Integration with Ophyd and Bluesky</a> <a href="#timepix4-tempus-integration-with-ophyd">Timepix4/TEMPUS Integration with Ophyd</a> <a href="#python-epics-iocs-caproto">Python EPICS IOCs (caproto)</a> <a href="#germ-detector-simulator-zmq-in-udp-out">GeRM Detector Simulator: ZMQ In, UDP Out</a> <a href="#bluesky-queue-server">Bluesky Queue Server</a> <a href="#mcp-servers-for-bluesky-queue-server-and-tiled">MCP Servers for Bluesky Queue Server and Tiled</a> <a href="#cms-beamline-controls-in-containers">CMS Beamline Controls in Containers</a> <a href="#flyscanning">Flyscanning</a></nav>
 
 <div class="proj-grid">
 <article class="proj-card" id="bluesky-ecosystem">
@@ -1086,6 +1086,13 @@
 <p class="proj-summary">MCP servers for the Bluesky Queue Server and Tiled, so an LLM can run Bluesky plans and plot the results.</p>
 <details class="proj-more"><summary>More</summary><p>Unofficial Model Context Protocol (MCP) servers for the <a href="https://github.com/mrakitin/bluesky-queueserver-mcp">Bluesky Queue Server</a> and <a href="https://github.com/mrakitin/bluesky-tiled-mcp">Tiled</a>, letting a user ask an LLM to execute a Bluesky plan and visualize the results. Shown: a local LLM in LM Studio queues and runs a <code>count</code> plan, then retrieves the run from Tiled and plots it. Related APS work: <a href="https://github.com/BCDA-APS/bait_mcp">bait_mcp</a>.</p></details>
 <p class="proj-years">2026</p>
+</article>
+<article class="proj-card" id="cms-beamline-controls-in-containers">
+<p class="proj-title"><a href="https://github.com/NSLS2/cms-epics-containers">CMS Beamline Controls in Containers</a></p>
+<div class="proj-media"><img src="../../_static/gallery/cms-epics-containers.svg" alt="CMS Beamline Controls in Containers" loading="lazy"></div>
+<p class="proj-summary">Container-based EPICS controls for the NSLS-II CMS beamline: an emulated Pilatus detector IOC and a simulated controls environment for realistic testing of LLM-written code.</p>
+<details class="proj-more"><summary>More</summary><p>A Docker Compose deployment of <a href="https://epics-containers.github.io">epics-containers</a> IOCs that reproduces the controls environment of the NSLS-II 11-BM Complex Materials Scattering (CMS) beamline: an areaDetector IOC set up with the PV names and plugins of the CMS Pilatus 2M detector, simulated motors, a Channel Access gateway, and Phoebus screens. It provides the EPICS side of the beamline digital twin used to evaluate control code written by over 30 LLMs in <a href="https://arxiv.org/abs/2511.09964">van der Vleuten et al., arXiv:2511.09964 (2025)</a> (EnvTrace). Source: <a href="https://github.com/NSLS2/cms-epics-containers">NSLS2/cms-epics-containers</a>.</p></details>
+<p class="proj-years">2025</p>
 </article>
 <article class="proj-card" id="flyscanning">
 <p class="proj-title">Flyscanning</p>
@@ -1274,7 +1281,7 @@
       <div class="md-copyright">
   
     <div class="md-copyright__highlight">
-      Built: December 6, 2026 at 21:25 EST
+      Built: December 6, 2026 at 21:33 EST
     </div>
   
   
