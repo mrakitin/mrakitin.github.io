@@ -1,7 +1,7 @@
 # Computer Skills
 
 <div class="page-pdf-block">
-<a href="../_static/RakitinM_skills.pdf"><img src="../_static/cv_thumbs/RakitinM_skills.png" alt="Skills PDF"></a>
+<a href="../_static/RakitinM_skills.pdf"><img src="../_static/cv_thumbs/RakitinM_skills.jpg" alt="Skills PDF"></a>
 <p><strong><a href="../_static/RakitinM_skills.pdf">📥 Download PDF</a></strong></p>
 </div>
 

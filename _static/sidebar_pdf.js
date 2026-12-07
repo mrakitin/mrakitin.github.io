@@ -45,7 +45,7 @@
     var entry = pagePdfs[slug];
     var pdfName = entry[0];
     var alt = entry[1];
-    var thumbName = pdfName.replace(".pdf", ".png");
+    var thumbName = pdfName.replace(".pdf", ".jpg");
     // Navigate from /v2/pages/<slug>/ up two levels to /v2/
     var base = parts.slice(0, -2).join("/") + "/";
 

@@ -1,7 +1,7 @@
 # Experience
 
 <div class="page-pdf-block">
-<a href="../_static/RakitinM_jobs.pdf"><img src="../_static/cv_thumbs/RakitinM_jobs.png" alt="Experience PDF"></a>
+<a href="../_static/RakitinM_jobs.pdf"><img src="../_static/cv_thumbs/RakitinM_jobs.jpg" alt="Experience PDF"></a>
 <p><strong><a href="../_static/RakitinM_jobs.pdf">📥 Download PDF</a></strong></p>
 </div>
 

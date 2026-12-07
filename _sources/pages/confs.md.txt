@@ -1,7 +1,7 @@
 # Conferences & Talks
 
 <div class="page-pdf-block">
-<a href="../_static/RakitinM_confs.pdf"><img src="../_static/cv_thumbs/RakitinM_confs.png" alt="Conferences PDF"></a>
+<a href="../_static/RakitinM_confs.pdf"><img src="../_static/cv_thumbs/RakitinM_confs.jpg" alt="Conferences PDF"></a>
 <p><strong><a href="../_static/RakitinM_confs.pdf">📥 Download PDF</a></strong></p>
 </div>
 

@@ -1,7 +1,7 @@
 # References
 
 <div class="page-pdf-block">
-<a href="../_static/RakitinM_refs.pdf"><img src="../_static/cv_thumbs/RakitinM_refs.png" alt="References PDF"></a>
+<a href="../_static/RakitinM_refs.pdf"><img src="../_static/cv_thumbs/RakitinM_refs.jpg" alt="References PDF"></a>
 <p><strong><a href="../_static/RakitinM_refs.pdf">📥 Download PDF</a></strong></p>
 </div>
 

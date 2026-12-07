@@ -1,7 +1,7 @@
 # Publications
 
 <div class="page-pdf-block">
-<a href="../_static/RakitinM_pubs.pdf"><img src="../_static/cv_thumbs/RakitinM_pubs.png" alt="Publications PDF"></a>
+<a href="../_static/RakitinM_pubs.pdf"><img src="../_static/cv_thumbs/RakitinM_pubs.jpg" alt="Publications PDF"></a>
 <p><strong><a href="../_static/RakitinM_pubs.pdf">📥 Download PDF</a></strong></p>
 </div>
 

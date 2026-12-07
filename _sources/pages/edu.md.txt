@@ -1,7 +1,7 @@
 # Education
 
 <div class="page-pdf-block">
-<a href="../_static/RakitinM_edu.pdf"><img src="../_static/cv_thumbs/RakitinM_edu.png" alt="Education PDF"></a>
+<a href="../_static/RakitinM_edu.pdf"><img src="../_static/cv_thumbs/RakitinM_edu.jpg" alt="Education PDF"></a>
 <p><strong><a href="../_static/RakitinM_edu.pdf">📥 Download PDF</a></strong></p>
 </div>
 
