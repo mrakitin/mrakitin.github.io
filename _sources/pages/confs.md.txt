@@ -128,6 +128,11 @@ Workshop 4 — “Scientific Python for Data Acquisition, Management, and
 Analysis”,
 Brookhaven National Laboratory, Upton, NY
 
+**<span class="cv-date">Apr 2023</span>**
+*DOE Cross-facility Workflows Training*
+![GitHub](../_static/logos/github.svg){.site-icon} [CrossFacilityWorkflows/DOE-HPC-workflow-training](https://github.com/CrossFacilityWorkflows/DOE-HPC-workflow-training/),
+ALCF, NERSC, and OLCF joint training, remote participation
+
 **<span class="cv-date">Mar 2023</span>**
 *AE124: Simulation-aided Instrument Optimization using
 Artificial Intelligence and Machine Learning Methods*
