@@ -10,6 +10,8 @@
 
 ## 2025
 
+**63.** N. van der Vleuten, A. Flores, S. Mathur, <u>M. Rakitin</u>, T. Hopkins, K. G. Yager, E. H. R. Tsai. "EnvTrace: Simulation-Based Semantic Evaluation of LLM Code via Execution Trace Alignment – Demonstrated at Synchrotron Beamlines." *arXiv preprint arXiv:2511.09964* (2025). [DOI: 10.48550/arXiv.2511.09964](https://doi.org/10.48550/arXiv.2511.09964)
+
 **62.** Z. Lentz, R. Tang-Kong, <u>M. Rakitin</u>, T. Morris, S. Miskovich. "ML-assisted beamline optimization at LCLS." *Proc. 20th Int. Conf. Accel. Large Exp. Phys. Control Syst. (ICALEPCS'25)*, 1873–1877 (2025). [DOI: 10.18429/JACoW-ICALEPCS2025-FRAG001](https://doi.org/10.18429/JACoW-ICALEPCS2025-FRAG001)
 
 **61.** D. Gavrilov, T. A. Caswell, A. J. Sligar, <u>M. Rakitin</u>. "Bluesky Queue Server for beamline control at NSLS-II." *Proc. 20th Int. Conf. Accel. Large Exp. Phys. Control Syst. (ICALEPCS'25)*, 1706–1710 (2025). [DOI: 10.18429/JACoW-ICALEPCS2025-THPD053](https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD053)
