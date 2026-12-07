@@ -22,6 +22,7 @@
     awards: ["RakitinM_awards.pdf", "Awards PDF"],
     skills: ["RakitinM_skills.pdf", "Skills PDF"],
     refs:   ["RakitinM_refs.pdf",   "References PDF"],
+    gallery: ["RakitinM_projects.pdf", "Projects PDF"],
   };
 
   function injectWidget() {
