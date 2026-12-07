@@ -1021,7 +1021,7 @@
 </div>
 
 <h2 id="data-acquisition-beamline-automation">Data Acquisition &amp; Beamline Automation</h2>
-<nav class="proj-index" aria-label="Data Acquisition &amp; Beamline Automation"><a href="#bluesky-ecosystem">Bluesky Ecosystem</a> <a href="#ophyd-integrations">Ophyd Integrations</a> <a href="#laptop-webcam-as-an-ophyd-device">Laptop Webcam as an Ophyd Device</a> <a href="#basler-camera-integration-with-ophyd-and-bluesky">Basler Camera Integration with Ophyd and Bluesky</a> <a href="#timepix4-tempus-integration-with-ophyd">Timepix4/TEMPUS Integration with Ophyd</a> <a href="#python-epics-iocs-caproto">Python EPICS IOCs (caproto)</a> <a href="#bluesky-queue-server">Bluesky Queue Server</a> <a href="#mcp-servers-for-bluesky-queue-server-and-tiled">MCP Servers for Bluesky Queue Server and Tiled</a> <a href="#flyscanning">Flyscanning</a></nav>
+<nav class="proj-index" aria-label="Data Acquisition &amp; Beamline Automation"><a href="#bluesky-ecosystem">Bluesky Ecosystem</a> <a href="#ophyd-integrations">Ophyd Integrations</a> <a href="#laptop-webcam-as-an-ophyd-device">Laptop Webcam as an Ophyd Device</a> <a href="#basler-camera-integration-with-ophyd-and-bluesky">Basler Camera Integration with Ophyd and Bluesky</a> <a href="#timepix4-tempus-integration-with-ophyd">Timepix4/TEMPUS Integration with Ophyd</a> <a href="#python-epics-iocs-caproto">Python EPICS IOCs (caproto)</a> <a href="#germ-detector-simulator-zmq-in-udp-out">GeRM Detector Simulator: ZMQ In, UDP Out</a> <a href="#bluesky-queue-server">Bluesky Queue Server</a> <a href="#mcp-servers-for-bluesky-queue-server-and-tiled">MCP Servers for Bluesky Queue Server and Tiled</a> <a href="#flyscanning">Flyscanning</a></nav>
 
 <div class="proj-grid">
 <article class="proj-card" id="bluesky-ecosystem">
@@ -1065,6 +1065,13 @@
 <p class="proj-summary">EPICS IOCs written in Python with caproto, exposing non-EPICS hardware and data saving as PVs at NSLS-II beamlines.</p>
 <details class="proj-more"><summary>More</summary><p>EPICS IOCs written in Python with caproto, exposing non-EPICS hardware and data-saving logic as PVs: the <a href="https://github.com/NSLS2/hextools/blob/v0.2.0/src/hextools/germ/caproto_ioc.py">GeRM detector IOC</a> for the NSLS-II HEX beamline (hextools), and the <a href="https://github.com/NSLS2/nsls2-python-iocs/">nsls2-python-iocs</a> collection (e.g., Zebra and axis IOCs used at SRX).</p></details>
 <p class="proj-years">2024 – present</p>
+</article>
+<article class="proj-card" id="germ-detector-simulator-zmq-in-udp-out">
+<p class="proj-title"><a href="https://mrakitin.github.io/zmq-in-udp-out-simulator/">GeRM Detector Simulator: ZMQ In, UDP Out</a></p>
+<div class="proj-media"><img src="../../_static/gallery/zmq-udp-simulator.svg" alt="GeRM Detector Simulator: ZMQ In, UDP Out" loading="lazy"></div>
+<p class="proj-summary">A Python simulator of the NSLS-II GeRM detector: ZMQ commands in, UDP event data out in the real wire format, driven by an EPICS areaDetector IOC.</p>
+<details class="proj-more"><summary>More</summary><p>A Python simulator for the <a href="https://github.com/NSLS2/Mars_DDM">GeRM (Germanium Readout Module) detector</a> developed at NSLS-II: it accepts configuration and acquisition commands on a ZMQ REP socket and emits simulated event data as UDP datagrams in the real GeRM wire format. An EPICS areaDetector IOC (ADGerm) bridges it to the control system, with a Phoebus screen for operators; acquisitions stream to HDF5 files read back with h5py, NeXpy, and Tiled, and a notebook drives the whole chain with Ophyd and Bluesky. This lets the detector software be developed and tested end to end without the detector. Detector reference: <a href="https://doi.org/10.1088/1748-0221/13/04/C04030">Rumaiz et al., J. Instrum. <strong>13</strong>, C04030 (2018)</a>. <a href="https://mrakitin.github.io/zmq-in-udp-out-simulator/">Documentation</a> and <a href="https://github.com/mrakitin/zmq-in-udp-out-simulator">source</a>.</p></details>
+<p class="proj-years">2026</p>
 </article>
 <article class="proj-card" id="bluesky-queue-server">
 <p class="proj-title"><a href="https://blueskyproject.io/bluesky-queueserver/">Bluesky Queue Server</a></p>
@@ -1267,7 +1274,7 @@
       <div class="md-copyright">
   
     <div class="md-copyright__highlight">
-      Built: December 6, 2026 at 21:00 EST
+      Built: December 6, 2026 at 21:25 EST
     </div>
   
   
