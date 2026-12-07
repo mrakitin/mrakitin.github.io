@@ -547,8 +547,6 @@ body::before {
                 mask-size: 170px auto, 105px auto, 175px auto, 135px auto, 120px auto, 130px auto;
     }
 }
-/* Below 1400px the margins are too narrow and the drawings would sit behind
-   the text, so hide them. */
-@media (max-width: 1399px) {
+@media (max-width: 720px) {
     body::before { display: none; }
 }
