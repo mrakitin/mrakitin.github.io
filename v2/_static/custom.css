@@ -248,10 +248,14 @@
     align-items: stretch;
 }
 
+/* The picture keeps its full height: a taller picture makes the card taller
+   (MkDocs Material already did this via its own img rule). If the text is
+   taller than the picture, the picture stretches to the card's height and
+   only its sides are cropped. */
 .news-preview-thumb {
     width: 220px;
     min-width: 220px;
-    height: 140px;
+    height: auto;
     object-fit: cover;
     display: block;
     flex-shrink: 0;
@@ -282,7 +286,7 @@
 
 @media (max-width: 600px) {
     .news-preview-card > a { flex-direction: column; }
-    .news-preview-thumb { width: 100%; height: 180px; min-width: unset; }
+    .news-preview-thumb { width: 100%; height: auto; min-width: unset; }
 }
 
 /* ── Awards page: certificate thumbnails (click opens the PDF) ─────────────── */
