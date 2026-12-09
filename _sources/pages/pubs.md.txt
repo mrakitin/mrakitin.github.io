@@ -154,9 +154,9 @@
 
 ## 2011
 
-**4.** A. V. Ursaeva, <u>M. S. Rakitin</u>, G. E. Ruzanova, A. A. Mirzoev. "*Ab initio* study of hydrogen interaction with point defects in bcc iron." *Bulletin of the South Ural State University: Math., Mech. and Phys.*, 114–119 (2011). [Link](https://vestnik.susu.ru/mmph/issue/viewFile/46/22#page=114)
+**4.** A. V. Ursaeva, <u>M. S. Rakitin</u>, G. E. Ruzanova, A. A. Mirzoev. "*Ab initio* study of hydrogen interaction with point defects in bcc iron." *Bulletin of the South Ural State University: Math., Mech. and Phys.*, 114–119 (2011). [Link](https://vestnik.susu.ru/mmph/issue/view/46/22)
 
-**3.** A. A. Mirzoev, D. A. Mirzaev, <u>M. S. Rakitin</u>. "Impurities influence on dissolution of hydrogen in bcc iron." *Bulletin of the South Ural State University: Math., Mech. and Phys.*, 77–83 (2011). [Link](https://vestnik.susu.ru/mmph/issue/viewFile/46/22#page=77)
+**3.** A. A. Mirzoev, D. A. Mirzaev, <u>M. S. Rakitin</u>. "Impurities influence on dissolution of hydrogen in bcc iron." *Bulletin of the South Ural State University: Math., Mech. and Phys.*, 77–83 (2011). [Link](https://vestnik.susu.ru/mmph/issue/view/46/22)
 
 ## 2010
 
@@ -164,4 +164,4 @@
 
 ## 2005
 
-**1.** A. A. Mirzoev, M. M. Yalalov, <u>M. S. Rakitin</u>. "Dependence of TB-LMTO calculations accuracy on k-points number: effect of iterations mixing parameter using Broyden scheme." *Bulletin of the South Ural State University: Math., Phys. and Chem.*, 103–105 (2005). [Link](https://vestnik.susu.ru/mmph/issue/viewFile/36/12#page=103)
+**1.** A. A. Mirzoev, M. M. Yalalov, <u>M. S. Rakitin</u>. "Dependence of TB-LMTO calculations accuracy on k-points number: effect of iterations mixing parameter using Broyden scheme." *Bulletin of the South Ural State University: Math., Phys. and Chem.*, 103–105 (2005). [Link](https://vestnik.susu.ru/mmph/issue/view/36/12)
