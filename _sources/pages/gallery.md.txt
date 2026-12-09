@@ -206,9 +206,9 @@
 <p class="proj-years">2014</p>
 </article>
 <article class="proj-card" id="stokes-random-cell-generator-api">
-<p class="proj-title"><a href="https://uspex.stonybrook.edu">Stokes Random-Cell Generator API</a></p>
+<p class="proj-title"><a href="https://uspex-team.org">Stokes Random-Cell Generator API</a></p>
 <div class="proj-media"><img src="../_static/gallery/USPEX-api.png" alt="Stokes Random-Cell Generator API" loading="lazy"></div>
-<p class="proj-summary">Simplified REST API for on-the-fly generation of random crystal cells, part of USPEX online utilities at Stony Brook University.</p>
+<p class="proj-summary">Simplified REST API for on-the-fly generation of random crystal cells, part of the USPEX online utilities, then hosted at Stony Brook University.</p>
 <p class="proj-years">2015</p>
 </article>
 <article class="proj-card" id="uspex-online-tools-and-utilities">

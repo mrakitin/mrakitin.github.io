@@ -64,13 +64,4 @@ group of the Data Science and Systems Integration Division of NSLS-II, BNL.
 </a>
 </div>
 
-<div class="news-preview-card">
-<a href="https://als.lbl.gov/beamline-optics-and-modeling-school-bloms-2023/" target="_blank" rel="noopener">
-<img class="news-preview-thumb" src="https://als.lbl.gov/wp-content/uploads/2023/07/Full-group-BLOMS_20230530-150232_IMG_1859.jpg" loading="lazy" alt="">
-<div class="news-preview-body">
-<div class="news-preview-title">Beamline & Optics Modeling School (BLOMS) 2023</div>
-<div class="news-preview-desc">Invited teacher at the first ALS Beamline & Optics Modeling School: hands-on x-ray source and beamline modeling with SRW, Sirepo, and OASYS.</div>
-<div class="news-preview-meta">May 2023 · ALS</div>
-</div>
-</a>
-</div>
+[https://als.lbl.gov/beamline-optics-and-modeling-school-bloms-2023/](https://als.lbl.gov/beamline-optics-and-modeling-school-bloms-2023/)
