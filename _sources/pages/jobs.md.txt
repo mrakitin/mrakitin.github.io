@@ -9,7 +9,7 @@
 
 ## Nov 2017–present
 
-**Computational Scientist (RS-3 RS-5)**,
+**Computational Scientist (RS-3 → RS-5)**,
 *Data Acquisition and Detectors Group (formerly Data Acquisition,
 Management, and Analysis (DAMA) Group), Data Science and Systems Integration
 (DSSI) Division, NSLS-II, Brookhaven National Laboratory*,
