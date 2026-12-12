@@ -1,10 +1,13 @@
-# Computer Skills
+# Skills
 
 <div class="page-pdf-block">
 <a href="../_static/RakitinM_skills.pdf"><img src="../_static/cv_thumbs/RakitinM_skills.jpg" alt="Skills PDF"></a>
 <p><strong><a href="../_static/RakitinM_skills.pdf">📥 Download PDF</a></strong></p>
 </div>
 
+
+
+## Computer Skills
 
 **AI/ML**
 Bayesian and multi-objective optimization, Gaussian
@@ -59,3 +62,12 @@ GitHub, Git, SVN, CVS, Bazaar, Trac
 VASP, WIEN2k, Quantum Espresso, CASTEP,
 SIESTA, CP2K, FHI-aims, QuantumWise ATK, Tinker, GULP, LAMMPS, DMACRYS, Phonopy,
 TB-LMTO-ASA
+
+
+## Languages
+
+**English**
+Full working proficiency, fluent
+
+**Russian**
+Native language
