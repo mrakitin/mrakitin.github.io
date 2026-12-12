@@ -14,7 +14,6 @@
   "use strict";
 
   var pagePdfs = {
-    about:  ["RakitinM_CV.pdf",     "Full CV PDF"],
     jobs:   ["RakitinM_jobs.pdf",   "Experience PDF"],
     edu:    ["RakitinM_edu.pdf",    "Education PDF"],
     pubs:   ["RakitinM_pubs.pdf",   "Publications PDF"],

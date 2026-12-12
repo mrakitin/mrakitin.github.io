@@ -17,9 +17,9 @@
 :::{grid-item}
 :columns: 12 12 8 9
 
-**Max Rakitin, Ph.D.**
-Group Leader, Data Acquisition & Detectors Group,
-Data Science and Systems Integration Division, NSLS-II
+**Max Rakitin, Ph.D.** (a.k.a. Maksim S. Rakitin)\
+Group Leader, Data Acquisition & Detectors Group,\
+Data Science and Systems Integration Division, NSLS-II\
 Brookhaven National Laboratory, Upton, NY
 
 ![Email](_static/logos/email.svg){.site-icon} [mrakitin@bnl.gov](mailto:mrakitin@bnl.gov) · 
@@ -46,13 +46,14 @@ Brookhaven National Laboratory, Upton, NY
 :::
 ::::
 
----
+```{include} _includes/news.md
+```
 
 ```{toctree}
+:hidden:
 :maxdepth: 1
 :caption: Sections
 
-pages/about
 pages/gallery
 pages/awards
 pages/jobs
