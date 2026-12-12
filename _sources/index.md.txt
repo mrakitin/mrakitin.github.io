@@ -10,44 +10,57 @@
 :alt: Max Rakitin
 :width: 200px
 :align: center
+:class: profile-photo
 ```
 :::
 
 :::{grid-item}
 :columns: 12 12 8 9
 
-**Max Rakitin, Ph.D.**
-Group Leader, Data Acquisition & Detectors Group,
-Data Science and Systems Integration Division, NSLS-II
+**Max Rakitin, Ph.D.** (a.k.a. Maksim S. Rakitin)\
+Group Leader, Data Acquisition & Detectors Group,\
+Data Science and Systems Integration Division, NSLS-II\
 Brookhaven National Laboratory, Upton, NY
 
-✉ [mrakitin@bnl.gov](mailto:mrakitin@bnl.gov) · 
+![Email](_static/logos/email.svg){.site-icon} [mrakitin@bnl.gov](mailto:mrakitin@bnl.gov) · 
 ![BNL](_static/logos/bnl.png){.site-icon} [BNL](https://www.bnl.gov/staff/mrakitin) · 
 {octicon}`mark-github;1em` [mrakitin](https://github.com/mrakitin) · 
 ![LinkedIn](_static/logos/linkedin.svg){.site-icon} [LinkedIn](https://www.linkedin.com/in/mrakitin) · 
 ![ORCID](_static/logos/orcid.svg){.site-icon} [ORCID](https://orcid.org/0000-0003-3685-852X)
 
-The full document is also available as a PDF:
+<div class="pdf-previews">
+  <div class="pdf-item">
+    <a href="_static/RakitinM_CV.pdf"><img class="pdf-thumb" src="_static/cv_thumbs/RakitinM_CV.jpg" alt="Full CV"></a>
+    <p><strong><a href="_static/RakitinM_CV.pdf">Full CV (PDF)</a></strong></p>
+  </div>
+  <div class="pdf-item">
+    <a href="_static/RakitinM_bio.pdf"><img class="pdf-thumb" src="_static/cv_thumbs/RakitinM_bio.jpg" alt="Bio"></a>
+    <p><strong><a href="_static/RakitinM_bio.pdf">Bio (PDF)</a></strong></p>
+  </div>
+  <div class="pdf-item">
+    <a href="_static/RakitinM_pubs.pdf"><img class="pdf-thumb" src="_static/cv_thumbs/RakitinM_pubs.jpg" alt="Publications"></a>
+    <p><strong><a href="_static/RakitinM_pubs.pdf">Publications (PDF)</a></strong></p>
+  </div>
+</div>
 
-- {download}`Full CV (PDF) <_static/RakitinM_CV.pdf>`
-- {download}`Publications (PDF) <_static/RakitinM_pubs.pdf>`
 :::
 ::::
 
----
+```{include} _includes/news.md
+```
 
 ```{toctree}
+:hidden:
 :maxdepth: 1
 :caption: Sections
 
-pages/about
+pages/gallery
+pages/awards
 pages/jobs
 pages/edu
 pages/pubs
 pages/confs
-pages/awards
 pages/skills
 pages/langs
 pages/refs
-pages/gallery
 ```
