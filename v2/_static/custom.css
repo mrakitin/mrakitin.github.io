@@ -45,7 +45,7 @@
 /* Profile photo on home page */
 .profile-photo {
     width: 140px;
-    border-radius: 50%;
+    border-radius: 12px;
     display: block;
     margin: 0 auto 1rem;
 }
@@ -57,6 +57,31 @@
     gap: 2rem;
     align-items: start;
     margin-bottom: 2rem;
+}
+
+/* Home page title: starts where the text beside the photo starts.
+   MkDocs: after the .hero-grid photo column and gap (150px + 2rem).
+   Sphinx: the sphinx-design grid sits in a container with 0.75rem padding;
+   its row, with a 1rem gutter (sd-g-3), is 100% - 1.5rem + 1rem wide, and
+   gives the photo 4/12 of it from 768px and 3/12 from 992px. Narrower, the
+   photo sits above the text, and the title lines up with the container. */
+@media (min-width: 641px) {
+    h1#max-rakitin-curriculum-vitae {
+        padding-left: calc(150px + 2rem);
+    }
+}
+section#max-rakitin-curriculum-vitae > h1 {
+    padding-left: 0.75rem;
+}
+@media (min-width: 768px) {
+    section#max-rakitin-curriculum-vitae > h1 {
+        padding-left: calc(0.75rem + (100% - 0.5rem) * 4 / 12);
+    }
+}
+@media (min-width: 992px) {
+    section#max-rakitin-curriculum-vitae > h1 {
+        padding-left: calc(0.75rem + (100% - 0.5rem) * 3 / 12);
+    }
 }
 
 @media (max-width: 640px) {
@@ -173,11 +198,13 @@
 }
 
 /* ── PDF preview thumbnails on home page ───────────────────────────────────── */
+/* The home page's PDF thumbnails stay in one row: each takes up to 150px
+   and shrinks when the column is narrower (the MkDocs column is ~480px). */
 .pdf-previews {
     display: flex;
     flex-direction: row;
-    gap: 1.5rem;
-    flex-wrap: wrap;
+    gap: 1.25rem;
+    flex-wrap: nowrap;
     margin-top: 1rem;
     align-items: flex-start;
 }
@@ -187,11 +214,14 @@
     flex-direction: column;
     align-items: center;
     text-align: center;
+    flex: 0 1 150px;
+    min-width: 0;
 }
 
 .pdf-thumb {
     display: block;
-    width: 150px;
+    width: 100%;
+    max-width: 150px;
     height: auto;
     border: 1px solid var(--md-default-fg-color--lightest, #e0e0e0);
     border-radius: 4px;
