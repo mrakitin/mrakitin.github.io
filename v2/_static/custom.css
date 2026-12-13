@@ -745,6 +745,13 @@ body::before {
     margin-left: 0.25em;
 }
 .md-typeset .hat-icon { display: inline; }
+/* pydata-sphinx-theme's dark mode puts every image in the content on a white
+   card and dims it; the hats are transparent PNGs, so keep them as MkDocs
+   shows them. */
+html[data-theme="dark"] .bd-content img.hat-icon {
+    background-color: transparent;
+    filter: none;
+}
 .hat-btn .hat-icon,
 .md-typeset .hat-btn img.hat-icon { height: 1.3em; margin-left: 0; }
 /* Narrow bar (phones, or a narrow column beside the MkDocs PDF block): too
@@ -774,3 +781,112 @@ body::before {
 section[hidden], h2[hidden], .proj-grid[hidden], .proj-index[hidden] {
     display: none !important;
 }
+
+/* ── Christmas theme: a third choice beside light and dark ───────────────────
+   Light, on warm white, with red and pine green. MkDocs: the "christmas"
+   palette in mkdocs.yml (data-md-color-scheme). Sphinx: the Christmas item
+   of the color-mode menu, which keeps the light theme and adds data-xmas to
+   <html> (_static/xmas-theme.js). */
+[data-md-color-scheme="christmas"] {
+    --md-primary-fg-color:        #a8121d;
+    --md-primary-fg-color--light: #c62a33;
+    --md-primary-fg-color--dark:  #7d0c15;
+    --md-primary-bg-color:        #fffaf2;
+    --md-primary-bg-color--light: rgba(255, 250, 242, 0.7);
+    --md-accent-fg-color:         #1d6b3d;
+    --md-accent-fg-color--transparent: rgba(29, 107, 61, 0.1);
+    --md-default-bg-color:        #fffaf2;
+    --md-default-fg-color:        rgba(42, 26, 20, 0.87);
+    --md-typeset-a-color:         #a8121d;
+    --md-footer-bg-color:         #174f2e;
+    --md-footer-bg-color--dark:   #103a21;
+}
+html[data-xmas][data-theme="light"] {
+    --pst-color-primary:         #a8121d;
+    --pst-color-primary-bg:      #f9e3e2;
+    --pst-color-secondary:       #1d6b3d;
+    --pst-color-secondary-bg:    #e1f0e6;
+    --pst-color-accent:          #1d6b3d;
+    --pst-color-link:            #a8121d;
+    --pst-color-link-hover:      #1d6b3d;
+    --pst-color-background:      #fffaf2;
+    --pst-color-on-background:   #fffdf9;
+    --pst-color-surface:         #f8eedf;
+    --pst-color-on-surface:      #2a1a14;
+    --pst-color-border:          #ead9c2;
+    --pst-color-text-base:       #2a1a14;
+    --pst-color-text-muted:      #6b5a4e;
+    --pst-color-heading:         #7d0c15;
+}
+/* Candy-cane stripe along the top of the header, slowly moving right. The
+   header keeps a 5px top border and the stripe is drawn over it. One red,
+   white, green, white run is 20*sqrt(2) px long at 45 degrees, so it repeats
+   every 40px along the header and moving by 40px loops without a jump. */
+html[data-xmas] .bd-header,
+[data-md-color-scheme="christmas"] .md-header {
+    border-top: 5px solid #a8121d;
+}
+html[data-xmas] .bd-header::before,
+[data-md-color-scheme="christmas"] .md-header::before {
+    content: "";
+    position: absolute;
+    top: -5px;
+    left: 0;
+    right: 0;
+    height: 5px;
+    background: repeating-linear-gradient(-45deg,
+        #c62a33 0 8.08px, #fffaf2 8.08px 14.14px,
+        #1d6b3d 14.14px 22.22px, #fffaf2 22.22px 28.28px);
+    /* One 40px tile, repeated: sized to the whole header the gradient would
+       show its seam at the left end while it moves. */
+    background-size: 40px 5px;
+    animation: xmas-stripe 4s linear infinite;
+    pointer-events: none;
+}
+@keyframes xmas-stripe {
+    from { background-position: 0 0; }
+    to   { background-position: 40px 0; }
+}
+/* Headings in deep red, the date labels in green. */
+[data-md-color-scheme="christmas"] .md-typeset h1,
+[data-md-color-scheme="christmas"] .md-typeset h2 { color: #7d0c15; }
+html[data-xmas] .cv-date,
+[data-md-color-scheme="christmas"] .cv-date { color: #1d6b3d; }
+/* The science drawings in the margins turn pine green. */
+html[data-xmas] body::before,
+[data-md-color-scheme="christmas"] body::before {
+    background-color: #1d6b3d;
+    opacity: 0.1;
+}
+/* Light snow falling slowly behind the page; still if the reader has asked
+   for less motion. Two layers of dots on the page background (a layer
+   behind the body would be hidden by MkDocs' body background), drifting down
+   at different speeds. */
+html[data-xmas] body,
+body[data-md-color-scheme="christmas"] {
+    background-image:
+        radial-gradient(circle, rgba(150, 175, 200, 0.55) 1.6px, transparent 2.4px),
+        radial-gradient(circle, rgba(150, 175, 200, 0.4) 1px, transparent 1.8px);
+    background-size: 180px 180px, 110px 110px;
+    background-position: 0 0, 40px 60px;
+    background-attachment: fixed;
+    animation: xmas-snow 30s linear infinite;
+}
+@keyframes xmas-snow {
+    to { background-position: 60px 540px, 150px 500px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    html[data-xmas] body,
+    body[data-md-color-scheme="christmas"],
+    html[data-xmas] .bd-header::before,
+    [data-md-color-scheme="christmas"] .md-header::before { animation: none; }
+}
+/* The Projects photo wears the Santa hat when no other hat is chosen. */
+html[data-xmas] .hat-bar:not(:has(.hat-photo-alt.is-on)) .hat-photo-alt[data-hat="holiday"],
+[data-md-color-scheme="christmas"] .hat-bar:not(:has(.hat-photo-alt.is-on)) .hat-photo-alt[data-hat="holiday"] {
+    opacity: 1;
+}
+/* Sphinx: show the tree in the navbar button while the theme is on. */
+html[data-xmas] .theme-switch-button .theme-switch { display: none !important; }
+html[data-xmas] .theme-switch-button .theme-switch[data-mode="xmas"] { display: inline !important; }
+.theme-switch-button .theme-switch[data-mode="xmas"] { color: #1d6b3d; }
