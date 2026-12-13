@@ -358,6 +358,10 @@ section#max-rakitin-curriculum-vitae > h1 {
     text-decoration: none;
     white-space: nowrap;
 }
+/* Phones: a long project name may wrap, rather than run off the screen. */
+@media screen and (max-width: 480px) {
+    .proj-index a { white-space: normal; }
+}
 .proj-index a:hover {
     border-color: var(--pst-color-primary, var(--md-accent-fg-color, #1a73e8));
 }
@@ -658,9 +662,13 @@ body::before {
    bottom middle of the picture. */
 .hat-bar {
     display: flex;
+    flex-wrap: wrap;  /* narrow: the filters go under the photo, see below */
     align-items: flex-end;
     gap: 1.75rem;
     margin: 0.5rem 0 1.5rem;
+    /* Lets the @container rule below switch on the bar's own width, which
+       is what matters: in MkDocs the Projects PDF block floats beside it. */
+    container: hat-bar / inline-size;
 }
 /* MkDocs Material leaves a large margin under the page title; pull the
    bar up a little, so the photo comes right after the title. */
@@ -696,21 +704,13 @@ body::before {
     opacity: 1;
 }
 .hat-controls { flex: 0 0 auto; }
-/* Phones: smaller photo, and the filter list shrinks to the space left. */
-@media (max-width: 520px) {
-    .hat-bar { gap: 1rem; }
-    .hat-buttons { grid-template-columns: minmax(0, 1fr); }
-    .hat-photo { flex-basis: 100px; width: 100px; }
-    .hat-controls { flex: 1 1 auto; min-width: 0; }
-    .hat-btn { font-size: 0.85em; padding: 0.25rem 0.6rem; }
-}
 .hat-prompt {
     margin: 0 0 0.5rem !important;
     font-weight: 600;
 }
 .hat-buttons {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, max-content)); /* two columns */
+    grid-template-columns: repeat(2, max-content); /* two columns */
     gap: 0.4rem 0.5rem;
 }
 .hat-btn {
@@ -724,6 +724,7 @@ body::before {
     background: transparent;
     border: 1px solid var(--pst-color-border, var(--md-default-fg-color--lightest, #ccc));
     border-radius: 999px;
+    white-space: nowrap;  /* a label never breaks or spills out of its pill */
     cursor: pointer;
 }
 .hat-btn:hover {
@@ -745,6 +746,29 @@ body::before {
 .md-typeset .hat-icon { display: inline; }
 .hat-btn .hat-icon,
 .md-typeset .hat-btn img.hat-icon { height: 1.3em; margin-left: 0; }
+/* Narrow bar (phones, or a narrow column beside the MkDocs PDF block): too
+   little room for the photo and a two-column list side by side. A smaller
+   photo with the question next to it, and the filters below at full width,
+   wrapping onto as many rows as they need. 530px is about the width the
+   wide layout needs (photo, gap and the two columns of filters). Placed
+   after the rules above, so it overrides them. */
+@container hat-bar (max-width: 530px) {
+    .hat-photo { flex-basis: 96px; width: 96px; }
+    .hat-controls { display: contents; }
+    .hat-prompt { flex: 1 1 0; min-width: 0; }
+    .hat-buttons {
+        flex: 1 1 100%;
+        display: flex;
+        flex-wrap: wrap;
+        margin-top: -0.75rem;  /* the bar's gap is too wide between rows */
+    }
+    .hat-btn { padding: 0.3rem 0.7rem; }
+}
+/* MkDocs on phones: the in-page Projects PDF block floats right and would
+   leave the bar a strip a few words wide; start the bar below it. */
+@media screen and (max-width: 600px) {
+    .md-content .hat-bar { clear: right; }
+}
 .hat-bar [hidden], .proj-card[hidden], .proj-index a[hidden],
 section[hidden], h2[hidden], .proj-grid[hidden], .proj-index[hidden] {
     display: none !important;
