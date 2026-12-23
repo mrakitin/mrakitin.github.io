@@ -14,8 +14,7 @@ Source for https://mrakitin.github.io/feedstocks-dashboard/.
   - CI of the latest default-branch commit: GitHub check runs (Azure Pipelines,
     GitHub Actions, ...) and legacy commit statuses; linter and bot checks are ignored.
 - `.github/workflows/feedstocks-dashboard.yml` runs it twice a day (and on demand from the
-  Actions tab) and commits `data.json` to `main`. On pull requests it only uploads the
-  data as an artifact.
+  Actions tab) and commits `data.json` to `main`. On pull requests it commits the data to the PR branch (same-repo PRs only).
 
 New feedstocks: add the name to `feedstocks.txt`, or add a repository secret
 `FEEDSTOCKS_SEARCH_TOKEN` (a personal token that may use GitHub code search) so the

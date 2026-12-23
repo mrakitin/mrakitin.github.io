@@ -53,6 +53,8 @@ BOTS = {
     "dependabot[bot]",
 }
 
+SKIP_CI = re.compile(r"\[(ci skip|skip ci|cf admin skip)\]|\*\*\*NO_CI\*\*\*|\[skip actions\]", re.I)
+
 # Check runs / statuses that say nothing about whether packages build.
 IGNORED_CHECKS = re.compile(r"linter|automerge|webservices|rerender|lint", re.I)
 
@@ -248,24 +250,38 @@ def newer(a, b):
     return version_key(a) > version_key(b)
 
 
-def sharded(top, name, n=5):
-    h = hashlib.sha256(name.encode("utf-8")).hexdigest()
-    return "/".join([top, *h[:n], f"{name}.json"])
+def graph_paths(top, name, n=5):
+    """Candidate paths of a cf-graph file (sharded by hash of the file name, or flat)."""
+    fname = f"{name}.json"
+    out = []
+    for algo, key in (("sha1", fname), ("sha256", fname), ("sha1", name), ("sha256", name)):
+        h = hashlib.new(algo, key.encode("utf-8")).hexdigest()
+        out.append("/".join([top, *h[:n], fname]))
+    out.append(f"{top}/{fname}")
+    return out
+
+
+_GRAPH_LAYOUT = {"index": None}
 
 
 def bot_version(name):
     """Latest upstream version the regro autotick bot has seen, if any."""
-    for path in (sharded("versions", name), f"versions/{name}.json"):
+    paths = graph_paths("versions", name)
+    idx = _GRAPH_LAYOUT["index"]
+    order = [paths[idx]] + [p for i, p in enumerate(paths) if i != idx] if idx is not None else paths
+    for path in order:
         text = raw_text(f"{CF_GRAPH}/{path}")
-        if text:
-            try:
-                data = json.loads(text)
-            except ValueError:
-                continue
-            v = data.get("new_version")
-            if v and v is not False:
-                return str(v)
+        if not text:
+            continue
+        if _GRAPH_LAYOUT["index"] is None:
+            _GRAPH_LAYOUT["index"] = paths.index(path)
+            print(f"  cf-graph versions layout: {path}", file=sys.stderr)
+        try:
+            data = json.loads(text)
+        except ValueError:
             return None
+        v = data.get("new_version")
+        return str(v) if v and v is not False else None
     return None
 
 
@@ -448,20 +464,37 @@ def collect(repo, maintainer, channel):
     except RuntimeError as exc:
         row["errors"].append(f"pulls: {exc}")
 
-    # CI on the latest default-branch commit
+    # CI: latest default-branch commit that ran CI. conda-forge admin/bot commits
+    # such as "[ci skip] ***NO_CI***" run nothing, so skip past them.
     try:
-        commit = gh_json(f"/repos/{ORG}/{repo}/commits/{branch}")
-        sha = commit["sha"]
+        commits = gh_json(f"/repos/{ORG}/{repo}/commits", params={"sha": branch, "per_page": 20})
+        head = commits[0]
         row["head"] = {
-            "sha": sha,
-            "date": commit["commit"]["committer"]["date"],
-            "message": commit["commit"]["message"].splitlines()[0][:120],
-            "url": commit["html_url"],
+            "sha": head["sha"],
+            "date": head["commit"]["committer"]["date"],
+            "message": head["commit"]["message"].splitlines()[0][:120],
+            "url": head["html_url"],
         }
-        overall, systems = ci_state(repo, sha)
-        row["ci"] = overall
-        row["ci_systems"] = systems
-    except RuntimeError as exc:
+        row["ci"], row["ci_systems"], row["ci_commit"] = "none", {}, None
+        tried = 0
+        for i, c in enumerate(commits):
+            if SKIP_CI.search(c["commit"]["message"]):
+                continue
+            overall, systems = ci_state(repo, c["sha"])
+            tried += 1
+            if systems:
+                row["ci"], row["ci_systems"] = overall, systems
+                row["ci_commit"] = {
+                    "sha": c["sha"],
+                    "date": c["commit"]["committer"]["date"],
+                    "message": c["commit"]["message"].splitlines()[0][:120],
+                    "url": c["html_url"],
+                    "behind": i,
+                }
+                break
+            if tried >= 3:
+                break
+    except (RuntimeError, IndexError, KeyError) as exc:
         row["ci"] = "unknown"
         row["errors"].append(f"ci: {exc}")
 
@@ -475,6 +508,7 @@ def collect(repo, maintainer, channel):
 def search_feedstocks(maintainer):
     """Find feedstocks whose recipe mentions the maintainer. Needs a token that may use code search."""
     found = set()
+    waited = False
     for fname in ("meta.yaml", "recipe.yaml"):
         page = 1
         while page <= 10:
@@ -483,6 +517,12 @@ def search_feedstocks(maintainer):
                     "q": f"{maintainer} org:{ORG} filename:{fname}",
                     "per_page": 100, "page": page})
             except RuntimeError as exc:
+                m = re.search(r"try again in ([\d.]+)s", str(exc))
+                if m and float(m.group(1)) <= 400 and not waited:
+                    waited = True
+                    print(f"  code search rate limited; waiting {m.group(1)} s", file=sys.stderr)
+                    time.sleep(float(m.group(1)) + 2)
+                    continue
                 print(f"  code search unavailable ({fname}): {str(exc)[:160]}", file=sys.stderr)
                 return None
             items = data.get("items", [])
@@ -547,7 +587,7 @@ def main():
             "recipe_version": "recipe/meta.yaml or recipe/recipe.yaml on the default branch",
             "released_version": "conda.anaconda.org/conda-forge channeldata.json (latest version on the channel)",
             "upstream_version": "regro autotick bot (regro/cf-graph-countyfair versions)",
-            "ci": "GitHub check runs (e.g. Azure Pipelines, GitHub Actions) and commit statuses on the latest default-branch commit; linter and bot checks are ignored",
+            "ci": "GitHub check runs (e.g. Azure Pipelines, GitHub Actions) and commit statuses on the latest default-branch commit that ran CI (commits marked [ci skip] / ***NO_CI*** are skipped); linter and bot checks are ignored",
             "prs": "open pull requests on the feedstock",
         },
         "channeldata_available": bool(channel),

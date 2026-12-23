@@ -19,7 +19,7 @@
     failure: { cls: "critical", icon: "✕", label: "Failing" },
     pending: { cls: "warning", icon: "•", label: "Running" },
     neutral: { cls: "neutral", icon: "–", label: "Skipped" },
-    none: { cls: "neutral", icon: "–", label: "No CI" },
+    none: { cls: "neutral", icon: "–", label: "No CI" },  // no checks on the last 20 commits
     unknown: { cls: "neutral", icon: "?", label: "Unknown" },
   };
   const CI_RANK = { failure: 4, pending: 3, unknown: 2, none: 1, neutral: 1, success: 0 };
@@ -112,11 +112,12 @@
   function ciBadge(r) {
     const s = CI[r.ci] || CI.unknown;
     const systems = Object.entries(r.ci_systems || {});
+    const back = r.ci_commit && r.ci_commit.behind ? `\n(from ${r.ci_commit.behind} commit${r.ci_commit.behind > 1 ? "s" : ""} back; newer ones skip CI)` : "";
     const title = systems.length
-      ? systems.map(([k, v]) => k + ": " + v.state).join("\n")
+      ? systems.map(([k, v]) => k + ": " + v.state).join("\n") + back
       : r.ci === "none" ? "No checks or statuses on the latest commit" : "";
     const url = (systems.find(([, v]) => v.state === "failure") || systems[0] || [null, {}])[1].url ||
-      (r.head ? r.head.url : r.url);
+      (r.ci_commit ? r.ci_commit.url : r.head ? r.head.url : r.url);
     return `<a class="status ${s.cls}" href="${esc(url)}" title="${esc(title)}" onclick="event.stopPropagation()"><span class="dot" aria-hidden="true">${s.icon}</span>${s.label}</a>`;
   }
 
@@ -159,7 +160,10 @@
     const systems = Object.entries(r.ci_systems || {});
     const ciList = systems.length
       ? `<ul>${systems.map(([k, v]) => `<li>${v.url ? `<a href="${esc(v.url)}">${esc(k)}</a>` : esc(k)}: ${esc((CI[v.state] || CI.unknown).label.toLowerCase())}</li>`).join("")}</ul>`
-      : `<p class="muted">No CI results on the latest commit.</p>`;
+      : `<p class="muted">No CI results on the latest commits.</p>`;
+    const ciFrom = r.ci_commit
+      ? `<p class="muted">From <a href="${esc(r.ci_commit.url)}">${esc(r.ci_commit.sha.slice(0, 7))}</a> · ${esc(r.ci_commit.message)} (${fmtDate(r.ci_commit.date)})${r.ci_commit.behind ? `; the ${r.ci_commit.behind} newer commit${r.ci_commit.behind > 1 ? "s" : ""} skip CI` : ""}</p>`
+      : "";
     const facts = [
       r.head ? `Latest commit: <a href="${esc(r.head.url)}">${esc(r.head.message)}</a> (${fmtDate(r.head.date)})` : "",
       r.recipe_format ? `Recipe format: ${esc(r.recipe_format)}` : "",
@@ -170,7 +174,7 @@
     ].filter(Boolean);
     return `<tr class="details"><td colspan="8"><div class="details-grid">
       <div><h4>Open pull requests</h4>${prList}</div>
-      <div><h4>CI on ${esc(r.branch || "main")}</h4>${ciList}<h4 style="margin-top:10px">Details</h4><ul>${facts.map((f) => `<li>${f}</li>`).join("")}</ul></div>
+      <div><h4>CI on ${esc(r.branch || "main")}</h4>${ciList}${ciFrom}<h4 style="margin-top:10px">Details</h4><ul>${facts.map((f) => `<li>${f}</li>`).join("")}</ul></div>
     </div></td></tr>`;
   }
 

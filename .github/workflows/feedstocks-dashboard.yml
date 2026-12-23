@@ -22,7 +22,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: feedstocks-dashboard-${{ github.event_name == 'pull_request' && github.ref || 'main' }}
+  group: feedstocks-dashboard-${{ github.head_ref || 'main' }}
   cancel-in-progress: false
 
 jobs:
@@ -32,6 +32,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          # On a pull request, work on the PR branch itself (not the merge ref) so the
+          # fresh data.json can be committed to it.
+          ref: ${{ github.head_ref || github.ref }}
           fetch-depth: 1
 
       - uses: actions/setup-python@v5
@@ -49,15 +52,11 @@ jobs:
             --list .github/feedstocks-dashboard/feedstocks.txt \
             --out feedstocks-dashboard/data.json
 
-      - name: Upload data (pull requests)
-        if: github.event_name == 'pull_request'
-        uses: actions/upload-artifact@v4
-        with:
-          name: feedstocks-dashboard-data
-          path: feedstocks-dashboard/data.json
-
       - name: Commit data.json
-        if: github.event_name != 'pull_request'
+        # Skip pull requests from forks: their token can't push.
+        if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+        env:
+          TARGET: ${{ github.head_ref || 'main' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -69,8 +68,8 @@ jobs:
           git commit -m "Update feedstocks dashboard data"
           # The CV deploy also pushes to main; rebase and retry if we raced it.
           for i in 1 2 3 4 5; do
-            if git push origin HEAD:main; then exit 0; fi
+            if git push origin "HEAD:$TARGET"; then exit 0; fi
             sleep $((i * 10))
-            git pull --rebase origin main
+            git pull --rebase origin "$TARGET"
           done
           exit 1
