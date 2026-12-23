@@ -1,0 +1,6355 @@
+{
+ "generated_at": "2026-12-23T11:18:27+00:00",
+ "maintainer": "mrakitin",
+ "sources": {
+  "recipe_version": "recipe/meta.yaml or recipe/recipe.yaml on the default branch",
+  "released_version": "conda.anaconda.org/conda-forge channeldata.json (latest version on the channel)",
+  "upstream_version": "regro autotick bot (regro/cf-graph-countyfair versions)",
+  "ci": "GitHub check runs (e.g. Azure Pipelines, GitHub Actions) and commit statuses on the latest default-branch commit that ran CI (commits marked [ci skip] / ***NO_CI*** are skipped); linter and bot checks are ignored",
+  "prs": "open pull requests on the feedstock"
+ },
+ "channeldata_available": true,
+ "feedstocks": [
+  {
+   "feedstock": "aioca-feedstock",
+   "name": "aioca",
+   "url": "https://github.com/conda-forge/aioca-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-11-25T17:14:16Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "2.1",
+   "package": "aioca",
+   "outputs": [],
+   "maintainers": [
+    "jwlodek",
+    "mrakitin"
+   ],
+   "is_maintainer": true,
+   "released_version": "2.1",
+   "released_package": "aioca",
+   "released_at": "2026-11-25T17:16:42+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
+   "head": {
+    "sha": "33372bda369b6704487945a61f8666c318bc7532",
+    "date": "2026-11-25T17:14:16Z",
+    "message": "Merge pull request #8 from jwlodek/fix-version",
+    "url": "https://github.com/conda-forge/aioca-feedstock/commit/33372bda369b6704487945a61f8666c318bc7532"
+   },
+   "ci": "success",
+   "ci_systems": {
+    "github-actions": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/aioca-feedstock/actions/runs/45662608848/job/139376164207"
+    }
+   },
+   "ci_commit": {
+    "sha": "33372bda369b6704487945a61f8666c318bc7532",
+    "date": "2026-11-25T17:14:16Z",
+    "message": "Merge pull request #8 from jwlodek/fix-version",
+    "url": "https://github.com/conda-forge/aioca-feedstock/commit/33372bda369b6704487945a61f8666c318bc7532",
+    "behind": 0
+   },
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "amostra-feedstock",
+   "name": "amostra",
+   "url": "https://github.com/conda-forge/amostra-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-23T03:15:46Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "1.0.1",
+   "package": "amostra",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin",
+    "kbeeperez",
+    "conda-forge/event-model"
+   ],
+   "is_maintainer": true,
+   "released_version": "1.0.1",
+   "released_package": "amostra",
+   "released_at": "2021-11-16T21:23:33+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 6,
+     "title": "Rebuild for CFEP-25 `noarch: python` syntax",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2025-01-11T18:26:19Z",
+     "url": "https://github.com/conda-forge/amostra-feedstock/pull/6"
+    }
+   ],
+   "open_prs": 1,
+   "open_issues": 0,
+   "head": {
+    "sha": "41f12ac989cd18d8cb45a881af57b1aa3259cf87",
+    "date": "2026-04-23T03:15:45Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/amostra-feedstock/commit/41f12ac989cd18d8cb45a881af57b1aa3259cf87"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "analysisstore-feedstock",
+   "name": "analysisstore",
+   "url": "https://github.com/conda-forge/analysisstore-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-23T03:17:10Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.0.6",
+   "package": "analysisstore",
+   "outputs": [],
+   "maintainers": [
+    "JunAishima",
+    "mrakitin"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.0.6",
+   "released_package": "analysisstore",
+   "released_at": "2021-12-22T18:46:14+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 6,
+     "title": "Rebuild for CFEP-25 `noarch: python` syntax",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2025-01-18T13:47:59Z",
+     "url": "https://github.com/conda-forge/analysisstore-feedstock/pull/6"
+    }
+   ],
+   "open_prs": 1,
+   "open_issues": 0,
+   "head": {
+    "sha": "76ee326a1e33c29aa3b76c4289af8c39f9f8a5e3",
+    "date": "2026-04-23T03:17:09Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/analysisstore-feedstock/commit/76ee326a1e33c29aa3b76c4289af8c39f9f8a5e3"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "arabic_reshaper-feedstock",
+   "name": "arabic_reshaper",
+   "url": "https://github.com/conda-forge/arabic_reshaper-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-12-14T03:12:22Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "3.1.0",
+   "package": "arabic_reshaper",
+   "outputs": [],
+   "maintainers": [
+    "mpcabd",
+    "hoechenberger",
+    "kastman",
+    "mrakitin"
+   ],
+   "is_maintainer": true,
+   "released_version": "3.1.0",
+   "released_package": "arabic_reshaper",
+   "released_at": "2021-08-05T06:46:13+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
+   "head": {
+    "sha": "ee50ba973a72c47940188a3b3a55ae992583fc50",
+    "date": "2026-12-14T03:12:22Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** add/remove IDs for maintainers ['mpcabd']",
+    "url": "https://github.com/conda-forge/arabic_reshaper-feedstock/commit/ee50ba973a72c47940188a3b3a55ae992583fc50"
+   },
+   "ci": "success",
+   "ci_systems": {
+    "github-actions": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/arabic_reshaper-feedstock/actions/runs/49203676083/job/151366824656"
+    }
+   },
+   "ci_commit": {
+    "sha": "922e251e11f18172b0a9ac7e1fa7ca337f5b0091",
+    "date": "2026-12-14T03:12:13Z",
+    "message": "Merge pull request #19 from mpcabd/mpcabdadd-myself-to-maintainers",
+    "url": "https://github.com/conda-forge/arabic_reshaper-feedstock/commit/922e251e11f18172b0a9ac7e1fa7ca337f5b0091",
+    "behind": 1
+   },
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "area-detector-handlers-feedstock",
+   "name": "area-detector-handlers",
+   "url": "https://github.com/conda-forge/area-detector-handlers-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-23T03:26:51Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.0.10",
+   "package": "area-detector-handlers",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin",
+    "kbeeperez",
+    "gwbischof",
+    "conda-forge/event-model"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.0.10",
+   "released_package": "area-detector-handlers",
+   "released_at": "2021-07-22T20:46:11+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 5,
+     "title": "Rebuild for CFEP-25 `noarch: python` syntax",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2024-12-15T07:08:40Z",
+     "url": "https://github.com/conda-forge/area-detector-handlers-feedstock/pull/5"
+    }
+   ],
+   "open_prs": 1,
+   "open_issues": 0,
+   "head": {
+    "sha": "a466b5efdd5a4880da8e4ec3532c000e42ae806f",
+    "date": "2026-04-23T03:26:50Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/area-detector-handlers-feedstock/commit/a466b5efdd5a4880da8e4ec3532c000e42ae806f"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "arpack-feedstock",
+   "name": "arpack",
+   "url": "https://github.com/conda-forge/arpack-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-23T03:28:28Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "3.9.1",
+   "package": "arpack",
+   "outputs": [],
+   "maintainers": [
+    "jschueller",
+    "mrakitin",
+    "krande"
+   ],
+   "is_maintainer": true,
+   "released_version": "3.9.1",
+   "released_package": "arpack",
+   "released_at": "2022-09-15T12:05:25+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 56,
+     "title": "Rebuild for mpich 5",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2026-02-22T22:51:36Z",
+     "url": "https://github.com/conda-forge/arpack-feedstock/pull/56"
+    },
+    {
+     "number": 55,
+     "title": "Rebuild for flang 21",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2025-11-15T08:09:37Z",
+     "url": "https://github.com/conda-forge/arpack-feedstock/pull/55"
+    },
+    {
+     "number": 54,
+     "title": "Rebuild for flang 19",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2025-01-21T23:23:22Z",
+     "url": "https://github.com/conda-forge/arpack-feedstock/pull/54"
+    }
+   ],
+   "open_prs": 3,
+   "open_issues": 0,
+   "head": {
+    "sha": "ad4fd81ce84158b42dbd31eba9ac9445df32f8c1",
+    "date": "2026-04-23T03:28:27Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/arpack-feedstock/commit/ad4fd81ce84158b42dbd31eba9ac9445df32f8c1"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "arvpyf-feedstock",
+   "name": "arvpyf",
+   "url": "https://github.com/conda-forge/arvpyf-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-23T03:29:55Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.4.3",
+   "package": "arvpyf",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin",
+    "kbeeperez",
+    "conda-forge/event-model"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.4.3",
+   "released_package": "arvpyf",
+   "released_at": "2021-06-25T17:45:50+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 3,
+     "title": "Rebuild for CFEP-25 `noarch: python` syntax",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2025-01-01T04:09:36Z",
+     "url": "https://github.com/conda-forge/arvpyf-feedstock/pull/3"
+    }
+   ],
+   "open_prs": 1,
+   "open_issues": 0,
+   "head": {
+    "sha": "ace15612a7349aa648ba9e1b04ea9257f8f43eff",
+    "date": "2026-04-23T03:29:54Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/arvpyf-feedstock/commit/ace15612a7349aa648ba9e1b04ea9257f8f43eff"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "atsas-pipelines-feedstock",
+   "name": "atsas-pipelines",
+   "url": "https://github.com/conda-forge/atsas-pipelines-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-23T03:36:51Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.1.0",
+   "package": "atsas-pipelines",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin",
+    "kbeeperez",
+    "conda-forge/event-model"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.1.0",
+   "released_package": "atsas-pipelines",
+   "released_at": "2021-06-25T21:03:31+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 3,
+     "title": "Rebuild for CFEP-25 `noarch: python` syntax",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2025-01-10T18:09:54Z",
+     "url": "https://github.com/conda-forge/atsas-pipelines-feedstock/pull/3"
+    }
+   ],
+   "open_prs": 1,
+   "open_issues": 0,
+   "head": {
+    "sha": "390366a12263d98e183966a680c15106c14d5a9d",
+    "date": "2026-04-23T03:36:50Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/atsas-pipelines-feedstock/commit/390366a12263d98e183966a680c15106c14d5a9d"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "bareditor-feedstock",
+   "name": "bareditor",
+   "url": "https://github.com/conda-forge/bareditor-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-12-15T03:38:40Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.17",
+   "package": "bareditor",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.17",
+   "released_package": "bareditor",
+   "released_at": "2026-12-15T03:39:58+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
+   "head": {
+    "sha": "1ea96088867ef1e2676d0d4552ee404b0fe3afe8",
+    "date": "2026-12-15T03:38:40Z",
+    "message": "Rebuild for CFEP-25 `noarch: python` syntax (#4)",
+    "url": "https://github.com/conda-forge/bareditor-feedstock/commit/1ea96088867ef1e2676d0d4552ee404b0fe3afe8"
+   },
+   "ci": "success",
+   "ci_systems": {
+    "github-actions": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/bareditor-feedstock/actions/runs/49456649413/job/152243237449"
+    }
+   },
+   "ci_commit": {
+    "sha": "1ea96088867ef1e2676d0d4552ee404b0fe3afe8",
+    "date": "2026-12-15T03:38:40Z",
+    "message": "Rebuild for CFEP-25 `noarch: python` syntax (#4)",
+    "url": "https://github.com/conda-forge/bareditor-feedstock/commit/1ea96088867ef1e2676d0d4552ee404b0fe3afe8",
+    "behind": 0
+   },
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "blop-feedstock",
+   "name": "blop",
+   "url": "https://github.com/conda-forge/blop-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-07-19T13:48:50Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "1.0.0",
+   "package": "blop",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin",
+    "thomaswmorris",
+    "thopkins32"
+   ],
+   "is_maintainer": true,
+   "released_version": "1.0.0",
+   "released_package": "blop",
+   "released_at": "2026-04-20T21:03:30+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 8,
+     "title": "blop v1.2.0",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2026-10-24T00:32:06Z",
+     "url": "https://github.com/conda-forge/blop-feedstock/pull/8"
+    },
+    {
+     "number": 7,
+     "title": "blop v1.1.0",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2026-08-26T19:55:17Z",
+     "url": "https://github.com/conda-forge/blop-feedstock/pull/7"
+    }
+   ],
+   "open_prs": 2,
+   "open_issues": 0,
+   "head": {
+    "sha": "bb2e6e93970330982739834425ff556b0fef93f1",
+    "date": "2026-07-19T13:48:49Z",
+    "message": "Merge pull request #6 from regro-cf-autotick-bot/1.0.0_h2cd9ed",
+    "url": "https://github.com/conda-forge/blop-feedstock/commit/bb2e6e93970330982739834425ff556b0fef93f1"
+   },
+   "ci": "success",
+   "ci_systems": {
+    "github-actions": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/blop-feedstock/actions/runs/29689600621/job/88199867011"
+    }
+   },
+   "ci_commit": {
+    "sha": "bb2e6e93970330982739834425ff556b0fef93f1",
+    "date": "2026-07-19T13:48:49Z",
+    "message": "Merge pull request #6 from regro-cf-autotick-bot/1.0.0_h2cd9ed",
+    "url": "https://github.com/conda-forge/blop-feedstock/commit/bb2e6e93970330982739834425ff556b0fef93f1",
+    "behind": 0
+   },
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "bloptools-feedstock",
+   "name": "bloptools",
+   "url": "https://github.com/conda-forge/bloptools-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-23T05:03:15Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.7.1",
+   "package": "bloptools",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin",
+    "AbbyGi",
+    "thomaswmorris",
+    "conda-forge/event-model"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.7.1",
+   "released_package": "bloptools",
+   "released_at": "2021-07-27T03:10:30+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 21,
+     "title": "Rebuild for CFEP-25 `noarch: python` syntax",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2025-01-06T02:00:00Z",
+     "url": "https://github.com/conda-forge/bloptools-feedstock/pull/21"
+    }
+   ],
+   "open_prs": 1,
+   "open_issues": 0,
+   "head": {
+    "sha": "aca35f68629dd37e99276877b1341d9bcca4a0cc",
+    "date": "2026-04-23T05:03:14Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/bloptools-feedstock/commit/aca35f68629dd37e99276877b1341d9bcca4a0cc"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "bluesky-adaptive-feedstock",
+   "name": "bluesky-adaptive",
+   "url": "https://github.com/conda-forge/bluesky-adaptive-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-11-08T03:05:02Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "1.0.1",
+   "package": "bluesky-adaptive",
+   "outputs": [],
+   "maintainers": [
+    "thopkins32",
+    "maffettone",
+    "mrakitin"
+   ],
+   "is_maintainer": true,
+   "released_version": "1.0.1",
+   "released_package": "bluesky-adaptive",
+   "released_at": "2026-11-08T03:07:58+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
+   "head": {
+    "sha": "0c043e63fdfdb9223ec19784b501ab61be3342ae",
+    "date": "2026-11-08T03:05:02Z",
+    "message": "Merge pull request #7 from regro-cf-autotick-bot/1.0.1_hd76319",
+    "url": "https://github.com/conda-forge/bluesky-adaptive-feedstock/commit/0c043e63fdfdb9223ec19784b501ab61be3342ae"
+   },
+   "ci": "success",
+   "ci_systems": {
+    "github-actions": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/bluesky-adaptive-feedstock/actions/runs/42441195077/job/128610589443"
+    }
+   },
+   "ci_commit": {
+    "sha": "0c043e63fdfdb9223ec19784b501ab61be3342ae",
+    "date": "2026-11-08T03:05:02Z",
+    "message": "Merge pull request #7 from regro-cf-autotick-bot/1.0.1_hd76319",
+    "url": "https://github.com/conda-forge/bluesky-adaptive-feedstock/commit/0c043e63fdfdb9223ec19784b501ab61be3342ae",
+    "behind": 0
+   },
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "bluesky-darkframes-feedstock",
+   "name": "bluesky-darkframes",
+   "url": "https://github.com/conda-forge/bluesky-darkframes-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-23T05:03:37Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.6.0",
+   "package": "bluesky-darkframes",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin",
+    "kbeeperez",
+    "conda-forge/event-model"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.6.0",
+   "released_package": "bluesky-darkframes",
+   "released_at": "2021-07-14T00:12:33+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 5,
+     "title": "Rebuild for CFEP-25 `noarch: python` syntax",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2024-12-29T03:53:22Z",
+     "url": "https://github.com/conda-forge/bluesky-darkframes-feedstock/pull/5"
+    }
+   ],
+   "open_prs": 1,
+   "open_issues": 0,
+   "head": {
+    "sha": "696dd3043f19148a3a7fc5ed32c175951e352e39",
+    "date": "2026-04-23T05:03:36Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/bluesky-darkframes-feedstock/commit/696dd3043f19148a3a7fc5ed32c175951e352e39"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "bluesky-httpserver-feedstock",
+   "name": "bluesky-httpserver",
+   "url": "https://github.com/conda-forge/bluesky-httpserver-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-11-09T20:12:00Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.0.15",
+   "package": "bluesky-httpserver",
+   "outputs": [],
+   "maintainers": [
+    "dmgav",
+    "mrakitin"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.0.15",
+   "released_package": "bluesky-httpserver",
+   "released_at": "2022-03-09T12:08:29+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
+   "head": {
+    "sha": "400c54173c3d6a68ff7ad7ddd4ab5b446c20e121",
+    "date": "2026-11-09T20:12:00Z",
+    "message": "Merge pull request #20 from regro-cf-autotick-bot/0.0.15_hfc6f08",
+    "url": "https://github.com/conda-forge/bluesky-httpserver-feedstock/commit/400c54173c3d6a68ff7ad7ddd4ab5b446c20e121"
+   },
+   "ci": "success",
+   "ci_systems": {
+    "github-actions": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/bluesky-httpserver-feedstock/actions/runs/42690649733/job/129409178220"
+    }
+   },
+   "ci_commit": {
+    "sha": "400c54173c3d6a68ff7ad7ddd4ab5b446c20e121",
+    "date": "2026-11-09T20:12:00Z",
+    "message": "Merge pull request #20 from regro-cf-autotick-bot/0.0.15_hfc6f08",
+    "url": "https://github.com/conda-forge/bluesky-httpserver-feedstock/commit/400c54173c3d6a68ff7ad7ddd4ab5b446c20e121",
+    "behind": 0
+   },
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "bluesky-kafka-feedstock",
+   "name": "bluesky-kafka",
+   "url": "https://github.com/conda-forge/bluesky-kafka-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-23T05:03:45Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.10.0",
+   "package": "bluesky-kafka",
+   "outputs": [],
+   "maintainers": [
+    "conda-forge/event-model",
+    "jklynch",
+    "mrakitin"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.10.0",
+   "released_package": "bluesky-kafka",
+   "released_at": "2021-08-10T01:04:59+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 10,
+     "title": "BLD: switch bluesky dep to bluesky-base",
+     "author": "ZLLentz",
+     "bot": false,
+     "draft": false,
+     "created_at": "2024-08-29T01:22:06Z",
+     "url": "https://github.com/conda-forge/bluesky-kafka-feedstock/pull/10"
+    }
+   ],
+   "open_prs": 1,
+   "open_issues": 0,
+   "head": {
+    "sha": "374afa1b8507bced63f3ba1bd8afd180d24ce4aa",
+    "date": "2026-04-23T05:03:44Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/bluesky-kafka-feedstock/commit/374afa1b8507bced63f3ba1bd8afd180d24ce4aa"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "bluesky-live-feedstock",
+   "name": "bluesky-live",
+   "url": "https://github.com/conda-forge/bluesky-live-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-23T05:03:47Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.0.8",
+   "package": "bluesky-live",
+   "outputs": [],
+   "maintainers": [
+    "untzag",
+    "danielballan",
+    "mrakitin",
+    "stuartcampbell",
+    "tacaswell"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.0.8",
+   "released_package": "bluesky-live",
+   "released_at": "2021-02-25T00:10:31+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
+   "head": {
+    "sha": "73171452c1463f8f98cf2dbe2a8dffd2ab7030c7",
+    "date": "2026-04-23T05:03:46Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/bluesky-live-feedstock/commit/73171452c1463f8f98cf2dbe2a8dffd2ab7030c7"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "bluesky-queueserver-api-feedstock",
+   "name": "bluesky-queueserver-api",
+   "url": "https://github.com/conda-forge/bluesky-queueserver-api-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-11-09T19:01:33Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.0.14",
+   "package": "bluesky-queueserver-api",
+   "outputs": [],
+   "maintainers": [
+    "dmgav",
+    "mrakitin"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.0.14",
+   "released_package": "bluesky-queueserver-api",
+   "released_at": "2022-04-10T17:43:14+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
+   "head": {
+    "sha": "544f23dab11e84e16be08e6ec35a797a21a190f5",
+    "date": "2026-11-09T19:01:32Z",
+    "message": "Merge pull request #16 from regro-cf-autotick-bot/0.0.14_hadbfb8",
+    "url": "https://github.com/conda-forge/bluesky-queueserver-api-feedstock/commit/544f23dab11e84e16be08e6ec35a797a21a190f5"
+   },
+   "ci": "success",
+   "ci_systems": {
+    "github-actions": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/bluesky-queueserver-api-feedstock/actions/runs/42679363531/job/129369396897"
+    }
+   },
+   "ci_commit": {
+    "sha": "544f23dab11e84e16be08e6ec35a797a21a190f5",
+    "date": "2026-11-09T19:01:32Z",
+    "message": "Merge pull request #16 from regro-cf-autotick-bot/0.0.14_hadbfb8",
+    "url": "https://github.com/conda-forge/bluesky-queueserver-api-feedstock/commit/544f23dab11e84e16be08e6ec35a797a21a190f5",
+    "behind": 0
+   },
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "bluesky-queueserver-feedstock",
+   "name": "bluesky-queueserver",
+   "url": "https://github.com/conda-forge/bluesky-queueserver-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-11-17T04:05:38Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.0.27",
+   "package": "bluesky-queueserver",
+   "outputs": [],
+   "maintainers": [
+    "dmgav",
+    "mrakitin"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.0.27",
+   "released_package": "bluesky-queueserver",
+   "released_at": "2021-10-15T23:32:27+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
+   "head": {
+    "sha": "01143a83f59c6b4dba4ab85a0e5ff5370b446a6a",
+    "date": "2026-11-17T04:05:38Z",
+    "message": "Merge pull request #29 from regro-cf-autotick-bot/0.0.27_h0679e0",
+    "url": "https://github.com/conda-forge/bluesky-queueserver-feedstock/commit/01143a83f59c6b4dba4ab85a0e5ff5370b446a6a"
+   },
+   "ci": "success",
+   "ci_systems": {
+    "github-actions": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/bluesky-queueserver-feedstock/actions/runs/44014739164/job/133809832328"
+    }
+   },
+   "ci_commit": {
+    "sha": "01143a83f59c6b4dba4ab85a0e5ff5370b446a6a",
+    "date": "2026-11-17T04:05:38Z",
+    "message": "Merge pull request #29 from regro-cf-autotick-bot/0.0.27_h0679e0",
+    "url": "https://github.com/conda-forge/bluesky-queueserver-feedstock/commit/01143a83f59c6b4dba4ab85a0e5ff5370b446a6a",
+    "behind": 0
+   },
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "bluesky-tiled-plugins-feedstock",
+   "name": "bluesky-tiled-plugins",
+   "url": "https://github.com/conda-forge/bluesky-tiled-plugins-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-11-25T14:23:06Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "2.0.16",
+   "package": "bluesky-tiled-plugins",
+   "outputs": [],
+   "maintainers": [
+    "nmaytan",
+    "danielballan",
+    "mrakitin",
+    "genematx"
+   ],
+   "is_maintainer": true,
+   "released_version": "2.0.16",
+   "released_package": "bluesky-tiled-plugins",
+   "released_at": "2026-07-22T08:00:04+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 39,
+     "title": "[bot-automerge] bluesky-tiled-plugins v2.0.17",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2026-12-22T07:38:35Z",
+     "url": "https://github.com/conda-forge/bluesky-tiled-plugins-feedstock/pull/39"
+    }
+   ],
+   "open_prs": 1,
+   "open_issues": 0,
+   "head": {
+    "sha": "5d0f53bbfdcd200056147c35004a1c09022c032c",
+    "date": "2026-11-25T14:23:05Z",
+    "message": "Merge pull request #38 from danielballan/bump-2.0.16",
+    "url": "https://github.com/conda-forge/bluesky-tiled-plugins-feedstock/commit/5d0f53bbfdcd200056147c35004a1c09022c032c"
+   },
+   "ci": "success",
+   "ci_systems": {
+    "github-actions": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/bluesky-tiled-plugins-feedstock/actions/runs/45633467689/job/139272576232"
+    }
+   },
+   "ci_commit": {
+    "sha": "5d0f53bbfdcd200056147c35004a1c09022c032c",
+    "date": "2026-11-25T14:23:05Z",
+    "message": "Merge pull request #38 from danielballan/bump-2.0.16",
+    "url": "https://github.com/conda-forge/bluesky-tiled-plugins-feedstock/commit/5d0f53bbfdcd200056147c35004a1c09022c032c",
+    "behind": 0
+   },
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "bluesky-widgets-feedstock",
+   "name": "bluesky-widgets",
+   "url": "https://github.com/conda-forge/bluesky-widgets-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-23T05:03:57Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.0.18",
+   "package": "bluesky-widgets",
+   "outputs": [],
+   "maintainers": [
+    "dmgav",
+    "mrakitin",
+    "AbbyGi",
+    "danielballan"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.0.18",
+   "released_package": "bluesky-widgets",
+   "released_at": "2022-04-06T02:34:47+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
+   "head": {
+    "sha": "b3b9b74acc03deca89ef452d0a64e484bd3b4045",
+    "date": "2026-04-23T05:03:55Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/bluesky-widgets-feedstock/commit/b3b9b74acc03deca89ef452d0a64e484bd3b4045"
+   },
+   "ci": "success",
+   "ci_systems": {
+    "github-actions": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/bluesky-widgets-feedstock/actions/runs/24415899750/job/71324818506"
+    }
+   },
+   "ci_commit": {
+    "sha": "b9ab1f4e80042b479fe47ecb366368d6f52d0b35",
+    "date": "2026-04-14T18:24:33Z",
+    "message": "Merge pull request #12 from regro-cf-autotick-bot/0.0.18_hfb59b7",
+    "url": "https://github.com/conda-forge/bluesky-widgets-feedstock/commit/b9ab1f4e80042b479fe47ecb366368d6f52d0b35",
+    "behind": 1
+   },
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "bumps-feedstock",
+   "name": "bumps",
+   "url": "https://github.com/conda-forge/bumps-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-12-18T14:47:11Z",
+   "recipe_format": "v1 (recipe.yaml)",
+   "recipe_version": "1.1.0",
+   "package": "bumps",
+   "outputs": [],
+   "maintainers": [
+    "tschoonj",
+    "bmaranville",
+    "mrakitin"
+   ],
+   "is_maintainer": true,
+   "released_version": "1.1.0",
+   "released_package": "bumps",
+   "released_at": "2019-10-15T19:53:23+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
+   "head": {
+    "sha": "38ddc56036f4d2400cf4bbcd6e4728c74aaa1da0",
+    "date": "2026-12-18T14:47:11Z",
+    "message": "Merge pull request #25 from regro-cf-autotick-bot/1.1.0_hb75d93",
+    "url": "https://github.com/conda-forge/bumps-feedstock/commit/38ddc56036f4d2400cf4bbcd6e4728c74aaa1da0"
+   },
+   "ci": "success",
+   "ci_systems": {
+    "github-actions": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/bumps-feedstock/actions/runs/50319072044/job/155216797394"
+    }
+   },
+   "ci_commit": {
+    "sha": "38ddc56036f4d2400cf4bbcd6e4728c74aaa1da0",
+    "date": "2026-12-18T14:47:11Z",
+    "message": "Merge pull request #25 from regro-cf-autotick-bot/1.1.0_hb75d93",
+    "url": "https://github.com/conda-forge/bumps-feedstock/commit/38ddc56036f4d2400cf4bbcd6e4728c74aaa1da0",
+    "behind": 0
+   },
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "canonicaljson-feedstock",
+   "name": "canonicaljson",
+   "url": "https://github.com/conda-forge/canonicaljson-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-12-14T02:31:30Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "2.0.0",
+   "package": "canonicaljson",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin"
+   ],
+   "is_maintainer": true,
+   "released_version": "2.0.0",
+   "released_package": "canonicaljson",
+   "released_at": "2025-01-22T06:47:44+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
+   "head": {
+    "sha": "fe1c0a98bc71c0cad0b2c57274e3006831f87e23",
+    "date": "2026-12-14T02:31:30Z",
+    "message": "Merge pull request #2 from conda-forge-admin/conda_forge_admin_1",
+    "url": "https://github.com/conda-forge/canonicaljson-feedstock/commit/fe1c0a98bc71c0cad0b2c57274e3006831f87e23"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "cditools-feedstock",
+   "name": "cditools",
+   "url": "https://github.com/conda-forge/cditools-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-23T05:18:45Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.1.0",
+   "package": "cditools",
+   "outputs": [],
+   "maintainers": [
+    "sligara7",
+    "mrakitin"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.1.0",
+   "released_package": "cditools",
+   "released_at": "2025-09-04T14:53:31+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
+   "head": {
+    "sha": "b6943569f514a5bc7918f1bb8e11181c42108eeb",
+    "date": "2026-04-23T05:18:44Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/cditools-feedstock/commit/b6943569f514a5bc7918f1bb8e11181c42108eeb"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "chxtools-feedstock",
+   "name": "chxtools",
+   "url": "https://github.com/conda-forge/chxtools-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-23T05:27:07Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "3.0.2",
+   "package": "chxtools",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin",
+    "kbeeperez",
+    "conda-forge/event-model"
+   ],
+   "is_maintainer": true,
+   "released_version": "3.0.2",
+   "released_package": "chxtools",
+   "released_at": "2021-07-27T21:07:24+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 5,
+     "title": "[bot-automerge] chxtools v3.0.3",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2026-07-28T22:00:59Z",
+     "url": "https://github.com/conda-forge/chxtools-feedstock/pull/5"
+    },
+    {
+     "number": 4,
+     "title": "Rebuild for CFEP-25 `noarch: python` syntax",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2026-04-26T01:33:42Z",
+     "url": "https://github.com/conda-forge/chxtools-feedstock/pull/4"
+    }
+   ],
+   "open_prs": 2,
+   "open_issues": 0,
+   "head": {
+    "sha": "a4e7026179f8532042bd5c47da204ad90f2a76d2",
+    "date": "2026-04-23T05:27:06Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/chxtools-feedstock/commit/a4e7026179f8532042bd5c47da204ad90f2a76d2"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "conftrak-feedstock",
+   "name": "conftrak",
+   "url": "https://github.com/conda-forge/conftrak-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-23T05:46:37Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.0.9",
+   "package": "conftrak",
+   "outputs": [],
+   "maintainers": [
+    "JunAishima",
+    "mrakitin"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.0.9",
+   "released_package": "conftrak",
+   "released_at": "2022-01-27T18:14:21+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 8,
+     "title": "Rebuild for CFEP-25 `noarch: python` syntax",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2025-01-15T13:27:28Z",
+     "url": "https://github.com/conda-forge/conftrak-feedstock/pull/8"
+    }
+   ],
+   "open_prs": 1,
+   "open_issues": 0,
+   "head": {
+    "sha": "3ff0ca79ce1d5021095de33cc37388dfc1b18eb6",
+    "date": "2026-04-23T05:46:36Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/conftrak-feedstock/commit/3ff0ca79ce1d5021095de33cc37388dfc1b18eb6"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "csxtools-feedstock",
+   "name": "csxtools",
+   "url": "https://github.com/conda-forge/csxtools-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-12-15T03:42:14Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.2.1",
+   "package": "csxtools",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin",
+    "conda-forge/event-model"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.2.1",
+   "released_package": "csxtools",
+   "released_at": "2022-11-02T01:40:54+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
+   "head": {
+    "sha": "1883d0d1f2fb36bcdbf15bf6ffe03279ff10fdca",
+    "date": "2026-12-15T03:42:14Z",
+    "message": "chore: rerender (#20)",
+    "url": "https://github.com/conda-forge/csxtools-feedstock/commit/1883d0d1f2fb36bcdbf15bf6ffe03279ff10fdca"
+   },
+   "ci": "success",
+   "ci_systems": {
+    "azure-pipelines": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/csxtools-feedstock/runs/152250434616"
+    },
+    "github-actions": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/csxtools-feedstock/actions/runs/49457125969/job/152244833504"
+    }
+   },
+   "ci_commit": {
+    "sha": "1883d0d1f2fb36bcdbf15bf6ffe03279ff10fdca",
+    "date": "2026-12-15T03:42:14Z",
+    "message": "chore: rerender (#20)",
+    "url": "https://github.com/conda-forge/csxtools-feedstock/commit/1883d0d1f2fb36bcdbf15bf6ffe03279ff10fdca",
+    "behind": 0
+   },
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "databroker-feedstock",
+   "name": "databroker",
+   "url": "https://github.com/conda-forge/databroker-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-11-04T22:04:45Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "2.0.2",
+   "package": "databroker",
+   "outputs": [],
+   "maintainers": [
+    "conda-forge/event-model",
+    "mrakitin",
+    "gwbischof"
+   ],
+   "is_maintainer": true,
+   "released_version": "2.0.2",
+   "released_package": "databroker",
+   "released_at": "2020-12-18T00:00:35+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 1,
+   "head": {
+    "sha": "2cdefb65c027fb6ea3438fc54ae49f6c1a06cfdb",
+    "date": "2026-11-04T22:04:45Z",
+    "message": "[bot-automerge] databroker v2.0.2 (#82)",
+    "url": "https://github.com/conda-forge/databroker-feedstock/commit/2cdefb65c027fb6ea3438fc54ae49f6c1a06cfdb"
+   },
+   "ci": "success",
+   "ci_systems": {
+    "github-actions": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/databroker-feedstock/actions/runs/41921999677/job/126896579855"
+    }
+   },
+   "ci_commit": {
+    "sha": "2cdefb65c027fb6ea3438fc54ae49f6c1a06cfdb",
+    "date": "2026-11-04T22:04:45Z",
+    "message": "[bot-automerge] databroker v2.0.2 (#82)",
+    "url": "https://github.com/conda-forge/databroker-feedstock/commit/2cdefb65c027fb6ea3438fc54ae49f6c1a06cfdb",
+    "behind": 0
+   },
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "databroker-pack-feedstock",
+   "name": "databroker-pack",
+   "url": "https://github.com/conda-forge/databroker-pack-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-23T07:02:00Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.3.0",
+   "package": "databroker-pack",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin",
+    "kbeeperez",
+    "conda-forge/event-model"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.3.0",
+   "released_package": "databroker-pack",
+   "released_at": "2021-07-29T03:54:21+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 3,
+     "title": "Rebuild for CFEP-25 `noarch: python` syntax",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2024-12-29T11:15:31Z",
+     "url": "https://github.com/conda-forge/databroker-pack-feedstock/pull/3"
+    }
+   ],
+   "open_prs": 1,
+   "open_issues": 0,
+   "head": {
+    "sha": "4e49ad0dd93a6e45e0485a294ea9020efd04da81",
+    "date": "2026-04-23T07:01:59Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/databroker-pack-feedstock/commit/4e49ad0dd93a6e45e0485a294ea9020efd04da81"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "dpcmaps-feedstock",
+   "name": "dpcmaps",
+   "url": "https://github.com/conda-forge/dpcmaps-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-23T11:32:15Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "1.1.6",
+   "package": "dpcmaps",
+   "outputs": [],
+   "maintainers": [
+    "dmgav",
+    "mrakitin"
+   ],
+   "is_maintainer": true,
+   "released_version": "1.1.6",
+   "released_package": "dpcmaps",
+   "released_at": "2021-10-02T11:44:04+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 6,
+     "title": "Rebuild for CFEP-25 `noarch: python` syntax",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2025-01-19T20:42:22Z",
+     "url": "https://github.com/conda-forge/dpcmaps-feedstock/pull/6"
+    }
+   ],
+   "open_prs": 1,
+   "open_issues": 0,
+   "head": {
+    "sha": "702e66b67241c1de91725d0a5c3307adb7d0c1e0",
+    "date": "2026-04-23T11:32:14Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/dpcmaps-feedstock/commit/702e66b67241c1de91725d0a5c3307adb7d0c1e0"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "edrixs-feedstock",
+   "name": "edrixs",
+   "url": "https://github.com/conda-forge/edrixs-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-12-16T18:02:40Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.6.0",
+   "package": "edrixs",
+   "outputs": [],
+   "maintainers": [
+    "skarakuzu",
+    "lajerm",
+    "thopkins32",
+    "mpmdean",
+    "mrakitin"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.6.0",
+   "released_package": "edrixs",
+   "released_at": "2026-12-16T05:28:24+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 1,
+   "head": {
+    "sha": "58b70aa6eafc9ab23826bf0a3afd4e89b9c8edea",
+    "date": "2026-12-16T05:25:32Z",
+    "message": "[bot-automerge] edrixs v0.6.0 (#47)",
+    "url": "https://github.com/conda-forge/edrixs-feedstock/commit/58b70aa6eafc9ab23826bf0a3afd4e89b9c8edea"
+   },
+   "ci": "failure",
+   "ci_systems": {
+    "azure-pipelines": {
+     "state": "failure",
+     "url": "https://github.com/conda-forge/edrixs-feedstock/runs/153382255532"
+    },
+    "github-actions": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/edrixs-feedstock/actions/runs/49726337568/job/153181641439"
+    }
+   },
+   "ci_commit": {
+    "sha": "58b70aa6eafc9ab23826bf0a3afd4e89b9c8edea",
+    "date": "2026-12-16T05:25:32Z",
+    "message": "[bot-automerge] edrixs v0.6.0 (#47)",
+    "url": "https://github.com/conda-forge/edrixs-feedstock/commit/58b70aa6eafc9ab23826bf0a3afd4e89b9c8edea",
+    "behind": 0
+   },
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "eiger-io-feedstock",
+   "name": "eiger-io",
+   "url": "https://github.com/conda-forge/eiger-io-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-23T11:54:43Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "2.0.4",
+   "package": "eiger-io",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin",
+    "kbeeperez",
+    "conda-forge/event-model"
+   ],
+   "is_maintainer": true,
+   "released_version": "2.0.4",
+   "released_package": "eiger-io",
+   "released_at": "2021-07-14T16:17:16+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 3,
+     "title": "Rebuild for CFEP-25 `noarch: python` syntax",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2024-12-26T16:22:20Z",
+     "url": "https://github.com/conda-forge/eiger-io-feedstock/pull/3"
+    }
+   ],
+   "open_prs": 1,
+   "open_issues": 0,
+   "head": {
+    "sha": "e2624caeec28d29d75b957456ac6a9e9cd3ad242",
+    "date": "2026-04-23T11:54:42Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/eiger-io-feedstock/commit/e2624caeec28d29d75b957456ac6a9e9cd3ad242"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "emojis-feedstock",
+   "name": "emojis",
+   "url": "https://github.com/conda-forge/emojis-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-12-15T03:38:25Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.7.0",
+   "package": "emojis",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.7.0",
+   "released_package": "emojis",
+   "released_at": "2026-12-15T03:39:47+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
+   "head": {
+    "sha": "f7be91ad8426e20adcf94608e06177fd98efd2f8",
+    "date": "2026-12-15T03:38:25Z",
+    "message": "Merge pull request #6 from regro-cf-autotick-bot/noarch_python_min-migration-1_hf96eee",
+    "url": "https://github.com/conda-forge/emojis-feedstock/commit/f7be91ad8426e20adcf94608e06177fd98efd2f8"
+   },
+   "ci": "success",
+   "ci_systems": {
+    "github-actions": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/emojis-feedstock/actions/runs/49456615503/job/152243123648"
+    }
+   },
+   "ci_commit": {
+    "sha": "f7be91ad8426e20adcf94608e06177fd98efd2f8",
+    "date": "2026-12-15T03:38:25Z",
+    "message": "Merge pull request #6 from regro-cf-autotick-bot/noarch_python_min-migration-1_hf96eee",
+    "url": "https://github.com/conda-forge/emojis-feedstock/commit/f7be91ad8426e20adcf94608e06177fd98efd2f8",
+    "behind": 0
+   },
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "epics-base-feedstock",
+   "name": "epics-base",
+   "url": "https://github.com/conda-forge/epics-base-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-12-19T02:52:00Z",
+   "recipe_format": "v1 (recipe.yaml)",
+   "recipe_version": "7.0.11.0",
+   "package": "epics-base",
+   "outputs": [
+    "epics-base",
+    "epics-base-static-libs"
+   ],
+   "maintainers": [
+    "anderslindho",
+    "lucmaga",
+    "beenje",
+    "mrakitin",
+    "tacaswell",
+    "aharrisson",
+    "simon-ess"
+   ],
+   "is_maintainer": true,
+   "released_version": "7.0.10.0",
+   "released_package": "epics-base",
+   "released_at": "2020-05-29T14:11:35+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 4,
+   "head": {
+    "sha": "d6b783a192884fb6f45155ce46ea0f4867366477",
+    "date": "2026-12-19T02:52:00Z",
+    "message": "Merge pull request #67 from regro-cf-autotick-bot/7.0.11_he01de2",
+    "url": "https://github.com/conda-forge/epics-base-feedstock/commit/d6b783a192884fb6f45155ce46ea0f4867366477"
+   },
+   "ci": "failure",
+   "ci_systems": {
+    "azure-pipelines": {
+     "state": "failure",
+     "url": "https://github.com/conda-forge/epics-base-feedstock/runs/155632756326"
+    },
+    "github-actions": {
+     "state": "failure",
+     "url": "https://github.com/conda-forge/epics-base-feedstock/actions/runs/50434172210/job/155614640151"
+    }
+   },
+   "ci_commit": {
+    "sha": "d6b783a192884fb6f45155ce46ea0f4867366477",
+    "date": "2026-12-19T02:52:00Z",
+    "message": "Merge pull request #67 from regro-cf-autotick-bot/7.0.11_he01de2",
+    "url": "https://github.com/conda-forge/epics-base-feedstock/commit/d6b783a192884fb6f45155ce46ea0f4867366477",
+    "behind": 0
+   },
+   "update_available": false,
+   "not_released": true,
+   "discovered": false
+  },
+  {
+   "feedstock": "epicscorelibs-feedstock",
+   "name": "epicscorelibs",
+   "url": "https://github.com/conda-forge/epicscorelibs-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-12-20T16:18:58Z",
+   "recipe_format": "v1 (recipe.yaml)",
+   "recipe_version": "7.0.10.99.0.2",
+   "package": "epicscorelibs",
+   "outputs": [],
+   "maintainers": [
+    "tacaswell",
+    "hhslepicka",
+    "klauer",
+    "mrakitin"
+   ],
+   "is_maintainer": true,
+   "released_version": "7.0.10.99.0.2",
+   "released_package": "epicscorelibs",
+   "released_at": "2021-02-27T03:48:22+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 55,
+     "title": "epicscorelibs v7.0.11.99.0.0",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2026-12-06T14:52:22Z",
+     "url": "https://github.com/conda-forge/epicscorelibs-feedstock/pull/55"
+    },
+    {
+     "number": 41,
+     "title": "Source fork of epicscorelibs is now in the epics-base github org.",
+     "author": "jwlodek",
+     "bot": false,
+     "draft": false,
+     "created_at": "2025-11-24T17:52:42Z",
+     "url": "https://github.com/conda-forge/epicscorelibs-feedstock/pull/41"
+    }
+   ],
+   "open_prs": 2,
+   "open_issues": 3,
+   "head": {
+    "sha": "37f21fccc0749f2d4d68a6ccb8bbbf3f5dfaa50b",
+    "date": "2026-12-20T16:18:56Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration CondaForgeYAMLCleanup",
+    "url": "https://github.com/conda-forge/epicscorelibs-feedstock/commit/37f21fccc0749f2d4d68a6ccb8bbbf3f5dfaa50b"
+   },
+   "ci": "success",
+   "ci_systems": {
+    "github-actions": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/epicscorelibs-feedstock/actions/runs/45812750650/job/139884531071"
+    }
+   },
+   "ci_commit": {
+    "sha": "a6d1fe085ba0cf7e826c51d20babf04a6bf7666e",
+    "date": "2026-11-26T11:40:45Z",
+    "message": "Merge pull request #53 from regro-cf-autotick-bot/7.0.10.99.0.2_h5b9725",
+    "url": "https://github.com/conda-forge/epicscorelibs-feedstock/commit/a6d1fe085ba0cf7e826c51d20babf04a6bf7666e",
+    "behind": 1
+   },
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "event-model-feedstock",
+   "name": "event-model",
+   "url": "https://github.com/conda-forge/event-model-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-06-03T13:08:22Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "1.24.0",
+   "package": "event-model",
+   "outputs": [],
+   "maintainers": [
+    "jwlodek",
+    "danielballan",
+    "mrakitin",
+    "stuartcampbell",
+    "tacaswell",
+    "gwbischof"
+   ],
+   "is_maintainer": true,
+   "released_version": "1.24.0",
+   "released_package": "event-model",
+   "released_at": "2018-10-03T20:21:13+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
+   "head": {
+    "sha": "4a4dd63216b5bfdf65758a5c28656116b6469b99",
+    "date": "2026-06-03T13:08:22Z",
+    "message": "[bot-automerge] event-model v1.24.0 (#62)",
+    "url": "https://github.com/conda-forge/event-model-feedstock/commit/4a4dd63216b5bfdf65758a5c28656116b6469b99"
+   },
+   "ci": "success",
+   "ci_systems": {
+    "github-actions": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/event-model-feedstock/actions/runs/26886845807/job/79301410278"
+    }
+   },
+   "ci_commit": {
+    "sha": "4a4dd63216b5bfdf65758a5c28656116b6469b99",
+    "date": "2026-06-03T13:08:22Z",
+    "message": "[bot-automerge] event-model v1.24.0 (#62)",
+    "url": "https://github.com/conda-forge/event-model-feedstock/commit/4a4dd63216b5bfdf65758a5c28656116b6469b99",
+    "behind": 0
+   },
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "file-feedstock",
+   "name": "file",
+   "url": "https://github.com/conda-forge/file-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-11-25T10:24:11Z",
+   "recipe_format": "v1 (recipe.yaml)",
+   "recipe_version": "5.48",
+   "package": "file-split",
+   "outputs": [
+    "file-build",
+    "libmagic",
+    "file"
+   ],
+   "maintainers": [
+    "blmaier",
+    "chrisburr",
+    "mariusvniekerk",
+    "mrakitin",
+    "pavelzw"
+   ],
+   "is_maintainer": true,
+   "released_version": "5.48",
+   "released_package": "file",
+   "released_at": "2026-11-25T10:27:04+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
+   "head": {
+    "sha": "abf518b11a5873b40d35bdd0c0b202cc3e5d42dc",
+    "date": "2026-11-25T10:24:10Z",
+    "message": "Add win-arm64 and linux-riscv64 builds (#15)",
+    "url": "https://github.com/conda-forge/file-feedstock/commit/abf518b11a5873b40d35bdd0c0b202cc3e5d42dc"
+   },
+   "ci": "success",
+   "ci_systems": {
+    "azure-pipelines": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/file-feedstock/runs/139573218168"
+    },
+    "github-actions": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/file-feedstock/actions/runs/45594648700/job/139137417572"
+    }
+   },
+   "ci_commit": {
+    "sha": "abf518b11a5873b40d35bdd0c0b202cc3e5d42dc",
+    "date": "2026-11-25T10:24:10Z",
+    "message": "Add win-arm64 and linux-riscv64 builds (#15)",
+    "url": "https://github.com/conda-forge/file-feedstock/commit/abf518b11a5873b40d35bdd0c0b202cc3e5d42dc",
+    "behind": 0
+   },
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "hatch-sphinx-feedstock",
+   "name": "hatch-sphinx",
+   "url": "https://github.com/conda-forge/hatch-sphinx-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-09-22T13:11:56Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.0.5",
+   "package": "hatch-sphinx",
+   "outputs": [],
+   "maintainers": [
+    "backmari",
+    "mrakitin"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.0.5",
+   "released_package": "hatch-sphinx",
+   "released_at": "2026-09-22T13:14:56+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
+   "head": {
+    "sha": "fd3732461898ba125ebe4937da18871c17f2f92c",
+    "date": "2026-09-22T13:11:56Z",
+    "message": "Merge pull request #1 from regro-cf-autotick-bot/0.0.5_hd61bdd",
+    "url": "https://github.com/conda-forge/hatch-sphinx-feedstock/commit/fd3732461898ba125ebe4937da18871c17f2f92c"
+   },
+   "ci": "success",
+   "ci_systems": {
+    "github-actions": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/hatch-sphinx-feedstock/actions/runs/35731912810/job/106759339688"
+    }
+   },
+   "ci_commit": {
+    "sha": "fd3732461898ba125ebe4937da18871c17f2f92c",
+    "date": "2026-09-22T13:11:56Z",
+    "message": "Merge pull request #1 from regro-cf-autotick-bot/0.0.5_hd61bdd",
+    "url": "https://github.com/conda-forge/hatch-sphinx-feedstock/commit/fd3732461898ba125ebe4937da18871c17f2f92c",
+    "behind": 0
+   },
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "hextools-feedstock",
+   "name": "hextools",
+   "url": "https://github.com/conda-forge/hextools-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-24T16:34:23Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.2.3",
+   "package": "hextools",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.2.3",
+   "released_package": "hextools",
+   "released_at": "2025-05-21T06:26:36+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
+   "head": {
+    "sha": "6fd9352be4fd554bde8e89e1cc60d159ef6dfb9d",
+    "date": "2026-04-24T16:34:22Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/hextools-feedstock/commit/6fd9352be4fd554bde8e89e1cc60d159ef6dfb9d"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "historydict-feedstock",
+   "name": "historydict",
+   "url": "https://github.com/conda-forge/historydict-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-24T16:36:18Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "1.2.6",
+   "package": "historydict",
+   "outputs": [],
+   "maintainers": [
+    "licode",
+    "tacaswell",
+    "CJ-Wright",
+    "mrakitin"
+   ],
+   "is_maintainer": true,
+   "released_version": "1.2.6",
+   "released_package": "historydict",
+   "released_at": null,
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
+   "head": {
+    "sha": "0fb5f4258a3edc8416a260ff7f8dd21d9cbad249",
+    "date": "2026-04-24T16:36:17Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/historydict-feedstock/commit/0fb5f4258a3edc8416a260ff7f8dd21d9cbad249"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "hkl-feedstock",
+   "name": "hkl",
+   "url": "https://github.com/conda-forge/hkl-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-12-01T21:20:08Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "5.2.2",
+   "package": "hkl",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin",
+    "prjemian"
+   ],
+   "is_maintainer": true,
+   "released_version": "5.2.2",
+   "released_package": "hkl",
+   "released_at": "2022-10-30T15:11:00+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 29,
+     "title": "V5.1.9.3845",
+     "author": "prjemian",
+     "bot": false,
+     "draft": true,
+     "created_at": "2026-05-27T15:51:54Z",
+     "url": "https://github.com/conda-forge/hkl-feedstock/pull/29"
+    }
+   ],
+   "open_prs": 1,
+   "open_issues": 0,
+   "head": {
+    "sha": "687083ae61bca1d4be1757850dbe20db58544ba5",
+    "date": "2026-12-01T21:20:07Z",
+    "message": "Merge pull request #31 from prjemian/v5.2.2",
+    "url": "https://github.com/conda-forge/hkl-feedstock/commit/687083ae61bca1d4be1757850dbe20db58544ba5"
+   },
+   "ci": "success",
+   "ci_systems": {
+    "github-actions": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/hkl-feedstock/actions/runs/46747693866/job/143001906130"
+    }
+   },
+   "ci_commit": {
+    "sha": "687083ae61bca1d4be1757850dbe20db58544ba5",
+    "date": "2026-12-01T21:20:07Z",
+    "message": "Merge pull request #31 from prjemian/v5.2.2",
+    "url": "https://github.com/conda-forge/hkl-feedstock/commit/687083ae61bca1d4be1757850dbe20db58544ba5",
+    "behind": 0
+   },
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "hklpy-feedstock",
+   "name": "hklpy",
+   "url": "https://github.com/conda-forge/hklpy-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-24T16:36:32Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "1.1.2",
+   "package": "hklpy",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin",
+    "prjemian",
+    "kbeeperez"
+   ],
+   "is_maintainer": true,
+   "released_version": "1.1.2",
+   "released_package": "hklpy",
+   "released_at": "2021-06-16T03:35:29+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
+   "head": {
+    "sha": "2d574c40047a4bea6d6ac0de266ba328a3adca00",
+    "date": "2026-04-24T16:36:31Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/hklpy-feedstock/commit/2d574c40047a4bea6d6ac0de266ba328a3adca00"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "hunter-feedstock",
+   "name": "hunter",
+   "url": "https://github.com/conda-forge/hunter-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-12-12T23:37:13Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "3.8.0",
+   "package": "hunter",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin",
+    "kbeeperez",
+    "conda-forge/event-model"
+   ],
+   "is_maintainer": true,
+   "released_version": "3.8.0",
+   "released_package": "hunter",
+   "released_at": "2022-09-11T03:15:36+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
+   "head": {
+    "sha": "0a527520ad94bab636e7ccfbe9676c51bacf232d",
+    "date": "2026-12-12T23:37:13Z",
+    "message": "Rebuild for python 3.15 (#22)",
+    "url": "https://github.com/conda-forge/hunter-feedstock/commit/0a527520ad94bab636e7ccfbe9676c51bacf232d"
+   },
+   "ci": "success",
+   "ci_systems": {
+    "azure-pipelines": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/hunter-feedstock/runs/150849121302"
+    },
+    "github-actions": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/hunter-feedstock/actions/runs/49041143517/job/150847586573"
+    }
+   },
+   "ci_commit": {
+    "sha": "0a527520ad94bab636e7ccfbe9676c51bacf232d",
+    "date": "2026-12-12T23:37:13Z",
+    "message": "Rebuild for python 3.15 (#22)",
+    "url": "https://github.com/conda-forge/hunter-feedstock/commit/0a527520ad94bab636e7ccfbe9676c51bacf232d",
+    "behind": 0
+   },
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "hxntools-feedstock",
+   "name": "hxntools",
+   "url": "https://github.com/conda-forge/hxntools-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-24T16:42:54Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.6.5",
+   "package": "hxntools",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin",
+    "dmgav",
+    "conda-forge/event-model"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.6.5",
+   "released_package": "hxntools",
+   "released_at": "2021-10-01T18:21:05+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
+   "head": {
+    "sha": "49f5c9270225e53752c2d09de6e6600b545b5df7",
+    "date": "2026-04-24T16:42:53Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/hxntools-feedstock/commit/49f5c9270225e53752c2d09de6e6600b545b5df7"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "isstools-feedstock",
+   "name": "isstools",
+   "url": "https://github.com/conda-forge/isstools-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-23T22:16:18Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "3.0.0",
+   "package": "isstools",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin",
+    "kbeeperez",
+    "conda-forge/event-model"
+   ],
+   "is_maintainer": true,
+   "released_version": "3.0.0",
+   "released_package": "isstools",
+   "released_at": "2021-07-16T18:04:41+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 4,
+     "title": "Rebuild for CFEP-25 `noarch: python` syntax",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2025-01-07T10:23:28Z",
+     "url": "https://github.com/conda-forge/isstools-feedstock/pull/4"
+    }
+   ],
+   "open_prs": 1,
+   "open_issues": 0,
+   "head": {
+    "sha": "6ae5619257ff670a042fb6120c517a07f265da67",
+    "date": "2026-04-23T22:16:17Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/isstools-feedstock/commit/6ae5619257ff670a042fb6120c517a07f265da67"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "kazoo-feedstock",
+   "name": "kazoo",
+   "url": "https://github.com/conda-forge/kazoo-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-21T22:52:04Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "2.11.0",
+   "package": "kazoo",
+   "outputs": [],
+   "maintainers": [
+    "mrocklin",
+    "mrakitin",
+    "StephenSorriaux"
+   ],
+   "is_maintainer": true,
+   "released_version": "2.11.0",
+   "released_package": "kazoo",
+   "released_at": null,
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
+   "head": {
+    "sha": "86a9020dec767d46cc761415551f5f771e782f5f",
+    "date": "2026-04-21T22:52:03Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/kazoo-feedstock/commit/86a9020dec767d46cc761415551f5f771e782f5f"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "kkcalc-feedstock",
+   "name": "kkcalc",
+   "url": "https://github.com/conda-forge/kkcalc-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-12-15T04:47:55Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.8.4",
+   "package": "kkcalc",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.8.4",
+   "released_package": "kkcalc",
+   "released_at": "2026-12-15T04:49:19+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
+   "head": {
+    "sha": "2b29e611d311bbc3cc9e41fe5ddda8e7776ac19f",
+    "date": "2026-12-15T04:47:55Z",
+    "message": "[bot-automerge] kkcalc v0.8.4 (#7)",
+    "url": "https://github.com/conda-forge/kkcalc-feedstock/commit/2b29e611d311bbc3cc9e41fe5ddda8e7776ac19f"
+   },
+   "ci": "success",
+   "ci_systems": {
+    "github-actions": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/kkcalc-feedstock/actions/runs/49465876646/job/152274060183"
+    }
+   },
+   "ci_commit": {
+    "sha": "2b29e611d311bbc3cc9e41fe5ddda8e7776ac19f",
+    "date": "2026-12-15T04:47:55Z",
+    "message": "[bot-automerge] kkcalc v0.8.4 (#7)",
+    "url": "https://github.com/conda-forge/kkcalc-feedstock/commit/2b29e611d311bbc3cc9e41fe5ddda8e7776ac19f",
+    "behind": 0
+   },
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "larixite-feedstock",
+   "name": "larixite",
+   "url": "https://github.com/conda-forge/larixite-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-05-21T05:15:50Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "2026.1.0",
+   "package": "larixite",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin",
+    "maurov"
+   ],
+   "is_maintainer": true,
+   "released_version": "2026.1.0",
+   "released_package": "larixite",
+   "released_at": "2026-05-21T05:18:39+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
+   "head": {
+    "sha": "ceb2287e1e4105b766e36db971ee02964b96ca34",
+    "date": "2026-05-21T05:15:50Z",
+    "message": "Merge pull request #4 from regro-cf-autotick-bot/2026.1.0_h71d240",
+    "url": "https://github.com/conda-forge/larixite-feedstock/commit/ceb2287e1e4105b766e36db971ee02964b96ca34"
+   },
+   "ci": "success",
+   "ci_systems": {
+    "github-actions": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/larixite-feedstock/actions/runs/26206936626/job/77108724150"
+    }
+   },
+   "ci_commit": {
+    "sha": "ceb2287e1e4105b766e36db971ee02964b96ca34",
+    "date": "2026-05-21T05:15:50Z",
+    "message": "Merge pull request #4 from regro-cf-autotick-bot/2026.1.0_h71d240",
+    "url": "https://github.com/conda-forge/larixite-feedstock/commit/ceb2287e1e4105b766e36db971ee02964b96ca34",
+    "behind": 0
+   },
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "legacy-suitcase-feedstock",
+   "name": "legacy-suitcase",
+   "url": "https://github.com/conda-forge/legacy-suitcase-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-21T23:49:17Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.7.0",
+   "package": "legacy-suitcase",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin",
+    "kbeeperez",
+    "conda-forge/event-model"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.7.0",
+   "released_package": "legacy-suitcase",
+   "released_at": "2021-07-16T22:25:31+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 6,
+     "title": "Rebuild for CFEP-25 `noarch: python` syntax",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2025-01-12T20:39:48Z",
+     "url": "https://github.com/conda-forge/legacy-suitcase-feedstock/pull/6"
+    },
+    {
+     "number": 5,
+     "title": "[bot-automerge] legacy-suitcase v0.9.1",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": true,
+     "created_at": "2021-10-14T04:51:15Z",
+     "url": "https://github.com/conda-forge/legacy-suitcase-feedstock/pull/5"
+    },
+    {
+     "number": 4,
+     "title": "[bot-automerge] legacy-suitcase v0.9.0",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": true,
+     "created_at": "2021-10-14T02:45:01Z",
+     "url": "https://github.com/conda-forge/legacy-suitcase-feedstock/pull/4"
+    },
+    {
+     "number": 1,
+     "title": "legacy-suitcase v0.8.0",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": true,
+     "created_at": "2021-07-17T04:11:36Z",
+     "url": "https://github.com/conda-forge/legacy-suitcase-feedstock/pull/1"
+    }
+   ],
+   "open_prs": 4,
+   "open_issues": 0,
+   "head": {
+    "sha": "b6c2a01bcba6e3d4f5c0c8a5d03eced8b4bcb463",
+    "date": "2026-04-21T23:49:16Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/legacy-suitcase-feedstock/commit/b6c2a01bcba6e3d4f5c0c8a5d03eced8b4bcb463"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "lixtools-feedstock",
+   "name": "lixtools",
+   "url": "https://github.com/conda-forge/lixtools-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-22T03:24:58Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "2023.1.23.0",
+   "package": "lixtools",
+   "outputs": [],
+   "maintainers": [
+    "lyang11973",
+    "mrakitin",
+    "kbeeperez",
+    "conda-forge/event-model"
+   ],
+   "is_maintainer": true,
+   "released_version": "2023.1.23.0",
+   "released_package": "lixtools",
+   "released_at": "2021-08-03T17:43:29+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 14,
+     "title": "Rebuild for CFEP-25 `noarch: python` syntax",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2025-01-11T14:56:19Z",
+     "url": "https://github.com/conda-forge/lixtools-feedstock/pull/14"
+    }
+   ],
+   "open_prs": 1,
+   "open_issues": 0,
+   "head": {
+    "sha": "cadc1a86ddc2cad8b2b6757c5c5a6c78393029e6",
+    "date": "2026-04-22T03:24:57Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/lixtools-feedstock/commit/cadc1a86ddc2cad8b2b6757c5c5a6c78393029e6"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "logging_tree-feedstock",
+   "name": "logging_tree",
+   "url": "https://github.com/conda-forge/logging_tree-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-22T03:31:48Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "1.10",
+   "package": "logging_tree",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin",
+    "kbeeperez",
+    "conda-forge/event-model"
+   ],
+   "is_maintainer": true,
+   "released_version": "1.10",
+   "released_package": "logging_tree",
+   "released_at": "2021-07-17T18:20:55+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 4,
+     "title": "Rebuild for CFEP-25 `noarch: python` syntax",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2025-01-19T23:52:42Z",
+     "url": "https://github.com/conda-forge/logging_tree-feedstock/pull/4"
+    }
+   ],
+   "open_prs": 1,
+   "open_issues": 0,
+   "head": {
+    "sha": "d3580dc86620362544a9ede0383bf2b825fe224a",
+    "date": "2026-04-22T03:31:47Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/logging_tree-feedstock/commit/d3580dc86620362544a9ede0383bf2b825fe224a"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "manhole-feedstock",
+   "name": "manhole",
+   "url": "https://github.com/conda-forge/manhole-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-22T03:50:10Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "1.8.1",
+   "package": "manhole",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin",
+    "kbeeperez",
+    "conda-forge/event-model",
+    "BastianZim"
+   ],
+   "is_maintainer": true,
+   "released_version": "1.8.1",
+   "released_package": "manhole",
+   "released_at": "2022-10-30T11:32:21+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
+   "head": {
+    "sha": "4fa16d74ffb33202b3df4c634f1f18e966ad1419",
+    "date": "2026-04-22T03:50:08Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/manhole-feedstock/commit/4fa16d74ffb33202b3df4c634f1f18e966ad1419"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "modestimage-feedstock",
+   "name": "modestimage",
+   "url": "https://github.com/conda-forge/modestimage-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-22T05:38:15Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.2",
+   "package": "ModestImage",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin",
+    "kbeeperez",
+    "conda-forge/event-model"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.2",
+   "released_package": "modestimage",
+   "released_at": "2023-06-07T04:42:52+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 5,
+     "title": "Rebuild for CFEP-25 `noarch: python` syntax",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2024-12-29T19:11:06Z",
+     "url": "https://github.com/conda-forge/modestimage-feedstock/pull/5"
+    }
+   ],
+   "open_prs": 1,
+   "open_issues": 0,
+   "head": {
+    "sha": "ebc12f53924b387f5b26055f13ece4fe7b2a5b43",
+    "date": "2026-04-22T05:38:14Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/modestimage-feedstock/commit/ebc12f53924b387f5b26055f13ece4fe7b2a5b43"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "mxtools-feedstock",
+   "name": "mxtools",
+   "url": "https://github.com/conda-forge/mxtools-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-22T07:48:05Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "1.0.4",
+   "package": "mxtools",
+   "outputs": [],
+   "maintainers": [
+    "vshekar",
+    "JunAishima",
+    "mrakitin"
+   ],
+   "is_maintainer": true,
+   "released_version": "1.0.4",
+   "released_package": "mxtools",
+   "released_at": "2022-04-01T19:01:57+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 18,
+     "title": "Rebuild for CFEP-25 `noarch: python` syntax",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2024-12-29T08:28:57Z",
+     "url": "https://github.com/conda-forge/mxtools-feedstock/pull/18"
+    }
+   ],
+   "open_prs": 1,
+   "open_issues": 0,
+   "head": {
+    "sha": "79b89f2257569baa7e5148012b13f584066d71da",
+    "date": "2026-04-22T07:48:04Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/mxtools-feedstock/commit/79b89f2257569baa7e5148012b13f584066d71da"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "n2snusertools-feedstock",
+   "name": "n2snusertools",
+   "url": "https://github.com/conda-forge/n2snusertools-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-22T07:51:39Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.3.7",
+   "package": "N2SNUserTools",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin",
+    "kbeeperez",
+    "conda-forge/event-model"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.3.7",
+   "released_package": "n2snusertools",
+   "released_at": "2021-07-17T18:07:21+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 7,
+     "title": "[bot-automerge] n2snusertools v0.3.10",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2025-05-22T22:50:41Z",
+     "url": "https://github.com/conda-forge/n2snusertools-feedstock/pull/7"
+    },
+    {
+     "number": 6,
+     "title": "[bot-automerge] n2snusertools v0.3.9",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2025-04-28T17:43:58Z",
+     "url": "https://github.com/conda-forge/n2snusertools-feedstock/pull/6"
+    },
+    {
+     "number": 5,
+     "title": "Rebuild for CFEP-25 `noarch: python` syntax",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2025-01-13T05:19:04Z",
+     "url": "https://github.com/conda-forge/n2snusertools-feedstock/pull/5"
+    }
+   ],
+   "open_prs": 3,
+   "open_issues": 0,
+   "head": {
+    "sha": "a360a2f9263d5372cdff7aefde992b952c1d7150",
+    "date": "2026-04-22T07:51:38Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/n2snusertools-feedstock/commit/a360a2f9263d5372cdff7aefde992b952c1d7150"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "nsls2-detector-handlers-feedstock",
+   "name": "nsls2-detector-handlers",
+   "url": "https://github.com/conda-forge/nsls2-detector-handlers-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-22T11:35:59Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.1.0",
+   "package": "nsls2-detector-handlers",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin",
+    "kbeeperez",
+    "conda-forge/event-model"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.1.0",
+   "released_package": "nsls2-detector-handlers",
+   "released_at": "2021-07-20T01:22:14+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 6,
+     "title": "Rebuild for CFEP-25 `noarch: python` syntax",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2025-01-17T14:19:15Z",
+     "url": "https://github.com/conda-forge/nsls2-detector-handlers-feedstock/pull/6"
+    }
+   ],
+   "open_prs": 1,
+   "open_issues": 0,
+   "head": {
+    "sha": "273226c5e595c73c586000542db2b11937f3d0ae",
+    "date": "2026-04-22T11:35:58Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/nsls2-detector-handlers-feedstock/commit/273226c5e595c73c586000542db2b11937f3d0ae"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "nslsii-feedstock",
+   "name": "nslsii",
+   "url": "https://github.com/conda-forge/nslsii-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-11-26T08:33:35Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.13.1",
+   "package": "nslsii",
+   "outputs": [],
+   "maintainers": [
+    "thopkins32",
+    "jwlodek",
+    "gwbischof",
+    "mrakitin",
+    "jennmald",
+    "conda-forge/event-model"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.13.1",
+   "released_package": "nslsii",
+   "released_at": "2022-07-18T19:42:40+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
+   "head": {
+    "sha": "16508c78e3cdf57826d44c4b04f00d9049ffd9d2",
+    "date": "2026-11-26T08:33:34Z",
+    "message": "[bot-automerge] nslsii v0.13.1 (#71)",
+    "url": "https://github.com/conda-forge/nslsii-feedstock/commit/16508c78e3cdf57826d44c4b04f00d9049ffd9d2"
+   },
+   "ci": "success",
+   "ci_systems": {
+    "github-actions": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/nslsii-feedstock/actions/runs/45784192009/job/139786721326"
+    }
+   },
+   "ci_commit": {
+    "sha": "16508c78e3cdf57826d44c4b04f00d9049ffd9d2",
+    "date": "2026-11-26T08:33:34Z",
+    "message": "[bot-automerge] nslsii v0.13.1 (#71)",
+    "url": "https://github.com/conda-forge/nslsii-feedstock/commit/16508c78e3cdf57826d44c4b04f00d9049ffd9d2",
+    "behind": 0
+   },
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "numconv-feedstock",
+   "name": "numconv",
+   "url": "https://github.com/conda-forge/numconv-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-22T11:37:15Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "2.1.1",
+   "package": "numconv",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin",
+    "kbeeperez",
+    "conda-forge/event-model"
+   ],
+   "is_maintainer": true,
+   "released_version": "2.1.1",
+   "released_package": "numconv",
+   "released_at": "2021-07-22T20:17:01+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 3,
+     "title": "Rebuild for CFEP-25 `noarch: python` syntax",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2024-12-29T01:59:00Z",
+     "url": "https://github.com/conda-forge/numconv-feedstock/pull/3"
+    }
+   ],
+   "open_prs": 1,
+   "open_issues": 0,
+   "head": {
+    "sha": "2595977b7c83fe5c649135b311a57b0917ca5318",
+    "date": "2026-04-22T11:37:14Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/numconv-feedstock/commit/2595977b7c83fe5c649135b311a57b0917ca5318"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "nyxtools-feedstock",
+   "name": "nyxtools",
+   "url": "https://github.com/conda-forge/nyxtools-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-22T11:39:18Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.0.13",
+   "package": "nyxtools",
+   "outputs": [],
+   "maintainers": [
+    "vshekar",
+    "JunAishima",
+    "mrakitin"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.0.13",
+   "released_package": "nyxtools",
+   "released_at": "2022-04-05T14:00:55+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 18,
+     "title": "Rebuild for CFEP-25 `noarch: python` syntax",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2025-01-12T17:29:02Z",
+     "url": "https://github.com/conda-forge/nyxtools-feedstock/pull/18"
+    },
+    {
+     "number": 17,
+     "title": "[bot-automerge] nyxtools v0.0.13",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2023-07-20T15:37:38Z",
+     "url": "https://github.com/conda-forge/nyxtools-feedstock/pull/17"
+    }
+   ],
+   "open_prs": 2,
+   "open_issues": 0,
+   "head": {
+    "sha": "8895f937f787c48a97cc18604b4dc30c39e44b5c",
+    "date": "2026-04-22T11:39:17Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/nyxtools-feedstock/commit/8895f937f787c48a97cc18604b4dc30c39e44b5c"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "opentrons-suite-feedstock",
+   "name": "opentrons-suite",
+   "url": "https://github.com/conda-forge/opentrons-suite-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-22T12:41:03Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "4.6.2",
+   "package": "opentrons-suite",
+   "outputs": [
+    "opentrons_shared_data",
+    "opentrons"
+   ],
+   "maintainers": [
+    "mrakitin"
+   ],
+   "is_maintainer": true,
+   "released_version": "4.6.2",
+   "released_package": "opentrons_shared_data",
+   "released_at": "2021-08-04T03:33:41+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 14,
+     "title": "Rebuild for python 3.13",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2025-08-12T01:02:51Z",
+     "url": "https://github.com/conda-forge/opentrons-suite-feedstock/pull/14"
+    },
+    {
+     "number": 13,
+     "title": "Rebuild for CFEP-25 `noarch: python` syntax",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2025-01-27T02:47:53Z",
+     "url": "https://github.com/conda-forge/opentrons-suite-feedstock/pull/13"
+    },
+    {
+     "number": 11,
+     "title": "[bot-automerge] opentrons-suite v5.0.2",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2022-03-04T02:30:35Z",
+     "url": "https://github.com/conda-forge/opentrons-suite-feedstock/pull/11"
+    },
+    {
+     "number": 10,
+     "title": "[bot-automerge] opentrons-suite v5.0.1",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2022-02-25T00:28:15Z",
+     "url": "https://github.com/conda-forge/opentrons-suite-feedstock/pull/10"
+    },
+    {
+     "number": 9,
+     "title": "[bot-automerge] opentrons-suite v5.0.0",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2022-02-17T01:03:13Z",
+     "url": "https://github.com/conda-forge/opentrons-suite-feedstock/pull/9"
+    },
+    {
+     "number": 8,
+     "title": "[bot-automerge] opentrons-suite v4.7.0",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2021-11-18T21:38:17Z",
+     "url": "https://github.com/conda-forge/opentrons-suite-feedstock/pull/8"
+    },
+    {
+     "number": 7,
+     "title": "Rebuild for python310",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2021-11-09T22:27:47Z",
+     "url": "https://github.com/conda-forge/opentrons-suite-feedstock/pull/7"
+    }
+   ],
+   "open_prs": 7,
+   "open_issues": 0,
+   "head": {
+    "sha": "c318b10f833286a8a8c8fe58d828832252482ea6",
+    "date": "2026-04-22T12:41:02Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/opentrons-suite-feedstock/commit/c318b10f833286a8a8c8fe58d828832252482ea6"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "ophyd-async-feedstock",
+   "name": "ophyd-async",
+   "url": "https://github.com/conda-forge/ophyd-async-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-12-12T02:21:28Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.23.0",
+   "package": "ophyd-async",
+   "outputs": [],
+   "maintainers": [
+    "thopkins32",
+    "mrakitin",
+    "jwlodek"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.23.0",
+   "released_package": "ophyd-async",
+   "released_at": "2026-12-12T02:24:06+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
+   "head": {
+    "sha": "63304476f46f61e7671d44857082144761d5489e",
+    "date": "2026-12-12T02:21:28Z",
+    "message": "Merge pull request #28 from regro-cf-autotick-bot/0.23.0_h149a28",
+    "url": "https://github.com/conda-forge/ophyd-async-feedstock/commit/63304476f46f61e7671d44857082144761d5489e"
+   },
+   "ci": "success",
+   "ci_systems": {
+    "github-actions": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/ophyd-async-feedstock/actions/runs/48918673851/job/150452046049"
+    }
+   },
+   "ci_commit": {
+    "sha": "63304476f46f61e7671d44857082144761d5489e",
+    "date": "2026-12-12T02:21:28Z",
+    "message": "Merge pull request #28 from regro-cf-autotick-bot/0.23.0_h149a28",
+    "url": "https://github.com/conda-forge/ophyd-async-feedstock/commit/63304476f46f61e7671d44857082144761d5489e",
+    "behind": 0
+   },
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "ophyd-feedstock",
+   "name": "ophyd",
+   "url": "https://github.com/conda-forge/ophyd-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-06-04T22:45:22Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "1.11.2",
+   "package": "ophyd",
+   "outputs": [],
+   "maintainers": [
+    "conda-forge/event-model",
+    "danielballan",
+    "klauer",
+    "mrakitin",
+    "tacaswell",
+    "zllentz"
+   ],
+   "is_maintainer": true,
+   "released_version": "1.11.2",
+   "released_package": "ophyd",
+   "released_at": "2019-08-01T15:47:00+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
+   "head": {
+    "sha": "11537174665fc6f36a9e6104dc00d7a9368b35c1",
+    "date": "2026-06-04T22:45:21Z",
+    "message": "Merge pull request #51 from conda-forge-admin/conda_forge_admin_50",
+    "url": "https://github.com/conda-forge/ophyd-feedstock/commit/11537174665fc6f36a9e6104dc00d7a9368b35c1"
+   },
+   "ci": "success",
+   "ci_systems": {
+    "github-actions": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/ophyd-feedstock/actions/runs/26984092264/job/79629819492"
+    }
+   },
+   "ci_commit": {
+    "sha": "11537174665fc6f36a9e6104dc00d7a9368b35c1",
+    "date": "2026-06-04T22:45:21Z",
+    "message": "Merge pull request #51 from conda-forge-admin/conda_forge_admin_50",
+    "url": "https://github.com/conda-forge/ophyd-feedstock/commit/11537174665fc6f36a9e6104dc00d7a9368b35c1",
+    "behind": 0
+   },
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "ophyd-service-feedstock",
+   "name": "ophyd-service",
+   "url": "https://github.com/conda-forge/ophyd-service-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-11-10T14:25:51Z",
+   "recipe_format": "v1 (recipe.yaml)",
+   "recipe_version": "0.0.3",
+   "package": "ophyd-service",
+   "outputs": [],
+   "maintainers": [
+    "dmgav",
+    "mrakitin",
+    "tacaswell"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.0.3",
+   "released_package": "ophyd-service",
+   "released_at": "2026-11-10T14:26:48+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
+   "head": {
+    "sha": "0b0998799a67c5b1cd296109caf9f8f140e7f3ae",
+    "date": "2026-11-10T14:25:51Z",
+    "message": "Merge pull request #1 from regro-cf-autotick-bot/0.0.3_hd1b0b0",
+    "url": "https://github.com/conda-forge/ophyd-service-feedstock/commit/0b0998799a67c5b1cd296109caf9f8f140e7f3ae"
+   },
+   "ci": "success",
+   "ci_systems": {
+    "github-actions": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/ophyd-service-feedstock/actions/runs/42834008405/job/129891234809"
+    }
+   },
+   "ci_commit": {
+    "sha": "0b0998799a67c5b1cd296109caf9f8f140e7f3ae",
+    "date": "2026-11-10T14:25:51Z",
+    "message": "Merge pull request #1 from regro-cf-autotick-bot/0.0.3_hd1b0b0",
+    "url": "https://github.com/conda-forge/ophyd-service-feedstock/commit/0b0998799a67c5b1cd296109caf9f8f140e7f3ae",
+    "behind": 0
+   },
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "oscars-feedstock",
+   "name": "oscars",
+   "url": "https://github.com/conda-forge/oscars-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-22T12:45:28Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "2.1.8",
+   "package": "oscars",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin",
+    "kbeeperez",
+    "conda-forge/event-model"
+   ],
+   "is_maintainer": true,
+   "released_version": "2.1.8",
+   "released_package": "oscars",
+   "released_at": "2023-10-14T17:25:15+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 11,
+     "title": "Rebuild for python 3.15",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2026-09-25T12:03:39Z",
+     "url": "https://github.com/conda-forge/oscars-feedstock/pull/11"
+    },
+    {
+     "number": 10,
+     "title": "Rebuild for python 3.14",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2025-09-05T01:40:28Z",
+     "url": "https://github.com/conda-forge/oscars-feedstock/pull/10"
+    },
+    {
+     "number": 9,
+     "title": "Rebuild for python 3.13",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2024-09-13T01:04:06Z",
+     "url": "https://github.com/conda-forge/oscars-feedstock/pull/9"
+    }
+   ],
+   "open_prs": 3,
+   "open_issues": 0,
+   "head": {
+    "sha": "711786949fa1d4138d0766c2f4735e88abf67a76",
+    "date": "2026-04-22T12:45:26Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/oscars-feedstock/commit/711786949fa1d4138d0766c2f4735e88abf67a76"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "pdfstream-feedstock",
+   "name": "pdfstream",
+   "url": "https://github.com/conda-forge/pdfstream-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-22T13:40:49Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.6.3",
+   "package": "pdfstream",
+   "outputs": [],
+   "maintainers": [
+    "sbillinge",
+    "st3107",
+    "mrakitin",
+    "conda-forge/event-model"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.6.3",
+   "released_package": "pdfstream",
+   "released_at": "2022-08-12T16:52:26+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
+   "head": {
+    "sha": "5fa7a3282aae4ee6988af782b71760bf6842861f",
+    "date": "2026-04-22T13:40:48Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/pdfstream-feedstock/commit/5fa7a3282aae4ee6988af782b71760bf6842861f"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "periodictable-feedstock",
+   "name": "periodictable",
+   "url": "https://github.com/conda-forge/periodictable-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-10-21T12:26:11Z",
+   "recipe_format": "v1 (recipe.yaml)",
+   "recipe_version": "2.1.0",
+   "package": "periodictable",
+   "outputs": [],
+   "maintainers": [
+    "bjodah",
+    "mrakitin"
+   ],
+   "is_maintainer": true,
+   "released_version": "2.1.0",
+   "released_package": "periodictable",
+   "released_at": null,
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
+   "head": {
+    "sha": "c65efb863854dfe4b75ba49cf191b67ad0582fe3",
+    "date": "2026-10-21T12:26:11Z",
+    "message": "Update periodictable to new source location (#14)",
+    "url": "https://github.com/conda-forge/periodictable-feedstock/commit/c65efb863854dfe4b75ba49cf191b67ad0582fe3"
+   },
+   "ci": "success",
+   "ci_systems": {
+    "github-actions": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/periodictable-feedstock/actions/runs/39599576273/job/119220350035"
+    }
+   },
+   "ci_commit": {
+    "sha": "c65efb863854dfe4b75ba49cf191b67ad0582fe3",
+    "date": "2026-10-21T12:26:11Z",
+    "message": "Update periodictable to new source location (#14)",
+    "url": "https://github.com/conda-forge/periodictable-feedstock/commit/c65efb863854dfe4b75ba49cf191b67ad0582fe3",
+    "behind": 0
+   },
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "ppmac-feedstock",
+   "name": "ppmac",
+   "url": "https://github.com/conda-forge/ppmac-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-22T15:46:34Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.2",
+   "package": "ppmac",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin",
+    "conda-forge/event-model"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.2",
+   "released_package": "ppmac",
+   "released_at": "2026-01-14T22:50:31+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
+   "head": {
+    "sha": "8a6a3b32d38da8003a9e309f4a7e2a82df8c6e37",
+    "date": "2026-04-22T15:46:32Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/ppmac-feedstock/commit/8a6a3b32d38da8003a9e309f4a7e2a82df8c6e37"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "punx-feedstock",
+   "name": "punx",
+   "url": "https://github.com/conda-forge/punx-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-22T16:44:28Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.3.5",
+   "package": "punx",
+   "outputs": [],
+   "maintainers": [
+    "conda-forge/event-model",
+    "kbeeperez",
+    "mrakitin",
+    "prjemian"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.3.5",
+   "released_package": "punx",
+   "released_at": "2021-07-19T18:29:15+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
+   "head": {
+    "sha": "ab9cc934f80552ea97179c3707a57a9fa1795260",
+    "date": "2026-04-22T16:44:27Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/punx-feedstock/commit/ab9cc934f80552ea97179c3707a57a9fa1795260"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "py4xs-feedstock",
+   "name": "py4xs",
+   "url": "https://github.com/conda-forge/py4xs-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-22T16:50:19Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "2023.1.23.0",
+   "package": "py4xs",
+   "outputs": [],
+   "maintainers": [
+    "lyang11973",
+    "mrakitin",
+    "kbeeperez",
+    "conda-forge/event-model"
+   ],
+   "is_maintainer": true,
+   "released_version": "2023.1.23.0",
+   "released_package": "py4xs",
+   "released_at": "2021-10-06T03:14:49+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 12,
+     "title": "Rebuild for CFEP-25 `noarch: python` syntax",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2024-12-29T06:44:45Z",
+     "url": "https://github.com/conda-forge/py4xs-feedstock/pull/12"
+    }
+   ],
+   "open_prs": 1,
+   "open_issues": 0,
+   "head": {
+    "sha": "2e9a87a46219479d095fcac41391fd9b9e38cbfa",
+    "date": "2026-04-22T16:50:18Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/py4xs-feedstock/commit/2e9a87a46219479d095fcac41391fd9b9e38cbfa"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "pycentroids-feedstock",
+   "name": "pycentroids",
+   "url": "https://github.com/conda-forge/pycentroids-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-22T17:25:22Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.2.0rc3",
+   "package": "pycentroids",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin",
+    "conda-forge/event-model"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.2.0rc3",
+   "released_package": "pycentroids",
+   "released_at": "2024-04-30T18:58:24+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 13,
+     "title": "Rebuild for python 3.15",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2026-09-27T03:17:07Z",
+     "url": "https://github.com/conda-forge/pycentroids-feedstock/pull/13"
+    },
+    {
+     "number": 12,
+     "title": "Rebuild for python 3.14",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2025-10-01T14:40:56Z",
+     "url": "https://github.com/conda-forge/pycentroids-feedstock/pull/12"
+    },
+    {
+     "number": 11,
+     "title": "Rebuild for python 3.13",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2024-09-21T02:52:49Z",
+     "url": "https://github.com/conda-forge/pycentroids-feedstock/pull/11"
+    }
+   ],
+   "open_prs": 3,
+   "open_issues": 0,
+   "head": {
+    "sha": "a83cc9ab91226e39592592a781838f32c0a981fb",
+    "date": "2026-04-22T17:25:20Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/pycentroids-feedstock/commit/a83cc9ab91226e39592592a781838f32c0a981fb"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "pychx-feedstock",
+   "name": "pychx",
+   "url": "https://github.com/conda-forge/pychx-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-05-14T19:20:37Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "4.4.2",
+   "package": "pychx",
+   "outputs": [],
+   "maintainers": [
+    "JGoodrichBNL",
+    "mrakitin",
+    "conda-forge/event-model"
+   ],
+   "is_maintainer": true,
+   "released_version": "4.4.2",
+   "released_package": "pychx",
+   "released_at": "2022-02-02T23:44:34+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
+   "head": {
+    "sha": "f5f479614b1fc9ffc067dc7fd34a026dbe944880",
+    "date": "2026-05-14T19:20:36Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** add/remove IDs for maintainers ['jgoodrichbnl']",
+    "url": "https://github.com/conda-forge/pychx-feedstock/commit/f5f479614b1fc9ffc067dc7fd34a026dbe944880"
+   },
+   "ci": "success",
+   "ci_systems": {
+    "github-actions": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/pychx-feedstock/actions/runs/25880125502/job/76057583415"
+    }
+   },
+   "ci_commit": {
+    "sha": "9a680350c4a80f39d687952eb565a0159195c6a0",
+    "date": "2026-05-14T19:12:36Z",
+    "message": "[bot-automerge] pychx v4.4.2 (#14)",
+    "url": "https://github.com/conda-forge/pychx-feedstock/commit/9a680350c4a80f39d687952eb565a0159195c6a0",
+    "behind": 3
+   },
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "pyepics-feedstock",
+   "name": "pyepics",
+   "url": "https://github.com/conda-forge/pyepics-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-12-20T14:27:36Z",
+   "recipe_format": "v1 (recipe.yaml)",
+   "recipe_version": "3.5.10",
+   "package": "pyepics",
+   "outputs": [],
+   "maintainers": [
+    "jan-janssen",
+    "hhslepicka",
+    "mrakitin",
+    "stuartcampbell",
+    "tacaswell"
+   ],
+   "is_maintainer": true,
+   "released_version": "3.5.10",
+   "released_package": "pyepics",
+   "released_at": "2019-03-11T00:54:26+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
+   "head": {
+    "sha": "f7f5a0c62fe64abdcc3449b4aba7ccc18f0e9e62",
+    "date": "2026-12-20T14:27:32Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration CondaForgeYAMLCleanup",
+    "url": "https://github.com/conda-forge/pyepics-feedstock/commit/f7f5a0c62fe64abdcc3449b4aba7ccc18f0e9e62"
+   },
+   "ci": "success",
+   "ci_systems": {
+    "azure-pipelines": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/pyepics-feedstock/runs/103313195942"
+    },
+    "github-actions": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/pyepics-feedstock/actions/runs/34613980986/job/103311192230"
+    }
+   },
+   "ci_commit": {
+    "sha": "b073c13754ba2aec91a87ff259bfc46d413570c0",
+    "date": "2026-09-11T15:04:50Z",
+    "message": "Rebuild for python 3.15 (#63)",
+    "url": "https://github.com/conda-forge/pyepics-feedstock/commit/b073c13754ba2aec91a87ff259bfc46d413570c0",
+    "behind": 1
+   },
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "pygix-feedstock",
+   "name": "pygix",
+   "url": "https://github.com/conda-forge/pygix-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-22T17:40:58Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "2022.11.14",
+   "package": "pygix",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin",
+    "gfreychet"
+   ],
+   "is_maintainer": true,
+   "released_version": "2022.11.14",
+   "released_package": "pygix",
+   "released_at": "2021-10-07T15:43:45+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 5,
+     "title": "Rebuild for CFEP-25 `noarch: python` syntax",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2024-12-26T23:35:15Z",
+     "url": "https://github.com/conda-forge/pygix-feedstock/pull/5"
+    }
+   ],
+   "open_prs": 1,
+   "open_issues": 0,
+   "head": {
+    "sha": "f0ca2bd4c259080ccfa92014132e53820bd81f8a",
+    "date": "2026-04-22T17:40:57Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/pygix-feedstock/commit/f0ca2bd4c259080ccfa92014132e53820bd81f8a"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "pyhanko-certvalidator-feedstock",
+   "name": "pyhanko-certvalidator",
+   "url": "https://github.com/conda-forge/pyhanko-certvalidator-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-12-09T03:30:02Z",
+   "recipe_format": "v1 (recipe.yaml)",
+   "recipe_version": "0.33.1",
+   "package": "pyhanko-certvalidator",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin",
+    "killua156"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.33.1",
+   "released_package": "pyhanko-certvalidator",
+   "released_at": "2022-04-11T12:27:06+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
+   "head": {
+    "sha": "e84ffd6c435c5e5e7049a444c41d8ad1578f143e",
+    "date": "2026-12-09T03:30:01Z",
+    "message": "[bot-automerge] pyhanko-certvalidator v0.33.1 (#32)",
+    "url": "https://github.com/conda-forge/pyhanko-certvalidator-feedstock/commit/e84ffd6c435c5e5e7049a444c41d8ad1578f143e"
+   },
+   "ci": "success",
+   "ci_systems": {
+    "github-actions": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/pyhanko-certvalidator-feedstock/actions/runs/48221337300/job/148022033276"
+    }
+   },
+   "ci_commit": {
+    "sha": "e84ffd6c435c5e5e7049a444c41d8ad1578f143e",
+    "date": "2026-12-09T03:30:01Z",
+    "message": "[bot-automerge] pyhanko-certvalidator v0.33.1 (#32)",
+    "url": "https://github.com/conda-forge/pyhanko-certvalidator-feedstock/commit/e84ffd6c435c5e5e7049a444c41d8ad1578f143e",
+    "behind": 0
+   },
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "pyhanko-feedstock",
+   "name": "pyhanko",
+   "url": "https://github.com/conda-forge/pyhanko-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-11-20T02:19:07Z",
+   "recipe_format": "v1 (recipe.yaml)",
+   "recipe_version": "0.38.2",
+   "package": "pyhanko",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin",
+    "killua156"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.38.2",
+   "released_package": "pyhanko",
+   "released_at": "2022-04-25T07:40:54+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 1,
+   "head": {
+    "sha": "c2803261f9e80c84916f9f93d1cce18948967a32",
+    "date": "2026-11-20T02:19:06Z",
+    "message": "[bot-automerge] pyhanko v0.38.2 (#29)",
+    "url": "https://github.com/conda-forge/pyhanko-feedstock/commit/c2803261f9e80c84916f9f93d1cce18948967a32"
+   },
+   "ci": "success",
+   "ci_systems": {
+    "github-actions": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/pyhanko-feedstock/actions/runs/44659915054/job/136035327045"
+    }
+   },
+   "ci_commit": {
+    "sha": "c2803261f9e80c84916f9f93d1cce18948967a32",
+    "date": "2026-11-20T02:19:06Z",
+    "message": "[bot-automerge] pyhanko v0.38.2 (#29)",
+    "url": "https://github.com/conda-forge/pyhanko-feedstock/commit/c2803261f9e80c84916f9f93d1cce18948967a32",
+    "behind": 0
+   },
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "pyisemail-feedstock",
+   "name": "pyisemail",
+   "url": "https://github.com/conda-forge/pyisemail-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-12-15T03:18:49Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "1.3.2",
+   "package": "pyIsEmail",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin"
+   ],
+   "is_maintainer": true,
+   "released_version": "1.3.2",
+   "released_package": "pyisemail",
+   "released_at": "2026-12-15T03:20:12+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 8,
+     "title": "[bot-automerge] pyisemail v2.0.1",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2026-12-15T05:04:43Z",
+     "url": "https://github.com/conda-forge/pyisemail-feedstock/pull/8"
+    }
+   ],
+   "open_prs": 1,
+   "open_issues": 0,
+   "head": {
+    "sha": "51dd9f90d3dd495e09bdd7a2a5f4cda780b52902",
+    "date": "2026-12-15T03:18:48Z",
+    "message": "Merge pull request #6 from regro-cf-autotick-bot/noarch_python_min-migration-1_h74ca1f",
+    "url": "https://github.com/conda-forge/pyisemail-feedstock/commit/51dd9f90d3dd495e09bdd7a2a5f4cda780b52902"
+   },
+   "ci": "success",
+   "ci_systems": {
+    "github-actions": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/pyisemail-feedstock/actions/runs/49453963971/job/152234156044"
+    }
+   },
+   "ci_commit": {
+    "sha": "51dd9f90d3dd495e09bdd7a2a5f4cda780b52902",
+    "date": "2026-12-15T03:18:48Z",
+    "message": "Merge pull request #6 from regro-cf-autotick-bot/noarch_python_min-migration-1_h74ca1f",
+    "url": "https://github.com/conda-forge/pyisemail-feedstock/commit/51dd9f90d3dd495e09bdd7a2a5f4cda780b52902",
+    "behind": 0
+   },
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "pyolog-feedstock",
+   "name": "pyolog",
+   "url": "https://github.com/conda-forge/pyolog-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-22T18:33:30Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "4.5.1",
+   "package": "pyOlog",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin",
+    "kbeeperez",
+    "conda-forge/event-model"
+   ],
+   "is_maintainer": true,
+   "released_version": "4.5.1",
+   "released_package": "pyolog",
+   "released_at": "2022-01-07T17:32:24+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
+   "head": {
+    "sha": "d1d50b3b5e50d49c4d878bf15d0bee07ee35ebad",
+    "date": "2026-04-22T18:33:29Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/pyolog-feedstock/commit/d1d50b3b5e50d49c4d878bf15d0bee07ee35ebad"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "pyperformance-feedstock",
+   "name": "pyperformance",
+   "url": "https://github.com/conda-forge/pyperformance-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-07-14T18:38:10Z",
+   "recipe_format": "v1 (recipe.yaml)",
+   "recipe_version": "1.14.0",
+   "package": "pyperformance",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin",
+    "xhochy"
+   ],
+   "is_maintainer": true,
+   "released_version": "1.14.0",
+   "released_package": "pyperformance",
+   "released_at": "2021-10-20T15:04:52+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
+   "head": {
+    "sha": "0a7acc1ccf5751e842ed1e5ab9234dbb1a717879",
+    "date": "2026-07-14T18:38:05Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** add/remove IDs for maintainers ['xhochy']",
+    "url": "https://github.com/conda-forge/pyperformance-feedstock/commit/0a7acc1ccf5751e842ed1e5ab9234dbb1a717879"
+   },
+   "ci": "success",
+   "ci_systems": {
+    "github-actions": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/pyperformance-feedstock/actions/runs/29358650587/job/87172715311"
+    }
+   },
+   "ci_commit": {
+    "sha": "4e6ed31f129f29a427238e7e84f0ffee94cd0a51",
+    "date": "2026-07-14T18:37:54Z",
+    "message": "Merge pull request #13 from xhochy/revamp",
+    "url": "https://github.com/conda-forge/pyperformance-feedstock/commit/4e6ed31f129f29a427238e7e84f0ffee94cd0a51",
+    "behind": 1
+   },
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "pyresttable-feedstock",
+   "name": "pyresttable",
+   "url": "https://github.com/conda-forge/pyresttable-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-08-11T02:32:58Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "2020.0.11",
+   "package": "pyRestTable",
+   "outputs": [],
+   "maintainers": [
+    "prjemian",
+    "mrakitin",
+    "kbeeperez"
+   ],
+   "is_maintainer": true,
+   "released_version": "2020.0.11",
+   "released_package": "pyresttable",
+   "released_at": "2022-08-26T07:03:56+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
+   "head": {
+    "sha": "a8a6d949617f84d3063e7152d5fbbbd2740a9795",
+    "date": "2026-08-11T02:32:58Z",
+    "message": "Merge pull request #7 from prjemian/v2020.0.11",
+    "url": "https://github.com/conda-forge/pyresttable-feedstock/commit/a8a6d949617f84d3063e7152d5fbbbd2740a9795"
+   },
+   "ci": "success",
+   "ci_systems": {
+    "github-actions": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/pyresttable-feedstock/actions/runs/31452710638/job/93660096055"
+    }
+   },
+   "ci_commit": {
+    "sha": "a8a6d949617f84d3063e7152d5fbbbd2740a9795",
+    "date": "2026-08-11T02:32:58Z",
+    "message": "Merge pull request #7 from prjemian/v2020.0.11",
+    "url": "https://github.com/conda-forge/pyresttable-feedstock/commit/a8a6d949617f84d3063e7152d5fbbbd2740a9795",
+    "behind": 0
+   },
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "pyshortcuts-feedstock",
+   "name": "pyshortcuts",
+   "url": "https://github.com/conda-forge/pyshortcuts-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-12-14T03:02:05Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "1.9.12",
+   "package": "pyshortcuts",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin",
+    "newville",
+    "conda-forge/event-model"
+   ],
+   "is_maintainer": true,
+   "released_version": "1.9.12",
+   "released_package": "pyshortcuts",
+   "released_at": "2022-10-30T10:06:59+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 1,
+   "head": {
+    "sha": "b6478ba7c9f4e0dd54041001865d06e6044b3e19",
+    "date": "2026-12-14T03:02:04Z",
+    "message": "[bot-automerge] pyshortcuts v1.9.12 (#32)",
+    "url": "https://github.com/conda-forge/pyshortcuts-feedstock/commit/b6478ba7c9f4e0dd54041001865d06e6044b3e19"
+   },
+   "ci": "failure",
+   "ci_systems": {
+    "azure-pipelines": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/pyshortcuts-feedstock/runs/151378254281"
+    },
+    "github-actions": {
+     "state": "failure",
+     "url": "https://github.com/conda-forge/pyshortcuts-feedstock/actions/runs/49202479482/job/151363015020"
+    }
+   },
+   "ci_commit": {
+    "sha": "b6478ba7c9f4e0dd54041001865d06e6044b3e19",
+    "date": "2026-12-14T03:02:04Z",
+    "message": "[bot-automerge] pyshortcuts v1.9.12 (#32)",
+    "url": "https://github.com/conda-forge/pyshortcuts-feedstock/commit/b6478ba7c9f4e0dd54041001865d06e6044b3e19",
+    "behind": 0
+   },
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "pystackreg-feedstock",
+   "name": "pystackreg",
+   "url": "https://github.com/conda-forge/pystackreg-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-11-22T08:31:41Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.3.0",
+   "package": "pystackreg",
+   "outputs": [],
+   "maintainers": [
+    "glichtner",
+    "mrakitin"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.3.0",
+   "released_package": "pystackreg",
+   "released_at": "2022-07-07T17:11:18+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
+   "head": {
+    "sha": "7351baca3207e2e1a22854986eaa6c8c4660fd73",
+    "date": "2026-11-22T08:31:41Z",
+    "message": "Merge pull request #29 from regro-cf-autotick-bot/rebuild-python315-0-1_hc4d398",
+    "url": "https://github.com/conda-forge/pystackreg-feedstock/commit/7351baca3207e2e1a22854986eaa6c8c4660fd73"
+   },
+   "ci": "success",
+   "ci_systems": {
+    "azure-pipelines": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/pystackreg-feedstock/runs/137151275731"
+    },
+    "github-actions": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/pystackreg-feedstock/actions/runs/45003230029/job/137149099862"
+    }
+   },
+   "ci_commit": {
+    "sha": "7351baca3207e2e1a22854986eaa6c8c4660fd73",
+    "date": "2026-11-22T08:31:41Z",
+    "message": "Merge pull request #29 from regro-cf-autotick-bot/rebuild-python315-0-1_hc4d398",
+    "url": "https://github.com/conda-forge/pystackreg-feedstock/commit/7351baca3207e2e1a22854986eaa6c8c4660fd73",
+    "behind": 0
+   },
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "pyxdameraulevenshtein-feedstock",
+   "name": "pyxdameraulevenshtein",
+   "url": "https://github.com/conda-forge/pyxdameraulevenshtein-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-12-16T03:00:46Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "1.11.0",
+   "package": "pyxDamerauLevenshtein",
+   "outputs": [],
+   "maintainers": [
+    "conda-forge/event-model",
+    "CJ-Wright",
+    "mrakitin"
+   ],
+   "is_maintainer": true,
+   "released_version": "1.11.0",
+   "released_package": "pyxdameraulevenshtein",
+   "released_at": "2021-02-09T19:14:42+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
+   "head": {
+    "sha": "a80ba860986edb1e6dca9f3faf4961d44b92c6be",
+    "date": "2026-12-16T03:00:45Z",
+    "message": "Rebuild for python 3.15 (#48)",
+    "url": "https://github.com/conda-forge/pyxdameraulevenshtein-feedstock/commit/a80ba860986edb1e6dca9f3faf4961d44b92c6be"
+   },
+   "ci": "success",
+   "ci_systems": {
+    "azure-pipelines": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/pyxdameraulevenshtein-feedstock/runs/153119482313"
+    },
+    "github-actions": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/pyxdameraulevenshtein-feedstock/actions/runs/49706349951/job/153115826912"
+    }
+   },
+   "ci_commit": {
+    "sha": "a80ba860986edb1e6dca9f3faf4961d44b92c6be",
+    "date": "2026-12-16T03:00:45Z",
+    "message": "Rebuild for python 3.15 (#48)",
+    "url": "https://github.com/conda-forge/pyxdameraulevenshtein-feedstock/commit/a80ba860986edb1e6dca9f3faf4961d44b92c6be",
+    "behind": 0
+   },
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "pyxrf-feedstock",
+   "name": "pyxrf",
+   "url": "https://github.com/conda-forge/pyxrf-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-22T20:37:15Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "1.0.31",
+   "package": "pyxrf",
+   "outputs": [],
+   "maintainers": [
+    "tschoonj",
+    "dmgav",
+    "mrakitin"
+   ],
+   "is_maintainer": true,
+   "released_version": "1.0.31",
+   "released_package": "pyxrf",
+   "released_at": "2022-08-08T20:17:29+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
+   "head": {
+    "sha": "50eb8ddd4e57e7ea2f70df98767029bc1de4291b",
+    "date": "2026-04-22T20:37:13Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/pyxrf-feedstock/commit/50eb8ddd4e57e7ea2f70df98767029bc1de4291b"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "pyzbar-feedstock",
+   "name": "pyzbar",
+   "url": "https://github.com/conda-forge/pyzbar-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-22T20:37:31Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.1.9",
+   "package": "pyzbar",
+   "outputs": [],
+   "maintainers": [
+    "carlodri",
+    "Ryan-Dmello",
+    "bollwyvl",
+    "mrakitin"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.1.9",
+   "released_package": "pyzbar",
+   "released_at": "2021-08-16T16:59:35+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 1,
+   "head": {
+    "sha": "3cbcb3461c80a2a3a6c5a090e4042b97a41702d7",
+    "date": "2026-04-22T20:37:30Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/pyzbar-feedstock/commit/3cbcb3461c80a2a3a6c5a090e4042b97a41702d7"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "qt5reactor-feedstock",
+   "name": "qt5reactor",
+   "url": "https://github.com/conda-forge/qt5reactor-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-12-15T03:39:12Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.6.3",
+   "package": "qt5reactor",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.6.3",
+   "released_package": "qt5reactor",
+   "released_at": "2019-11-04T16:45:20+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
+   "head": {
+    "sha": "fe823ccfaa67350358d49829b00e7ebb40ccde81",
+    "date": "2026-12-15T03:39:11Z",
+    "message": "Merge pull request #10 from regro-cf-autotick-bot/noarch_python_min-migration-1_ha79a27",
+    "url": "https://github.com/conda-forge/qt5reactor-feedstock/commit/fe823ccfaa67350358d49829b00e7ebb40ccde81"
+   },
+   "ci": "success",
+   "ci_systems": {
+    "github-actions": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/qt5reactor-feedstock/actions/runs/49456715998/job/152243463089"
+    }
+   },
+   "ci_commit": {
+    "sha": "fe823ccfaa67350358d49829b00e7ebb40ccde81",
+    "date": "2026-12-15T03:39:11Z",
+    "message": "Merge pull request #10 from regro-cf-autotick-bot/noarch_python_min-migration-1_ha79a27",
+    "url": "https://github.com/conda-forge/qt5reactor-feedstock/commit/fe823ccfaa67350358d49829b00e7ebb40ccde81",
+    "behind": 0
+   },
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "qt_epics-feedstock",
+   "name": "qt_epics",
+   "url": "https://github.com/conda-forge/qt_epics-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-22T20:43:15Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.0.4",
+   "package": "qt_epics",
+   "outputs": [],
+   "maintainers": [
+    "JunAishima",
+    "mrakitin"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.0.4",
+   "released_package": "qt_epics",
+   "released_at": "2021-12-22T18:54:37+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 1,
+     "title": "Rebuild for CFEP-25 `noarch: python` syntax",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2025-01-18T10:34:48Z",
+     "url": "https://github.com/conda-forge/qt_epics-feedstock/pull/1"
+    }
+   ],
+   "open_prs": 1,
+   "open_issues": 0,
+   "head": {
+    "sha": "6f5368bce89d59199bf6086c4f64a3059ade3812",
+    "date": "2026-04-22T20:43:13Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/qt_epics-feedstock/commit/6f5368bce89d59199bf6086c4f64a3059ade3812"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "recordwhat-feedstock",
+   "name": "recordwhat",
+   "url": "https://github.com/conda-forge/recordwhat-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-22T23:39:16Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.4",
+   "package": "recordwhat",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin",
+    "kbeeperez",
+    "conda-forge/event-model"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.4",
+   "released_package": "recordwhat",
+   "released_at": "2021-07-19T18:59:15+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 3,
+     "title": "Rebuild for CFEP-25 `noarch: python` syntax",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2024-12-24T13:43:20Z",
+     "url": "https://github.com/conda-forge/recordwhat-feedstock/pull/3"
+    }
+   ],
+   "open_prs": 1,
+   "open_issues": 0,
+   "head": {
+    "sha": "34dc178cfdad0ab1f246eeb1aa3313ff5f9eb439",
+    "date": "2026-04-22T23:39:15Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/recordwhat-feedstock/commit/34dc178cfdad0ab1f246eeb1aa3313ff5f9eb439"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "redis-dict-feedstock",
+   "name": "redis-dict",
+   "url": "https://github.com/conda-forge/redis-dict-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-12-15T04:13:13Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "3.5.0",
+   "package": "redis-dict",
+   "outputs": [],
+   "maintainers": [
+    "Attumm",
+    "mrakitin"
+   ],
+   "is_maintainer": true,
+   "released_version": "3.5.0",
+   "released_package": "redis-dict",
+   "released_at": "2026-12-15T04:14:30+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
+   "head": {
+    "sha": "225d067eb92e9b18b081e8a7cc6d592c3696b120",
+    "date": "2026-12-15T04:13:13Z",
+    "message": "Merge pull request #27 from regro-cf-autotick-bot/noarch_python_min-migration-1_hf0c480",
+    "url": "https://github.com/conda-forge/redis-dict-feedstock/commit/225d067eb92e9b18b081e8a7cc6d592c3696b120"
+   },
+   "ci": "success",
+   "ci_systems": {
+    "github-actions": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/redis-dict-feedstock/actions/runs/49461276576/job/152258665777"
+    }
+   },
+   "ci_commit": {
+    "sha": "225d067eb92e9b18b081e8a7cc6d592c3696b120",
+    "date": "2026-12-15T04:13:13Z",
+    "message": "Merge pull request #27 from regro-cf-autotick-bot/noarch_python_min-migration-1_hf0c480",
+    "url": "https://github.com/conda-forge/redis-dict-feedstock/commit/225d067eb92e9b18b081e8a7cc6d592c3696b120",
+    "behind": 0
+   },
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "redis-json-dict-feedstock",
+   "name": "redis-json-dict",
+   "url": "https://github.com/conda-forge/redis-json-dict-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-22T23:39:51Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.2.2",
+   "package": "redis-json-dict",
+   "outputs": [],
+   "maintainers": [
+    "danielballan",
+    "hyperrealist",
+    "mrakitin"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.2.2",
+   "released_package": "redis-json-dict",
+   "released_at": "2026-01-13T22:45:24+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
+   "head": {
+    "sha": "cc8c6a560358caec700f0b44a2351c6d63e57e31",
+    "date": "2026-04-22T23:39:50Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/redis-json-dict-feedstock/commit/cc8c6a560358caec700f0b44a2351c6d63e57e31"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "rixs-feedstock",
+   "name": "rixs",
+   "url": "https://github.com/conda-forge/rixs-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-22T23:48:31Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.0.3",
+   "package": "rixs",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin",
+    "kbeeperez",
+    "conda-forge/event-model"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.0.3",
+   "released_package": "rixs",
+   "released_at": "2021-07-23T19:47:05+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 3,
+     "title": "Rebuild for CFEP-25 `noarch: python` syntax",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2025-01-01T01:03:44Z",
+     "url": "https://github.com/conda-forge/rixs-feedstock/pull/3"
+    }
+   ],
+   "open_prs": 1,
+   "open_issues": 0,
+   "head": {
+    "sha": "a7982bdd0db030f72d8ebd3b485382e69620b69a",
+    "date": "2026-04-22T23:48:30Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/rixs-feedstock/commit/a7982bdd0db030f72d8ebd3b485382e69620b69a"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "sasdata-feedstock",
+   "name": "sasdata",
+   "url": "https://github.com/conda-forge/sasdata-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-08-01T01:46:44Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.12.2",
+   "package": "sasdata",
+   "outputs": [],
+   "maintainers": [
+    "backmari",
+    "mrakitin"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.12.2",
+   "released_package": "sasdata",
+   "released_at": "2026-08-01T01:49:38+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
+   "head": {
+    "sha": "f761ebeba3a31015c8495171fdbcef5ffd49af2c",
+    "date": "2026-08-01T01:46:43Z",
+    "message": "Merge pull request #1 from regro-cf-autotick-bot/0.12.2_hca7931",
+    "url": "https://github.com/conda-forge/sasdata-feedstock/commit/f761ebeba3a31015c8495171fdbcef5ffd49af2c"
+   },
+   "ci": "success",
+   "ci_systems": {
+    "github-actions": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/sasdata-feedstock/actions/runs/30678652170/job/91310977607"
+    }
+   },
+   "ci_commit": {
+    "sha": "f761ebeba3a31015c8495171fdbcef5ffd49af2c",
+    "date": "2026-08-01T01:46:43Z",
+    "message": "Merge pull request #1 from regro-cf-autotick-bot/0.12.2_hca7931",
+    "url": "https://github.com/conda-forge/sasdata-feedstock/commit/f761ebeba3a31015c8495171fdbcef5ffd49af2c",
+    "behind": 0
+   },
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "sasmodels-feedstock",
+   "name": "sasmodels",
+   "url": "https://github.com/conda-forge/sasmodels-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-12-20T15:12:46Z",
+   "recipe_format": "v1 (recipe.yaml)",
+   "recipe_version": "1.1.0",
+   "package": "sasmodels",
+   "outputs": [],
+   "maintainers": [
+    "backmari",
+    "tschoonj",
+    "mrakitin"
+   ],
+   "is_maintainer": true,
+   "released_version": "1.1.0",
+   "released_package": "sasmodels",
+   "released_at": "2020-04-24T13:41:58+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
+   "head": {
+    "sha": "8e6e53642068cb7b7b4d25e6a4c9348ebd5c1bed",
+    "date": "2026-12-20T15:12:44Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration CondaForgeYAMLCleanup",
+    "url": "https://github.com/conda-forge/sasmodels-feedstock/commit/8e6e53642068cb7b7b4d25e6a4c9348ebd5c1bed"
+   },
+   "ci": "success",
+   "ci_systems": {
+    "github-actions": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/sasmodels-feedstock/actions/runs/32274099430/job/96137266598"
+    }
+   },
+   "ci_commit": {
+    "sha": "33f365442a61f70127df2be16d5472e9dc2b15ca",
+    "date": "2026-08-19T16:07:23Z",
+    "message": "V1 (#20)",
+    "url": "https://github.com/conda-forge/sasmodels-feedstock/commit/33f365442a61f70127df2be16d5472e9dc2b15ca",
+    "behind": 1
+   },
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "sasview-feedstock",
+   "name": "sasview",
+   "url": "https://github.com/conda-forge/sasview-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-12-14T14:50:29Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "6.2.1.post2",
+   "package": "sasview",
+   "outputs": [],
+   "maintainers": [
+    "backmari",
+    "mdoucet",
+    "mrakitin",
+    "rozyczko",
+    "stuartcampbell",
+    "pbeaucage",
+    "wpotrzebowski"
+   ],
+   "is_maintainer": true,
+   "released_version": "6.2.1.post2",
+   "released_package": "sasview",
+   "released_at": "2026-12-14T14:58:13+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 55,
+     "title": "ENH: update package version to 6.2.0",
+     "author": "conda-forge-admin",
+     "bot": true,
+     "draft": false,
+     "created_at": "2026-08-01T02:09:14Z",
+     "url": "https://github.com/conda-forge/sasview-feedstock/pull/55"
+    }
+   ],
+   "open_prs": 1,
+   "open_issues": 3,
+   "head": {
+    "sha": "8a15c0ccb817b87953d5b6a2be2bc860caf4c3d0",
+    "date": "2026-12-14T14:50:29Z",
+    "message": "[bot-automerge] sasview v6.2.1.post2 (#61)",
+    "url": "https://github.com/conda-forge/sasview-feedstock/commit/8a15c0ccb817b87953d5b6a2be2bc860caf4c3d0"
+   },
+   "ci": "success",
+   "ci_systems": {
+    "azure-pipelines": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/sasview-feedstock/runs/151761079524"
+    },
+    "github-actions": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/sasview-feedstock/actions/runs/49313898503/job/151738528798"
+    }
+   },
+   "ci_commit": {
+    "sha": "8a15c0ccb817b87953d5b6a2be2bc860caf4c3d0",
+    "date": "2026-12-14T14:50:29Z",
+    "message": "[bot-automerge] sasview v6.2.1.post2 (#61)",
+    "url": "https://github.com/conda-forge/sasview-feedstock/commit/8a15c0ccb817b87953d5b6a2be2bc860caf4c3d0",
+    "behind": 0
+   },
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "shadow3-feedstock",
+   "name": "shadow3",
+   "url": "https://github.com/conda-forge/shadow3-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-23T00:49:05Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "23.9.19",
+   "package": "shadow3",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin",
+    "kbeeperez",
+    "conda-forge/event-model"
+   ],
+   "is_maintainer": true,
+   "released_version": "23.9.19",
+   "released_package": "shadow3",
+   "released_at": "2022-08-18T20:14:32+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 22,
+     "title": "Rebuild for python 3.14",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2025-10-03T16:10:48Z",
+     "url": "https://github.com/conda-forge/shadow3-feedstock/pull/22"
+    },
+    {
+     "number": 21,
+     "title": "Rebuild for python 3.13",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2025-04-11T22:53:21Z",
+     "url": "https://github.com/conda-forge/shadow3-feedstock/pull/21"
+    },
+    {
+     "number": 20,
+     "title": "Rebuild for numpy 2.0",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2024-07-21T17:56:19Z",
+     "url": "https://github.com/conda-forge/shadow3-feedstock/pull/20"
+    },
+    {
+     "number": 19,
+     "title": "Rebuild for python312",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2024-04-29T04:27:06Z",
+     "url": "https://github.com/conda-forge/shadow3-feedstock/pull/19"
+    },
+    {
+     "number": 18,
+     "title": "Enable Python 3.12 builds",
+     "author": "mrakitin",
+     "bot": false,
+     "draft": true,
+     "created_at": "2024-04-29T02:26:38Z",
+     "url": "https://github.com/conda-forge/shadow3-feedstock/pull/18"
+    }
+   ],
+   "open_prs": 5,
+   "open_issues": 0,
+   "head": {
+    "sha": "bfc1d0ec859c10f11a2ee9ba2370aface93e7f45",
+    "date": "2026-04-23T00:49:04Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/shadow3-feedstock/commit/bfc1d0ec859c10f11a2ee9ba2370aface93e7f45"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "shed-feedstock",
+   "name": "shed",
+   "url": "https://github.com/conda-forge/shed-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-23T00:50:05Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.8.0",
+   "package": "shed-streaming",
+   "outputs": [],
+   "maintainers": [
+    "sbillinge",
+    "st3107",
+    "mrakitin"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.8.0",
+   "released_package": "shed-streaming",
+   "released_at": "2022-03-01T19:30:17+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 29,
+     "title": "Rebuild for CFEP-25 `noarch: python` syntax",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2024-12-26T20:14:34Z",
+     "url": "https://github.com/conda-forge/shed-feedstock/pull/29"
+    }
+   ],
+   "open_prs": 1,
+   "open_issues": 0,
+   "head": {
+    "sha": "c15e3b3a87a584119951abc5020b3f6357128aae",
+    "date": "2026-04-23T00:50:05Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/shed-feedstock/commit/c15e3b3a87a584119951abc5020b3f6357128aae"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "shed-streaming-feedstock",
+   "name": "shed-streaming",
+   "url": "https://github.com/conda-forge/shed-streaming-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-23T00:50:07Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.8.0",
+   "package": "shed-streaming",
+   "outputs": [],
+   "maintainers": [
+    "sbillinge",
+    "st3107",
+    "mrakitin"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.8.0",
+   "released_package": "shed-streaming",
+   "released_at": "2022-03-01T19:30:17+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 1,
+     "title": "Rebuild for CFEP-25 `noarch: python` syntax",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2025-01-10T13:40:22Z",
+     "url": "https://github.com/conda-forge/shed-streaming-feedstock/pull/1"
+    }
+   ],
+   "open_prs": 1,
+   "open_issues": 0,
+   "head": {
+    "sha": "b6d87767a07bd8404c14f2ed9a28edd55a9f9eaa",
+    "date": "2026-04-23T00:50:06Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/shed-streaming-feedstock/commit/b6d87767a07bd8404c14f2ed9a28edd55a9f9eaa"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "signalslot-feedstock",
+   "name": "signalslot",
+   "url": "https://github.com/conda-forge/signalslot-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-23T00:52:04Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.2.0",
+   "package": "signalslot",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin",
+    "kbeeperez",
+    "conda-forge/event-model"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.2.0",
+   "released_package": "signalslot",
+   "released_at": "2021-07-23T03:03:01+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 4,
+     "title": "Rebuild for CFEP-25 `noarch: python` syntax",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2025-01-19T03:00:27Z",
+     "url": "https://github.com/conda-forge/signalslot-feedstock/pull/4"
+    }
+   ],
+   "open_prs": 1,
+   "open_issues": 0,
+   "head": {
+    "sha": "de7acb138936a3d6db69f384d7252337c439323c",
+    "date": "2026-04-23T00:52:03Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/signalslot-feedstock/commit/de7acb138936a3d6db69f384d7252337c439323c"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "simple-pid-feedstock",
+   "name": "simple-pid",
+   "url": "https://github.com/conda-forge/simple-pid-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-23T00:53:15Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "1.0.1",
+   "package": "simple-pid",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin",
+    "kbeeperez",
+    "conda-forge/event-model"
+   ],
+   "is_maintainer": true,
+   "released_version": "1.0.1",
+   "released_package": "simple-pid",
+   "released_at": "2021-07-23T19:45:04+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 5,
+     "title": "Rebuild for CFEP-25 `noarch: python` syntax",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2024-12-29T15:49:45Z",
+     "url": "https://github.com/conda-forge/simple-pid-feedstock/pull/5"
+    },
+    {
+     "number": 4,
+     "title": "[bot-automerge] simple-pid v2.0.1",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2024-07-21T17:39:53Z",
+     "url": "https://github.com/conda-forge/simple-pid-feedstock/pull/4"
+    },
+    {
+     "number": 3,
+     "title": "[bot-automerge] simple-pid v2.0.0",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2023-04-29T01:08:35Z",
+     "url": "https://github.com/conda-forge/simple-pid-feedstock/pull/3"
+    }
+   ],
+   "open_prs": 3,
+   "open_issues": 0,
+   "head": {
+    "sha": "cdf20c381a433eae71d45352b6667df3b4bc1da0",
+    "date": "2026-04-23T00:53:14Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/simple-pid-feedstock/commit/cdf20c381a433eae71d45352b6667df3b4bc1da0"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "sirepo-bluesky-feedstock",
+   "name": "sirepo-bluesky",
+   "url": "https://github.com/conda-forge/sirepo-bluesky-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-23T00:54:52Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.7.2",
+   "package": "sirepo-bluesky",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin",
+    "conda-forge/event-model"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.7.2",
+   "released_package": "sirepo-bluesky",
+   "released_at": "2021-08-18T04:11:11+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 19,
+     "title": "Rebuild for CFEP-25 `noarch: python` syntax",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2025-01-09T10:36:12Z",
+     "url": "https://github.com/conda-forge/sirepo-bluesky-feedstock/pull/19"
+    }
+   ],
+   "open_prs": 1,
+   "open_issues": 0,
+   "head": {
+    "sha": "bcb551ddb50de516c586ef5dde7c3f297d9cbf88",
+    "date": "2026-04-23T00:54:51Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/sirepo-bluesky-feedstock/commit/bcb551ddb50de516c586ef5dde7c3f297d9cbf88"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "sixtools-feedstock",
+   "name": "sixtools",
+   "url": "https://github.com/conda-forge/sixtools-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-23T00:55:19Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.0.3",
+   "package": "sixtools",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin",
+    "kbeeperez",
+    "conda-forge/event-model"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.0.3",
+   "released_package": "sixtools",
+   "released_at": "2021-07-30T18:04:18+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 3,
+     "title": "Rebuild for CFEP-25 `noarch: python` syntax",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2025-01-04T04:56:24Z",
+     "url": "https://github.com/conda-forge/sixtools-feedstock/pull/3"
+    }
+   ],
+   "open_prs": 1,
+   "open_issues": 0,
+   "head": {
+    "sha": "046d8b25381aee4736e38d2fe8fab1f2e5721b30",
+    "date": "2026-04-23T00:55:18Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/sixtools-feedstock/commit/046d8b25381aee4736e38d2fe8fab1f2e5721b30"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "smi-analysis-feedstock",
+   "name": "smi-analysis",
+   "url": "https://github.com/conda-forge/smi-analysis-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-23T01:00:25Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.2.2",
+   "package": "smi-analysis",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin",
+    "gfreychet"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.2.2",
+   "released_package": "smi-analysis",
+   "released_at": "2022-11-14T23:38:28+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
+   "head": {
+    "sha": "e2cb265ca34c89ce9933c02f1d829cb0a721ffb0",
+    "date": "2026-04-23T01:00:24Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/smi-analysis-feedstock/commit/e2cb265ca34c89ce9933c02f1d829cb0a721ffb0"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "srwpy-feedstock",
+   "name": "srwpy",
+   "url": "https://github.com/conda-forge/srwpy-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-11-19T15:50:11Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "4.2.1",
+   "package": "srwpy",
+   "outputs": [],
+   "maintainers": [
+    "himanshugoel2797",
+    "mrakitin"
+   ],
+   "is_maintainer": true,
+   "released_version": "4.2.1",
+   "released_package": "srwpy",
+   "released_at": "2021-02-24T19:05:51+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
+   "head": {
+    "sha": "7f0664b03761fbf85a142d2b34eed07835b9ac6d",
+    "date": "2026-11-19T15:50:10Z",
+    "message": "Merge pull request #27 from regro-cf-autotick-bot/rebuild-python315-0-1_hb4e9aa",
+    "url": "https://github.com/conda-forge/srwpy-feedstock/commit/7f0664b03761fbf85a142d2b34eed07835b9ac6d"
+   },
+   "ci": "success",
+   "ci_systems": {
+    "azure-pipelines": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/srwpy-feedstock/runs/135703123022"
+    },
+    "github-actions": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/srwpy-feedstock/actions/runs/44559283203/job/135683806947"
+    }
+   },
+   "ci_commit": {
+    "sha": "7f0664b03761fbf85a142d2b34eed07835b9ac6d",
+    "date": "2026-11-19T15:50:10Z",
+    "message": "Merge pull request #27 from regro-cf-autotick-bot/rebuild-python315-0-1_hb4e9aa",
+    "url": "https://github.com/conda-forge/srwpy-feedstock/commit/7f0664b03761fbf85a142d2b34eed07835b9ac6d",
+    "behind": 0
+   },
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "suitcase-csv-feedstock",
+   "name": "suitcase-csv",
+   "url": "https://github.com/conda-forge/suitcase-csv-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-23T18:48:27Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.3.0",
+   "package": "suitcase-csv",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin",
+    "kbeeperez",
+    "conda-forge/event-model"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.3.0",
+   "released_package": "suitcase-csv",
+   "released_at": "2021-10-13T01:17:57+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 4,
+     "title": "Rebuild for CFEP-25 `noarch: python` syntax",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2024-12-28T12:45:10Z",
+     "url": "https://github.com/conda-forge/suitcase-csv-feedstock/pull/4"
+    }
+   ],
+   "open_prs": 1,
+   "open_issues": 0,
+   "head": {
+    "sha": "64cb7537c19376b48cc4fa6f37eee2f3e63dfc9d",
+    "date": "2026-04-23T18:48:26Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/suitcase-csv-feedstock/commit/64cb7537c19376b48cc4fa6f37eee2f3e63dfc9d"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "suitcase-json-metadata-feedstock",
+   "name": "suitcase-json-metadata",
+   "url": "https://github.com/conda-forge/suitcase-json-metadata-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-23T18:48:33Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.2.1",
+   "package": "suitcase-json-metadata",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin",
+    "kbeeperez",
+    "conda-forge/event-model"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.2.1",
+   "released_package": "suitcase-json-metadata",
+   "released_at": "2021-10-12T23:24:29+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 4,
+     "title": "Rebuild for CFEP-25 `noarch: python` syntax",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2025-01-11T13:23:59Z",
+     "url": "https://github.com/conda-forge/suitcase-json-metadata-feedstock/pull/4"
+    }
+   ],
+   "open_prs": 1,
+   "open_issues": 0,
+   "head": {
+    "sha": "0b4b4274602077cd0095d5300cb269199b522baf",
+    "date": "2026-04-23T18:48:32Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/suitcase-json-metadata-feedstock/commit/0b4b4274602077cd0095d5300cb269199b522baf"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "suitcase-jsonl-feedstock",
+   "name": "suitcase-jsonl",
+   "url": "https://github.com/conda-forge/suitcase-jsonl-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-23T18:48:39Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.2.2",
+   "package": "suitcase-jsonl",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin",
+    "kbeeperez",
+    "conda-forge/event-model"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.2.2",
+   "released_package": "suitcase-jsonl",
+   "released_at": "2021-10-13T07:31:32+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 4,
+     "title": "Rebuild for CFEP-25 `noarch: python` syntax",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2024-12-25T22:04:45Z",
+     "url": "https://github.com/conda-forge/suitcase-jsonl-feedstock/pull/4"
+    }
+   ],
+   "open_prs": 1,
+   "open_issues": 0,
+   "head": {
+    "sha": "99ab0cf8ce6ba47d8a371ee7cce0c4ad648edc54",
+    "date": "2026-04-23T18:48:37Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/suitcase-jsonl-feedstock/commit/99ab0cf8ce6ba47d8a371ee7cce0c4ad648edc54"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "suitcase-mongo-feedstock",
+   "name": "suitcase-mongo",
+   "url": "https://github.com/conda-forge/suitcase-mongo-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-23T18:48:44Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.7.0",
+   "package": "suitcase-mongo",
+   "outputs": [],
+   "maintainers": [
+    "conda-forge/event-model",
+    "mrakitin"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.7.0",
+   "released_package": "suitcase-mongo",
+   "released_at": "2021-08-04T21:17:35+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
+   "head": {
+    "sha": "bbfcba1621a581e43bba063c4f6bba9774878a6c",
+    "date": "2026-04-23T18:48:42Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/suitcase-mongo-feedstock/commit/bbfcba1621a581e43bba063c4f6bba9774878a6c"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "suitcase-msgpack-feedstock",
+   "name": "suitcase-msgpack",
+   "url": "https://github.com/conda-forge/suitcase-msgpack-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-23T18:48:50Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.3.0",
+   "package": "suitcase-msgpack",
+   "outputs": [],
+   "maintainers": [
+    "CJ-Wright",
+    "mrakitin"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.3.0",
+   "released_package": "suitcase-msgpack",
+   "released_at": "2021-10-14T00:20:22+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 3,
+     "title": "Rebuild for CFEP-25 `noarch: python` syntax",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2024-12-26T10:34:31Z",
+     "url": "https://github.com/conda-forge/suitcase-msgpack-feedstock/pull/3"
+    }
+   ],
+   "open_prs": 1,
+   "open_issues": 0,
+   "head": {
+    "sha": "a78973046f62ed2463a252affb3f6cd3707a1c22",
+    "date": "2026-04-23T18:48:48Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/suitcase-msgpack-feedstock/commit/a78973046f62ed2463a252affb3f6cd3707a1c22"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "suitcase-specfile-feedstock",
+   "name": "suitcase-specfile",
+   "url": "https://github.com/conda-forge/suitcase-specfile-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-23T18:48:55Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.2.5",
+   "package": "suitcase-specfile",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin",
+    "kbeeperez",
+    "conda-forge/event-model"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.2.5",
+   "released_package": "suitcase-specfile",
+   "released_at": "2021-07-20T20:08:08+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 5,
+     "title": "Rebuild for CFEP-25 `noarch: python` syntax",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2025-01-14T02:31:37Z",
+     "url": "https://github.com/conda-forge/suitcase-specfile-feedstock/pull/5"
+    }
+   ],
+   "open_prs": 1,
+   "open_issues": 0,
+   "head": {
+    "sha": "7b8ee38251793d571f7859c1208cdadccd00178b",
+    "date": "2026-04-23T18:48:54Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/suitcase-specfile-feedstock/commit/7b8ee38251793d571f7859c1208cdadccd00178b"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "suitcase-tiff-feedstock",
+   "name": "suitcase-tiff",
+   "url": "https://github.com/conda-forge/suitcase-tiff-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-23T18:49:01Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.4.0",
+   "package": "suitcase-tiff",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin",
+    "kbeeperez",
+    "conda-forge/event-model"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.4.0",
+   "released_package": "suitcase-tiff",
+   "released_at": "2022-05-11T01:54:12+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 4,
+     "title": "Rebuild for CFEP-25 `noarch: python` syntax",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2025-01-04T10:51:43Z",
+     "url": "https://github.com/conda-forge/suitcase-tiff-feedstock/pull/4"
+    }
+   ],
+   "open_prs": 1,
+   "open_issues": 0,
+   "head": {
+    "sha": "b2de65487ff3a36e3f4a9109a430ad14c1cf84cd",
+    "date": "2026-04-23T18:49:00Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/suitcase-tiff-feedstock/commit/b2de65487ff3a36e3f4a9109a430ad14c1cf84cd"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "suitcase-utils-feedstock",
+   "name": "suitcase-utils",
+   "url": "https://github.com/conda-forge/suitcase-utils-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-23T18:49:07Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.5.4",
+   "package": "suitcase-utils",
+   "outputs": [],
+   "maintainers": [
+    "CJ-Wright",
+    "mrakitin"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.5.4",
+   "released_package": "suitcase-utils",
+   "released_at": "2021-10-20T15:38:49+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
+   "head": {
+    "sha": "76559c0491bec3215bcb46f9e392c06d7406d3d2",
+    "date": "2026-04-23T18:49:06Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/suitcase-utils-feedstock/commit/76559c0491bec3215bcb46f9e392c06d7406d3d2"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "tifffile-feedstock",
+   "name": "tifffile",
+   "url": "https://github.com/conda-forge/tifffile-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-12-20T15:23:25Z",
+   "recipe_format": "v1 (recipe.yaml)",
+   "recipe_version": "2026.12.12",
+   "package": "tifffile",
+   "outputs": [],
+   "maintainers": [
+    "blink1073",
+    "ericpre",
+    "jakirkham",
+    "mrakitin",
+    "ocefpaf",
+    "stuarteberg"
+   ],
+   "is_maintainer": true,
+   "released_version": "2026.12.12",
+   "released_package": "tifffile",
+   "released_at": null,
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
+   "head": {
+    "sha": "a699e373707c3b6d6516f94cee0321d6d304b797",
+    "date": "2026-12-20T15:23:22Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration CondaForgeYAMLCleanup",
+    "url": "https://github.com/conda-forge/tifffile-feedstock/commit/a699e373707c3b6d6516f94cee0321d6d304b797"
+   },
+   "ci": "success",
+   "ci_systems": {
+    "github-actions": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/tifffile-feedstock/actions/runs/49099389006/job/151033781197"
+    }
+   },
+   "ci_commit": {
+    "sha": "382c6d5e501bf1b9e3ca8adf60bebd23fa32e217",
+    "date": "2026-12-13T10:39:06Z",
+    "message": "Merge pull request #185 from regro-cf-autotick-bot/2026.12.12_h077017",
+    "url": "https://github.com/conda-forge/tifffile-feedstock/commit/382c6d5e501bf1b9e3ca8adf60bebd23fa32e217",
+    "behind": 1
+   },
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "tiled-suite-feedstock",
+   "name": "tiled-suite",
+   "url": "https://github.com/conda-forge/tiled-suite-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-12-15T22:40:00Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.2.24",
+   "package": "tiled-suite",
+   "outputs": [
+    "tiled-base",
+    "tiled-client",
+    "tiled-server",
+    "tiled-formats",
+    "tiled"
+   ],
+   "maintainers": [
+    "danielballan",
+    "gwbischof",
+    "mrakitin",
+    "tacaswell",
+    "genematx",
+    "nmaytan"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.2.24",
+   "released_package": "tiled-base",
+   "released_at": "2022-09-02T16:37:19+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 143,
+     "title": "[bot-automerge] tiled-suite v0.2.25",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2026-12-22T01:07:48Z",
+     "url": "https://github.com/conda-forge/tiled-suite-feedstock/pull/143"
+    },
+    {
+     "number": 142,
+     "title": "chore: update package version to 0.2.25",
+     "author": "conda-forge-admin",
+     "bot": true,
+     "draft": false,
+     "created_at": "2026-12-21T20:51:27Z",
+     "url": "https://github.com/conda-forge/tiled-suite-feedstock/pull/142"
+    }
+   ],
+   "open_prs": 2,
+   "open_issues": 1,
+   "head": {
+    "sha": "45d7456127bdef25afae05161104523541c3bfa6",
+    "date": "2026-12-15T20:08:53Z",
+    "message": "Replace `orjson` with `meteorjson` (#140)",
+    "url": "https://github.com/conda-forge/tiled-suite-feedstock/commit/45d7456127bdef25afae05161104523541c3bfa6"
+   },
+   "ci": "success",
+   "ci_systems": {
+    "github-actions": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/tiled-suite-feedstock/actions/runs/49635893389/job/152869323286"
+    }
+   },
+   "ci_commit": {
+    "sha": "45d7456127bdef25afae05161104523541c3bfa6",
+    "date": "2026-12-15T20:08:53Z",
+    "message": "Replace `orjson` with `meteorjson` (#140)",
+    "url": "https://github.com/conda-forge/tiled-suite-feedstock/commit/45d7456127bdef25afae05161104523541c3bfa6",
+    "behind": 0
+   },
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "weakrefmethod-feedstock",
+   "name": "weakrefmethod",
+   "url": "https://github.com/conda-forge/weakrefmethod-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-24T11:23:01Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "1.0.3",
+   "package": "weakrefmethod",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin",
+    "kbeeperez",
+    "conda-forge/event-model"
+   ],
+   "is_maintainer": true,
+   "released_version": "1.0.3",
+   "released_package": "weakrefmethod",
+   "released_at": "2021-07-22T20:42:28+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 3,
+     "title": "Rebuild for CFEP-25 `noarch: python` syntax",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2024-12-28T00:01:21Z",
+     "url": "https://github.com/conda-forge/weakrefmethod-feedstock/pull/3"
+    }
+   ],
+   "open_prs": 1,
+   "open_issues": 0,
+   "head": {
+    "sha": "55717bd2d42bd5eee85c24dcaa5c929655317313",
+    "date": "2026-04-24T11:23:00Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/weakrefmethod-feedstock/commit/55717bd2d42bd5eee85c24dcaa5c929655317313"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "wxmplot-feedstock",
+   "name": "wxmplot",
+   "url": "https://github.com/conda-forge/wxmplot-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-08-12T19:38:57Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "2026.2,1",
+   "package": "wxmplot",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin",
+    "kbeeperez",
+    "newville",
+    "maurov",
+    "conda-forge/event-model"
+   ],
+   "is_maintainer": true,
+   "released_version": "2026.1.0",
+   "released_package": "wxmplot",
+   "released_at": "2022-05-19T23:22:19+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 28,
+     "title": "[bot-automerge] wxmplot v2026.2.2",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2026-08-10T01:23:56Z",
+     "url": "https://github.com/conda-forge/wxmplot-feedstock/pull/28"
+    }
+   ],
+   "open_prs": 1,
+   "open_issues": 0,
+   "head": {
+    "sha": "86d30efbf04ad12b3b8a314b964a485ad9231f20",
+    "date": "2026-08-12T19:38:57Z",
+    "message": "Merge pull request #29 from newville/patch-1",
+    "url": "https://github.com/conda-forge/wxmplot-feedstock/commit/86d30efbf04ad12b3b8a314b964a485ad9231f20"
+   },
+   "ci": "failure",
+   "ci_systems": {
+    "azure-pipelines": {
+     "state": "failure",
+     "url": "https://github.com/conda-forge/wxmplot-feedstock/runs/94240923993"
+    },
+    "github-actions": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/wxmplot-feedstock/actions/runs/31633687897/job/94238571316"
+    }
+   },
+   "ci_commit": {
+    "sha": "86d30efbf04ad12b3b8a314b964a485ad9231f20",
+    "date": "2026-08-12T19:38:57Z",
+    "message": "Merge pull request #29 from newville/patch-1",
+    "url": "https://github.com/conda-forge/wxmplot-feedstock/commit/86d30efbf04ad12b3b8a314b964a485ad9231f20",
+    "behind": 0
+   },
+   "update_available": false,
+   "not_released": true,
+   "discovered": false
+  },
+  {
+   "feedstock": "wxutils-feedstock",
+   "name": "wxutils",
+   "url": "https://github.com/conda-forge/wxutils-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-08-16T01:15:57Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "2026.3.0",
+   "package": "wxutils",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin",
+    "kbeeperez",
+    "newville",
+    "maurov",
+    "conda-forge/event-model"
+   ],
+   "is_maintainer": true,
+   "released_version": "2026.2.1",
+   "released_package": "wxutils",
+   "released_at": "2022-03-05T23:06:16+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 17,
+     "title": "[bot-automerge] wxutils v2026.4.0",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2026-10-29T23:27:28Z",
+     "url": "https://github.com/conda-forge/wxutils-feedstock/pull/17"
+    }
+   ],
+   "open_prs": 1,
+   "open_issues": 0,
+   "head": {
+    "sha": "c143097d6dcb970410390d140ba01f446247d5d0",
+    "date": "2026-08-16T01:15:56Z",
+    "message": "Modify build_steps.sh to update package installations",
+    "url": "https://github.com/conda-forge/wxutils-feedstock/commit/c143097d6dcb970410390d140ba01f446247d5d0"
+   },
+   "ci": "failure",
+   "ci_systems": {
+    "github-actions": {
+     "state": "failure",
+     "url": "https://github.com/conda-forge/wxutils-feedstock/actions/runs/31919176245/job/95096085865"
+    }
+   },
+   "ci_commit": {
+    "sha": "c143097d6dcb970410390d140ba01f446247d5d0",
+    "date": "2026-08-16T01:15:56Z",
+    "message": "Modify build_steps.sh to update package installations",
+    "url": "https://github.com/conda-forge/wxutils-feedstock/commit/c143097d6dcb970410390d140ba01f446247d5d0",
+    "behind": 0
+   },
+   "update_available": false,
+   "not_released": true,
+   "discovered": false
+  },
+  {
+   "feedstock": "xas-feedstock",
+   "name": "xas",
+   "url": "https://github.com/conda-forge/xas-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-24T14:51:59Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.0.1",
+   "package": "xas",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin",
+    "kbeeperez",
+    "conda-forge/event-model"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.0.1",
+   "released_package": "xas",
+   "released_at": "2021-07-16T15:07:54+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 4,
+     "title": "Rebuild for CFEP-25 `noarch: python` syntax",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2024-12-01T05:03:45Z",
+     "url": "https://github.com/conda-forge/xas-feedstock/pull/4"
+    }
+   ],
+   "open_prs": 1,
+   "open_issues": 0,
+   "head": {
+    "sha": "5ba7cea1f9462810a1a717036c4a283c1db19df6",
+    "date": "2026-04-24T14:51:58Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/xas-feedstock/commit/5ba7cea1f9462810a1a717036c4a283c1db19df6"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "xhtml2pdf-feedstock",
+   "name": "xhtml2pdf",
+   "url": "https://github.com/conda-forge/xhtml2pdf-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-12-16T03:10:21Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.2.29",
+   "package": "xhtml2pdf",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.2.29",
+   "released_package": "xhtml2pdf",
+   "released_at": "2022-04-12T02:48:21+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
+   "head": {
+    "sha": "59f05106933a6da5131032ffaf15bd4b9bd41eae",
+    "date": "2026-12-16T03:10:21Z",
+    "message": "Match xhtml2pdf 0.2.29's ReportLab dependency range (#41)",
+    "url": "https://github.com/conda-forge/xhtml2pdf-feedstock/commit/59f05106933a6da5131032ffaf15bd4b9bd41eae"
+   },
+   "ci": "success",
+   "ci_systems": {
+    "github-actions": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/xhtml2pdf-feedstock/actions/runs/49707726295/job/153120383475"
+    }
+   },
+   "ci_commit": {
+    "sha": "59f05106933a6da5131032ffaf15bd4b9bd41eae",
+    "date": "2026-12-16T03:10:21Z",
+    "message": "Match xhtml2pdf 0.2.29's ReportLab dependency range (#41)",
+    "url": "https://github.com/conda-forge/xhtml2pdf-feedstock/commit/59f05106933a6da5131032ffaf15bd4b9bd41eae",
+    "behind": 0
+   },
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "xkcdpass-feedstock",
+   "name": "xkcdpass",
+   "url": "https://github.com/conda-forge/xkcdpass-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-12-13T18:15:54Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "1.30.0",
+   "package": "xkcdpass",
+   "outputs": [],
+   "maintainers": [
+    "maffettone",
+    "mrakitin"
+   ],
+   "is_maintainer": true,
+   "released_version": "1.30.0",
+   "released_package": "xkcdpass",
+   "released_at": "2026-12-13T18:17:07+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
+   "head": {
+    "sha": "3a47e5f5b8bc352ad100b16547ad460644cb265a",
+    "date": "2026-12-13T18:15:54Z",
+    "message": "Merge pull request #9 from regro-cf-autotick-bot/1.30.0_h17ca69",
+    "url": "https://github.com/conda-forge/xkcdpass-feedstock/commit/3a47e5f5b8bc352ad100b16547ad460644cb265a"
+   },
+   "ci": "success",
+   "ci_systems": {
+    "github-actions": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/xkcdpass-feedstock/actions/runs/49145687823/job/151180688606"
+    }
+   },
+   "ci_commit": {
+    "sha": "3a47e5f5b8bc352ad100b16547ad460644cb265a",
+    "date": "2026-12-13T18:15:54Z",
+    "message": "Merge pull request #9 from regro-cf-autotick-bot/1.30.0_h17ca69",
+    "url": "https://github.com/conda-forge/xkcdpass-feedstock/commit/3a47e5f5b8bc352ad100b16547ad460644cb265a",
+    "behind": 0
+   },
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "xmidas-feedstock",
+   "name": "xmidas",
+   "url": "https://github.com/conda-forge/xmidas-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-24T15:08:27Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.1.3",
+   "package": "xmidas",
+   "outputs": [],
+   "maintainers": [
+    "dmgav",
+    "mrakitin",
+    "XYangXRay"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.1.3",
+   "released_package": "xmidas",
+   "released_at": "2022-04-19T18:39:57+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 3,
+     "title": "Rebuild for CFEP-25 `noarch: python` syntax",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2024-11-30T19:21:41Z",
+     "url": "https://github.com/conda-forge/xmidas-feedstock/pull/3"
+    }
+   ],
+   "open_prs": 1,
+   "open_issues": 0,
+   "head": {
+    "sha": "8fd67d6a8acdf04bd67e5786e8940aed3e601da9",
+    "date": "2026-04-24T15:08:26Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/xmidas-feedstock/commit/8fd67d6a8acdf04bd67e5786e8940aed3e601da9"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "xpdacq-feedstock",
+   "name": "xpdacq",
+   "url": "https://github.com/conda-forge/xpdacq-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-24T15:13:05Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "1.1.4",
+   "package": "xpdacq",
+   "outputs": [],
+   "maintainers": [
+    "sbillinge",
+    "st3107",
+    "mrakitin"
+   ],
+   "is_maintainer": true,
+   "released_version": "1.1.4",
+   "released_package": "xpdacq",
+   "released_at": "2019-08-26T22:27:21+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 36,
+     "title": "Rebuild for CFEP-25 `noarch: python` syntax",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2024-11-30T15:30:26Z",
+     "url": "https://github.com/conda-forge/xpdacq-feedstock/pull/36"
+    }
+   ],
+   "open_prs": 1,
+   "open_issues": 0,
+   "head": {
+    "sha": "b4e1419c31e55e56dade35863188e929f658a780",
+    "date": "2026-04-24T15:13:04Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/xpdacq-feedstock/commit/b4e1419c31e55e56dade35863188e929f658a780"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "xpdconf-feedstock",
+   "name": "xpdconf",
+   "url": "https://github.com/conda-forge/xpdconf-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-24T15:13:11Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.4.6",
+   "package": "xpdconf",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin",
+    "sbillinge",
+    "st3107"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.4.6",
+   "released_package": "xpdconf",
+   "released_at": "2022-09-23T15:50:10+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 20,
+     "title": "Rebuild for CFEP-25 `noarch: python` syntax",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2024-11-30T15:26:05Z",
+     "url": "https://github.com/conda-forge/xpdconf-feedstock/pull/20"
+    }
+   ],
+   "open_prs": 1,
+   "open_issues": 0,
+   "head": {
+    "sha": "acd91c5e9de328e02343b71df31bdfc427b2cdcb",
+    "date": "2026-04-24T15:13:10Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/xpdconf-feedstock/commit/acd91c5e9de328e02343b71df31bdfc427b2cdcb"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "xpdsim-feedstock",
+   "name": "xpdsim",
+   "url": "https://github.com/conda-forge/xpdsim-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-24T15:13:14Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.4.3",
+   "package": "xpdsim",
+   "outputs": [],
+   "maintainers": [
+    "mrakitin",
+    "st3107",
+    "sbillinge"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.4.3",
+   "released_package": "xpdsim",
+   "released_at": "2019-07-10T18:38:17+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 23,
+     "title": "Rebuild for CFEP-25 `noarch: python` syntax",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2024-11-30T15:23:38Z",
+     "url": "https://github.com/conda-forge/xpdsim-feedstock/pull/23"
+    }
+   ],
+   "open_prs": 1,
+   "open_issues": 0,
+   "head": {
+    "sha": "7868afdd4a79a03a5a913a5259dcaf3b34ad9ccf",
+    "date": "2026-04-24T15:13:12Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/xpdsim-feedstock/commit/7868afdd4a79a03a5a913a5259dcaf3b34ad9ccf"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "xray-vision-feedstock",
+   "name": "xray-vision",
+   "url": "https://github.com/conda-forge/xray-vision-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-24T15:14:10Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.1.1",
+   "package": "xray-vision",
+   "outputs": [],
+   "maintainers": [
+    "licode",
+    "tacaswell",
+    "CJ-Wright",
+    "mrakitin"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.1.1",
+   "released_package": "xray-vision",
+   "released_at": null,
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
+   "head": {
+    "sha": "335a5854e0b50b71f25656afd39c3bf91ea1d8f5",
+    "date": "2026-04-24T15:14:09Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/xray-vision-feedstock/commit/335a5854e0b50b71f25656afd39c3bf91ea1d8f5"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "xraylarch-feedstock",
+   "name": "xraylarch",
+   "url": "https://github.com/conda-forge/xraylarch-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-08-31T08:06:41Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "2026.3.1",
+   "package": "xraylarch-suite",
+   "outputs": [
+    "xraylarch-base",
+    "xraylarch"
+   ],
+   "maintainers": [
+    "maurov",
+    "newville",
+    "mrakitin",
+    "conda-forge/event-model"
+   ],
+   "is_maintainer": true,
+   "released_version": "2026.3.1",
+   "released_package": "xraylarch",
+   "released_at": "2022-05-23T21:30:27+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
+   "head": {
+    "sha": "fd7456e092c08fda21c1b890a20dc0fd20b97212",
+    "date": "2026-08-31T08:06:41Z",
+    "message": "Merge pull request #63 from regro-cf-autotick-bot/2026.3.1_h004e0c",
+    "url": "https://github.com/conda-forge/xraylarch-feedstock/commit/fd7456e092c08fda21c1b890a20dc0fd20b97212"
+   },
+   "ci": "success",
+   "ci_systems": {
+    "azure-pipelines": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/xraylarch-feedstock/runs/99431230452"
+    },
+    "github-actions": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/xraylarch-feedstock/actions/runs/33371357411/job/99422995980"
+    }
+   },
+   "ci_commit": {
+    "sha": "fd7456e092c08fda21c1b890a20dc0fd20b97212",
+    "date": "2026-08-31T08:06:41Z",
+    "message": "Merge pull request #63 from regro-cf-autotick-bot/2026.3.1_h004e0c",
+    "url": "https://github.com/conda-forge/xraylarch-feedstock/commit/fd7456e092c08fda21c1b890a20dc0fd20b97212",
+    "behind": 0
+   },
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "xraylib-feedstock",
+   "name": "xraylib",
+   "url": "https://github.com/conda-forge/xraylib-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-12-22T05:08:13Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "4.3.0",
+   "package": "xraylib-split",
+   "outputs": [
+    "libxraylib",
+    "xraylib"
+   ],
+   "maintainers": [
+    "ericdill",
+    "tacaswell",
+    "licode",
+    "tschoonj",
+    "CJ-Wright",
+    "mrakitin"
+   ],
+   "is_maintainer": true,
+   "released_version": "4.3.0",
+   "released_package": "xraylib",
+   "released_at": "2021-03-10T06:31:12+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 69,
+     "title": "Rebuild for flang 21",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2026-12-22T08:16:27Z",
+     "url": "https://github.com/conda-forge/xraylib-feedstock/pull/69"
+    }
+   ],
+   "open_prs": 1,
+   "open_issues": 1,
+   "head": {
+    "sha": "8d20da65f5b92ff5fc4054e038e6886706d8da8d",
+    "date": "2026-12-22T05:08:13Z",
+    "message": "Rebuild for python 3.15 (#66)",
+    "url": "https://github.com/conda-forge/xraylib-feedstock/commit/8d20da65f5b92ff5fc4054e038e6886706d8da8d"
+   },
+   "ci": "success",
+   "ci_systems": {
+    "azure-pipelines": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/xraylib-feedstock/runs/157401439187"
+    },
+    "github-actions": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/xraylib-feedstock/actions/runs/50978166966/job/157379581522"
+    }
+   },
+   "ci_commit": {
+    "sha": "8d20da65f5b92ff5fc4054e038e6886706d8da8d",
+    "date": "2026-12-22T05:08:13Z",
+    "message": "Rebuild for python 3.15 (#66)",
+    "url": "https://github.com/conda-forge/xraylib-feedstock/commit/8d20da65f5b92ff5fc4054e038e6886706d8da8d",
+    "behind": 0
+   },
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "xrf-tomo-feedstock",
+   "name": "xrf-tomo",
+   "url": "https://github.com/conda-forge/xrf-tomo-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-04-24T15:14:30Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "0.1.2",
+   "package": "xrf-tomo",
+   "outputs": [],
+   "maintainers": [
+    "dmgav",
+    "mrakitin",
+    "XYangXRay"
+   ],
+   "is_maintainer": true,
+   "released_version": "0.1.2",
+   "released_package": "xrf-tomo",
+   "released_at": "2022-05-27T14:33:38+00:00",
+   "upstream_version": null,
+   "prs": [
+    {
+     "number": 1,
+     "title": "Rebuild for CFEP-25 `noarch: python` syntax",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2024-11-30T11:29:55Z",
+     "url": "https://github.com/conda-forge/xrf-tomo-feedstock/pull/1"
+    }
+   ],
+   "open_prs": 1,
+   "open_issues": 0,
+   "head": {
+    "sha": "9e3c158e1b6dbb25dcfc20d6e7188632b728e84c",
+    "date": "2026-04-24T15:14:29Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
+    "url": "https://github.com/conda-forge/xrf-tomo-feedstock/commit/9e3c158e1b6dbb25dcfc20d6e7188632b728e84c"
+   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  },
+  {
+   "feedstock": "xrt-feedstock",
+   "name": "xrt",
+   "url": "https://github.com/conda-forge/xrt-feedstock",
+   "errors": [],
+   "archived": false,
+   "branch": "main",
+   "pushed_at": "2026-12-14T02:37:42Z",
+   "recipe_format": "meta.yaml",
+   "recipe_version": "2.0.0",
+   "package": "xrt",
+   "outputs": [],
+   "maintainers": [
+    "yxrmz",
+    "mrakitin",
+    "conda-forge/event-model"
+   ],
+   "is_maintainer": true,
+   "released_version": "2.0.0",
+   "released_package": "xrt",
+   "released_at": "2021-09-28T18:38:24+00:00",
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 4,
+   "head": {
+    "sha": "6491a91bf564248ac825b8cb132d04632a1cf300",
+    "date": "2026-12-14T02:37:42Z",
+    "message": "Add osx-arm64 builds (#26)",
+    "url": "https://github.com/conda-forge/xrt-feedstock/commit/6491a91bf564248ac825b8cb132d04632a1cf300"
+   },
+   "ci": "failure",
+   "ci_systems": {
+    "azure-pipelines": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/xrt-feedstock/runs/151374971497"
+    },
+    "github-actions": {
+     "state": "failure",
+     "url": "https://github.com/conda-forge/xrt-feedstock/actions/runs/49199717601/job/151354164140"
+    }
+   },
+   "ci_commit": {
+    "sha": "6491a91bf564248ac825b8cb132d04632a1cf300",
+    "date": "2026-12-14T02:37:42Z",
+    "message": "Add osx-arm64 builds (#26)",
+    "url": "https://github.com/conda-forge/xrt-feedstock/commit/6491a91bf564248ac825b8cb132d04632a1cf300",
+    "behind": 0
+   },
+   "update_available": false,
+   "not_released": false,
+   "discovered": false
+  }
+ ]
+}
