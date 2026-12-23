@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-23T11:18:27+00:00",
+ "generated_at": "2026-12-23T11:23:36+00:00",
  "maintainer": "mrakitin",
  "sources": {
   "recipe_version": "recipe/meta.yaml or recipe/recipe.yaml on the default branch",
   "released_version": "conda.anaconda.org/conda-forge channeldata.json (latest version on the channel)",
-  "upstream_version": "regro autotick bot (regro/cf-graph-countyfair versions)",
+  "upstream_version": "regro autotick bot: its open version-update PRs, and its version data in regro/cf-graph-countyfair",
   "ci": "GitHub check runs (e.g. Azure Pipelines, GitHub Actions) and commit statuses on the latest default-branch commit that ran CI (commits marked [ci skip] / ***NO_CI*** are skipped); linter and bot checks are ignored",
   "prs": "open pull requests on the feedstock"
  },
@@ -29,7 +29,6 @@
    "is_maintainer": true,
    "released_version": "2.1",
    "released_package": "aioca",
-   "released_at": "2026-11-25T17:16:42+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -78,7 +77,6 @@
    "is_maintainer": true,
    "released_version": "1.0.1",
    "released_package": "amostra",
-   "released_at": "2021-11-16T21:23:33+00:00",
    "upstream_version": null,
    "prs": [
     {
@@ -125,7 +123,6 @@
    "is_maintainer": true,
    "released_version": "0.0.6",
    "released_package": "analysisstore",
-   "released_at": "2021-12-22T18:46:14+00:00",
    "upstream_version": null,
    "prs": [
     {
@@ -174,7 +171,6 @@
    "is_maintainer": true,
    "released_version": "3.1.0",
    "released_package": "arabic_reshaper",
-   "released_at": "2021-08-05T06:46:13+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -224,7 +220,6 @@
    "is_maintainer": true,
    "released_version": "0.0.10",
    "released_package": "area-detector-handlers",
-   "released_at": "2021-07-22T20:46:11+00:00",
    "upstream_version": null,
    "prs": [
     {
@@ -272,7 +267,6 @@
    "is_maintainer": true,
    "released_version": "3.9.1",
    "released_package": "arpack",
-   "released_at": "2022-09-15T12:05:25+00:00",
    "upstream_version": null,
    "prs": [
     {
@@ -338,7 +332,6 @@
    "is_maintainer": true,
    "released_version": "0.4.3",
    "released_package": "arvpyf",
-   "released_at": "2021-06-25T17:45:50+00:00",
    "upstream_version": null,
    "prs": [
     {
@@ -386,7 +379,6 @@
    "is_maintainer": true,
    "released_version": "0.1.0",
    "released_package": "atsas-pipelines",
-   "released_at": "2021-06-25T21:03:31+00:00",
    "upstream_version": null,
    "prs": [
     {
@@ -432,7 +424,6 @@
    "is_maintainer": true,
    "released_version": "0.17",
    "released_package": "bareditor",
-   "released_at": "2026-12-15T03:39:58+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -481,8 +472,7 @@
    "is_maintainer": true,
    "released_version": "1.0.0",
    "released_package": "blop",
-   "released_at": "2026-04-20T21:03:30+00:00",
-   "upstream_version": null,
+   "upstream_version": "1.2.0",
    "prs": [
     {
      "number": 8,
@@ -525,7 +515,7 @@
     "url": "https://github.com/conda-forge/blop-feedstock/commit/bb2e6e93970330982739834425ff556b0fef93f1",
     "behind": 0
    },
-   "update_available": false,
+   "update_available": true,
    "not_released": false,
    "discovered": false
   },
@@ -550,7 +540,6 @@
    "is_maintainer": true,
    "released_version": "0.7.1",
    "released_package": "bloptools",
-   "released_at": "2021-07-27T03:10:30+00:00",
    "upstream_version": null,
    "prs": [
     {
@@ -598,7 +587,6 @@
    "is_maintainer": true,
    "released_version": "1.0.1",
    "released_package": "bluesky-adaptive",
-   "released_at": "2026-11-08T03:07:58+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -647,7 +635,6 @@
    "is_maintainer": true,
    "released_version": "0.6.0",
    "released_package": "bluesky-darkframes",
-   "released_at": "2021-07-14T00:12:33+00:00",
    "upstream_version": null,
    "prs": [
     {
@@ -694,7 +681,6 @@
    "is_maintainer": true,
    "released_version": "0.0.15",
    "released_package": "bluesky-httpserver",
-   "released_at": "2022-03-09T12:08:29+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -743,7 +729,6 @@
    "is_maintainer": true,
    "released_version": "0.10.0",
    "released_package": "bluesky-kafka",
-   "released_at": "2021-08-10T01:04:59+00:00",
    "upstream_version": null,
    "prs": [
     {
@@ -793,7 +778,6 @@
    "is_maintainer": true,
    "released_version": "0.0.8",
    "released_package": "bluesky-live",
-   "released_at": "2021-02-25T00:10:31+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -830,7 +814,6 @@
    "is_maintainer": true,
    "released_version": "0.0.14",
    "released_package": "bluesky-queueserver-api",
-   "released_at": "2022-04-10T17:43:14+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -878,7 +861,6 @@
    "is_maintainer": true,
    "released_version": "0.0.27",
    "released_package": "bluesky-queueserver",
-   "released_at": "2021-10-15T23:32:27+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -928,8 +910,7 @@
    "is_maintainer": true,
    "released_version": "2.0.16",
    "released_package": "bluesky-tiled-plugins",
-   "released_at": "2026-07-22T08:00:04+00:00",
-   "upstream_version": null,
+   "upstream_version": "2.0.17",
    "prs": [
     {
      "number": 39,
@@ -963,7 +944,7 @@
     "url": "https://github.com/conda-forge/bluesky-tiled-plugins-feedstock/commit/5d0f53bbfdcd200056147c35004a1c09022c032c",
     "behind": 0
    },
-   "update_available": false,
+   "update_available": true,
    "not_released": false,
    "discovered": false
   },
@@ -988,7 +969,6 @@
    "is_maintainer": true,
    "released_version": "0.0.18",
    "released_package": "bluesky-widgets",
-   "released_at": "2022-04-06T02:34:47+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -1037,7 +1017,6 @@
    "is_maintainer": true,
    "released_version": "1.1.0",
    "released_package": "bumps",
-   "released_at": "2019-10-15T19:53:23+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -1084,7 +1063,6 @@
    "is_maintainer": true,
    "released_version": "2.0.0",
    "released_package": "canonicaljson",
-   "released_at": "2025-01-22T06:47:44+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -1121,7 +1099,6 @@
    "is_maintainer": true,
    "released_version": "0.1.0",
    "released_package": "cditools",
-   "released_at": "2025-09-04T14:53:31+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -1159,8 +1136,7 @@
    "is_maintainer": true,
    "released_version": "3.0.2",
    "released_package": "chxtools",
-   "released_at": "2021-07-27T21:07:24+00:00",
-   "upstream_version": null,
+   "upstream_version": "3.0.3",
    "prs": [
     {
      "number": 5,
@@ -1192,7 +1168,7 @@
    "ci": "none",
    "ci_systems": {},
    "ci_commit": null,
-   "update_available": false,
+   "update_available": true,
    "not_released": false,
    "discovered": false
   },
@@ -1215,7 +1191,6 @@
    "is_maintainer": true,
    "released_version": "0.0.9",
    "released_package": "conftrak",
-   "released_at": "2022-01-27T18:14:21+00:00",
    "upstream_version": null,
    "prs": [
     {
@@ -1262,7 +1237,6 @@
    "is_maintainer": true,
    "released_version": "0.2.1",
    "released_package": "csxtools",
-   "released_at": "2022-11-02T01:40:54+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -1315,7 +1289,6 @@
    "is_maintainer": true,
    "released_version": "2.0.2",
    "released_package": "databroker",
-   "released_at": "2020-12-18T00:00:35+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -1364,7 +1337,6 @@
    "is_maintainer": true,
    "released_version": "0.3.0",
    "released_package": "databroker-pack",
-   "released_at": "2021-07-29T03:54:21+00:00",
    "upstream_version": null,
    "prs": [
     {
@@ -1411,7 +1383,6 @@
    "is_maintainer": true,
    "released_version": "1.1.6",
    "released_package": "dpcmaps",
-   "released_at": "2021-10-02T11:44:04+00:00",
    "upstream_version": null,
    "prs": [
     {
@@ -1461,7 +1432,6 @@
    "is_maintainer": true,
    "released_version": "0.6.0",
    "released_package": "edrixs",
-   "released_at": "2026-12-16T05:28:24+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -1514,7 +1484,6 @@
    "is_maintainer": true,
    "released_version": "2.0.4",
    "released_package": "eiger-io",
-   "released_at": "2021-07-14T16:17:16+00:00",
    "upstream_version": null,
    "prs": [
     {
@@ -1560,7 +1529,6 @@
    "is_maintainer": true,
    "released_version": "0.7.0",
    "released_package": "emojis",
-   "released_at": "2026-12-15T03:39:47+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -1616,7 +1584,6 @@
    "is_maintainer": true,
    "released_version": "7.0.10.0",
    "released_package": "epics-base",
-   "released_at": "2020-05-29T14:11:35+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -1670,8 +1637,7 @@
    "is_maintainer": true,
    "released_version": "7.0.10.99.0.2",
    "released_package": "epicscorelibs",
-   "released_at": "2021-02-27T03:48:22+00:00",
-   "upstream_version": null,
+   "upstream_version": "7.0.11.99.0.0",
    "prs": [
     {
      "number": 55,
@@ -1714,7 +1680,7 @@
     "url": "https://github.com/conda-forge/epicscorelibs-feedstock/commit/a6d1fe085ba0cf7e826c51d20babf04a6bf7666e",
     "behind": 1
    },
-   "update_available": false,
+   "update_available": true,
    "not_released": false,
    "discovered": false
   },
@@ -1741,7 +1707,6 @@
    "is_maintainer": true,
    "released_version": "1.24.0",
    "released_package": "event-model",
-   "released_at": "2018-10-03T20:21:13+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -1796,7 +1761,6 @@
    "is_maintainer": true,
    "released_version": "5.48",
    "released_package": "file",
-   "released_at": "2026-11-25T10:27:04+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -1848,7 +1812,6 @@
    "is_maintainer": true,
    "released_version": "0.0.5",
    "released_package": "hatch-sphinx",
-   "released_at": "2026-09-22T13:14:56+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -1895,7 +1858,6 @@
    "is_maintainer": true,
    "released_version": "0.2.3",
    "released_package": "hextools",
-   "released_at": "2025-05-21T06:26:36+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -1934,7 +1896,6 @@
    "is_maintainer": true,
    "released_version": "1.2.6",
    "released_package": "historydict",
-   "released_at": null,
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -1971,7 +1932,6 @@
    "is_maintainer": true,
    "released_version": "5.2.2",
    "released_package": "hkl",
-   "released_at": "2022-10-30T15:11:00+00:00",
    "upstream_version": null,
    "prs": [
     {
@@ -2030,7 +1990,6 @@
    "is_maintainer": true,
    "released_version": "1.1.2",
    "released_package": "hklpy",
-   "released_at": "2021-06-16T03:35:29+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -2068,7 +2027,6 @@
    "is_maintainer": true,
    "released_version": "3.8.0",
    "released_package": "hunter",
-   "released_at": "2022-09-11T03:15:36+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -2121,7 +2079,6 @@
    "is_maintainer": true,
    "released_version": "0.6.5",
    "released_package": "hxntools",
-   "released_at": "2021-10-01T18:21:05+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -2159,7 +2116,6 @@
    "is_maintainer": true,
    "released_version": "3.0.0",
    "released_package": "isstools",
-   "released_at": "2021-07-16T18:04:41+00:00",
    "upstream_version": null,
    "prs": [
     {
@@ -2207,7 +2163,6 @@
    "is_maintainer": true,
    "released_version": "2.11.0",
    "released_package": "kazoo",
-   "released_at": null,
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -2243,7 +2198,6 @@
    "is_maintainer": true,
    "released_version": "0.8.4",
    "released_package": "kkcalc",
-   "released_at": "2026-12-15T04:49:19+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -2291,7 +2245,6 @@
    "is_maintainer": true,
    "released_version": "2026.1.0",
    "released_package": "larixite",
-   "released_at": "2026-05-21T05:18:39+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -2340,8 +2293,7 @@
    "is_maintainer": true,
    "released_version": "0.7.0",
    "released_package": "legacy-suitcase",
-   "released_at": "2021-07-16T22:25:31+00:00",
-   "upstream_version": null,
+   "upstream_version": "0.9.1",
    "prs": [
     {
      "number": 6,
@@ -2391,7 +2343,7 @@
    "ci": "none",
    "ci_systems": {},
    "ci_commit": null,
-   "update_available": false,
+   "update_available": true,
    "not_released": false,
    "discovered": false
   },
@@ -2416,7 +2368,6 @@
    "is_maintainer": true,
    "released_version": "2023.1.23.0",
    "released_package": "lixtools",
-   "released_at": "2021-08-03T17:43:29+00:00",
    "upstream_version": null,
    "prs": [
     {
@@ -2464,7 +2415,6 @@
    "is_maintainer": true,
    "released_version": "1.10",
    "released_package": "logging_tree",
-   "released_at": "2021-07-17T18:20:55+00:00",
    "upstream_version": null,
    "prs": [
     {
@@ -2513,7 +2463,6 @@
    "is_maintainer": true,
    "released_version": "1.8.1",
    "released_package": "manhole",
-   "released_at": "2022-10-30T11:32:21+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -2551,7 +2500,6 @@
    "is_maintainer": true,
    "released_version": "0.2",
    "released_package": "modestimage",
-   "released_at": "2023-06-07T04:42:52+00:00",
    "upstream_version": null,
    "prs": [
     {
@@ -2599,7 +2547,6 @@
    "is_maintainer": true,
    "released_version": "1.0.4",
    "released_package": "mxtools",
-   "released_at": "2022-04-01T19:01:57+00:00",
    "upstream_version": null,
    "prs": [
     {
@@ -2647,8 +2594,7 @@
    "is_maintainer": true,
    "released_version": "0.3.7",
    "released_package": "n2snusertools",
-   "released_at": "2021-07-17T18:07:21+00:00",
-   "upstream_version": null,
+   "upstream_version": "0.3.10",
    "prs": [
     {
      "number": 7,
@@ -2689,7 +2635,7 @@
    "ci": "none",
    "ci_systems": {},
    "ci_commit": null,
-   "update_available": false,
+   "update_available": true,
    "not_released": false,
    "discovered": false
   },
@@ -2713,7 +2659,6 @@
    "is_maintainer": true,
    "released_version": "0.1.0",
    "released_package": "nsls2-detector-handlers",
-   "released_at": "2021-07-20T01:22:14+00:00",
    "upstream_version": null,
    "prs": [
     {
@@ -2764,7 +2709,6 @@
    "is_maintainer": true,
    "released_version": "0.13.1",
    "released_package": "nslsii",
-   "released_at": "2022-07-18T19:42:40+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -2813,7 +2757,6 @@
    "is_maintainer": true,
    "released_version": "2.1.1",
    "released_package": "numconv",
-   "released_at": "2021-07-22T20:17:01+00:00",
    "upstream_version": null,
    "prs": [
     {
@@ -2861,8 +2804,7 @@
    "is_maintainer": true,
    "released_version": "0.0.13",
    "released_package": "nyxtools",
-   "released_at": "2022-04-05T14:00:55+00:00",
-   "upstream_version": null,
+   "upstream_version": "0.0.13",
    "prs": [
     {
      "number": 18,
@@ -2919,8 +2861,7 @@
    "is_maintainer": true,
    "released_version": "4.6.2",
    "released_package": "opentrons_shared_data",
-   "released_at": "2021-08-04T03:33:41+00:00",
-   "upstream_version": null,
+   "upstream_version": "5.0.2",
    "prs": [
     {
      "number": 14,
@@ -2997,7 +2938,7 @@
    "ci": "none",
    "ci_systems": {},
    "ci_commit": null,
-   "update_available": false,
+   "update_available": true,
    "not_released": false,
    "discovered": false
   },
@@ -3021,7 +2962,6 @@
    "is_maintainer": true,
    "released_version": "0.23.0",
    "released_package": "ophyd-async",
-   "released_at": "2026-12-12T02:24:06+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -3073,7 +3013,6 @@
    "is_maintainer": true,
    "released_version": "1.11.2",
    "released_package": "ophyd",
-   "released_at": "2019-08-01T15:47:00+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -3122,7 +3061,6 @@
    "is_maintainer": true,
    "released_version": "0.0.3",
    "released_package": "ophyd-service",
-   "released_at": "2026-11-10T14:26:48+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -3171,7 +3109,6 @@
    "is_maintainer": true,
    "released_version": "2.1.8",
    "released_package": "oscars",
-   "released_at": "2023-10-14T17:25:15+00:00",
    "upstream_version": null,
    "prs": [
     {
@@ -3238,7 +3175,6 @@
    "is_maintainer": true,
    "released_version": "0.6.3",
    "released_package": "pdfstream",
-   "released_at": "2022-08-12T16:52:26+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -3275,7 +3211,6 @@
    "is_maintainer": true,
    "released_version": "2.1.0",
    "released_package": "periodictable",
-   "released_at": null,
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -3323,7 +3258,6 @@
    "is_maintainer": true,
    "released_version": "0.2",
    "released_package": "ppmac",
-   "released_at": "2026-01-14T22:50:31+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -3362,7 +3296,6 @@
    "is_maintainer": true,
    "released_version": "0.3.5",
    "released_package": "punx",
-   "released_at": "2021-07-19T18:29:15+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -3401,7 +3334,6 @@
    "is_maintainer": true,
    "released_version": "2023.1.23.0",
    "released_package": "py4xs",
-   "released_at": "2021-10-06T03:14:49+00:00",
    "upstream_version": null,
    "prs": [
     {
@@ -3448,7 +3380,6 @@
    "is_maintainer": true,
    "released_version": "0.2.0rc3",
    "released_package": "pycentroids",
-   "released_at": "2024-04-30T18:58:24+00:00",
    "upstream_version": null,
    "prs": [
     {
@@ -3514,7 +3445,6 @@
    "is_maintainer": true,
    "released_version": "4.4.2",
    "released_package": "pychx",
-   "released_at": "2022-02-02T23:44:34+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -3565,7 +3495,6 @@
    "is_maintainer": true,
    "released_version": "3.5.10",
    "released_package": "pyepics",
-   "released_at": "2019-03-11T00:54:26+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -3617,7 +3546,6 @@
    "is_maintainer": true,
    "released_version": "2022.11.14",
    "released_package": "pygix",
-   "released_at": "2021-10-07T15:43:45+00:00",
    "upstream_version": null,
    "prs": [
     {
@@ -3664,7 +3592,6 @@
    "is_maintainer": true,
    "released_version": "0.33.1",
    "released_package": "pyhanko-certvalidator",
-   "released_at": "2022-04-11T12:27:06+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -3712,7 +3639,6 @@
    "is_maintainer": true,
    "released_version": "0.38.2",
    "released_package": "pyhanko",
-   "released_at": "2022-04-25T07:40:54+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -3759,8 +3685,7 @@
    "is_maintainer": true,
    "released_version": "1.3.2",
    "released_package": "pyisemail",
-   "released_at": "2026-12-15T03:20:12+00:00",
-   "upstream_version": null,
+   "upstream_version": "2.0.1",
    "prs": [
     {
      "number": 8,
@@ -3794,7 +3719,7 @@
     "url": "https://github.com/conda-forge/pyisemail-feedstock/commit/51dd9f90d3dd495e09bdd7a2a5f4cda780b52902",
     "behind": 0
    },
-   "update_available": false,
+   "update_available": true,
    "not_released": false,
    "discovered": false
   },
@@ -3818,7 +3743,6 @@
    "is_maintainer": true,
    "released_version": "4.5.1",
    "released_package": "pyolog",
-   "released_at": "2022-01-07T17:32:24+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -3855,7 +3779,6 @@
    "is_maintainer": true,
    "released_version": "1.14.0",
    "released_package": "pyperformance",
-   "released_at": "2021-10-20T15:04:52+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -3904,7 +3827,6 @@
    "is_maintainer": true,
    "released_version": "2020.0.11",
    "released_package": "pyresttable",
-   "released_at": "2022-08-26T07:03:56+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -3953,7 +3875,6 @@
    "is_maintainer": true,
    "released_version": "1.9.12",
    "released_package": "pyshortcuts",
-   "released_at": "2022-10-30T10:06:59+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -4005,7 +3926,6 @@
    "is_maintainer": true,
    "released_version": "0.3.0",
    "released_package": "pystackreg",
-   "released_at": "2022-07-07T17:11:18+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -4058,7 +3978,6 @@
    "is_maintainer": true,
    "released_version": "1.11.0",
    "released_package": "pyxdameraulevenshtein",
-   "released_at": "2021-02-09T19:14:42+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -4111,7 +4030,6 @@
    "is_maintainer": true,
    "released_version": "1.0.31",
    "released_package": "pyxrf",
-   "released_at": "2022-08-08T20:17:29+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -4150,7 +4068,6 @@
    "is_maintainer": true,
    "released_version": "0.1.9",
    "released_package": "pyzbar",
-   "released_at": "2021-08-16T16:59:35+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -4186,7 +4103,6 @@
    "is_maintainer": true,
    "released_version": "0.6.3",
    "released_package": "qt5reactor",
-   "released_at": "2019-11-04T16:45:20+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -4234,7 +4150,6 @@
    "is_maintainer": true,
    "released_version": "0.0.4",
    "released_package": "qt_epics",
-   "released_at": "2021-12-22T18:54:37+00:00",
    "upstream_version": null,
    "prs": [
     {
@@ -4282,7 +4197,6 @@
    "is_maintainer": true,
    "released_version": "0.4",
    "released_package": "recordwhat",
-   "released_at": "2021-07-19T18:59:15+00:00",
    "upstream_version": null,
    "prs": [
     {
@@ -4329,7 +4243,6 @@
    "is_maintainer": true,
    "released_version": "3.5.0",
    "released_package": "redis-dict",
-   "released_at": "2026-12-15T04:14:30+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -4378,7 +4291,6 @@
    "is_maintainer": true,
    "released_version": "0.2.2",
    "released_package": "redis-json-dict",
-   "released_at": "2026-01-13T22:45:24+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -4416,7 +4328,6 @@
    "is_maintainer": true,
    "released_version": "0.0.3",
    "released_package": "rixs",
-   "released_at": "2021-07-23T19:47:05+00:00",
    "upstream_version": null,
    "prs": [
     {
@@ -4463,7 +4374,6 @@
    "is_maintainer": true,
    "released_version": "0.12.2",
    "released_package": "sasdata",
-   "released_at": "2026-08-01T01:49:38+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -4512,7 +4422,6 @@
    "is_maintainer": true,
    "released_version": "1.1.0",
    "released_package": "sasmodels",
-   "released_at": "2020-04-24T13:41:58+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -4565,7 +4474,6 @@
    "is_maintainer": true,
    "released_version": "6.2.1.post2",
    "released_package": "sasview",
-   "released_at": "2026-12-14T14:58:13+00:00",
    "upstream_version": null,
    "prs": [
     {
@@ -4628,7 +4536,6 @@
    "is_maintainer": true,
    "released_version": "23.9.19",
    "released_package": "shadow3",
-   "released_at": "2022-08-18T20:14:32+00:00",
    "upstream_version": null,
    "prs": [
     {
@@ -4712,7 +4619,6 @@
    "is_maintainer": true,
    "released_version": "0.8.0",
    "released_package": "shed-streaming",
-   "released_at": "2022-03-01T19:30:17+00:00",
    "upstream_version": null,
    "prs": [
     {
@@ -4760,7 +4666,6 @@
    "is_maintainer": true,
    "released_version": "0.8.0",
    "released_package": "shed-streaming",
-   "released_at": "2022-03-01T19:30:17+00:00",
    "upstream_version": null,
    "prs": [
     {
@@ -4808,7 +4713,6 @@
    "is_maintainer": true,
    "released_version": "0.2.0",
    "released_package": "signalslot",
-   "released_at": "2021-07-23T03:03:01+00:00",
    "upstream_version": null,
    "prs": [
     {
@@ -4856,8 +4760,7 @@
    "is_maintainer": true,
    "released_version": "1.0.1",
    "released_package": "simple-pid",
-   "released_at": "2021-07-23T19:45:04+00:00",
-   "upstream_version": null,
+   "upstream_version": "2.0.1",
    "prs": [
     {
      "number": 5,
@@ -4898,7 +4801,7 @@
    "ci": "none",
    "ci_systems": {},
    "ci_commit": null,
-   "update_available": false,
+   "update_available": true,
    "not_released": false,
    "discovered": false
   },
@@ -4921,7 +4824,6 @@
    "is_maintainer": true,
    "released_version": "0.7.2",
    "released_package": "sirepo-bluesky",
-   "released_at": "2021-08-18T04:11:11+00:00",
    "upstream_version": null,
    "prs": [
     {
@@ -4969,7 +4871,6 @@
    "is_maintainer": true,
    "released_version": "0.0.3",
    "released_package": "sixtools",
-   "released_at": "2021-07-30T18:04:18+00:00",
    "upstream_version": null,
    "prs": [
     {
@@ -5016,7 +4917,6 @@
    "is_maintainer": true,
    "released_version": "0.2.2",
    "released_package": "smi-analysis",
-   "released_at": "2022-11-14T23:38:28+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -5053,7 +4953,6 @@
    "is_maintainer": true,
    "released_version": "4.2.1",
    "released_package": "srwpy",
-   "released_at": "2021-02-24T19:05:51+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -5106,7 +5005,6 @@
    "is_maintainer": true,
    "released_version": "0.3.0",
    "released_package": "suitcase-csv",
-   "released_at": "2021-10-13T01:17:57+00:00",
    "upstream_version": null,
    "prs": [
     {
@@ -5154,7 +5052,6 @@
    "is_maintainer": true,
    "released_version": "0.2.1",
    "released_package": "suitcase-json-metadata",
-   "released_at": "2021-10-12T23:24:29+00:00",
    "upstream_version": null,
    "prs": [
     {
@@ -5202,7 +5099,6 @@
    "is_maintainer": true,
    "released_version": "0.2.2",
    "released_package": "suitcase-jsonl",
-   "released_at": "2021-10-13T07:31:32+00:00",
    "upstream_version": null,
    "prs": [
     {
@@ -5249,7 +5145,6 @@
    "is_maintainer": true,
    "released_version": "0.7.0",
    "released_package": "suitcase-mongo",
-   "released_at": "2021-08-04T21:17:35+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -5286,7 +5181,6 @@
    "is_maintainer": true,
    "released_version": "0.3.0",
    "released_package": "suitcase-msgpack",
-   "released_at": "2021-10-14T00:20:22+00:00",
    "upstream_version": null,
    "prs": [
     {
@@ -5334,7 +5228,6 @@
    "is_maintainer": true,
    "released_version": "0.2.5",
    "released_package": "suitcase-specfile",
-   "released_at": "2021-07-20T20:08:08+00:00",
    "upstream_version": null,
    "prs": [
     {
@@ -5382,7 +5275,6 @@
    "is_maintainer": true,
    "released_version": "0.4.0",
    "released_package": "suitcase-tiff",
-   "released_at": "2022-05-11T01:54:12+00:00",
    "upstream_version": null,
    "prs": [
     {
@@ -5429,7 +5321,6 @@
    "is_maintainer": true,
    "released_version": "0.5.4",
    "released_package": "suitcase-utils",
-   "released_at": "2021-10-20T15:38:49+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -5470,7 +5361,6 @@
    "is_maintainer": true,
    "released_version": "2026.12.12",
    "released_package": "tifffile",
-   "released_at": null,
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -5528,8 +5418,7 @@
    "is_maintainer": true,
    "released_version": "0.2.24",
    "released_package": "tiled-base",
-   "released_at": "2022-09-02T16:37:19+00:00",
-   "upstream_version": null,
+   "upstream_version": "0.2.25",
    "prs": [
     {
      "number": 143,
@@ -5572,7 +5461,7 @@
     "url": "https://github.com/conda-forge/tiled-suite-feedstock/commit/45d7456127bdef25afae05161104523541c3bfa6",
     "behind": 0
    },
-   "update_available": false,
+   "update_available": true,
    "not_released": false,
    "discovered": false
   },
@@ -5596,7 +5485,6 @@
    "is_maintainer": true,
    "released_version": "1.0.3",
    "released_package": "weakrefmethod",
-   "released_at": "2021-07-22T20:42:28+00:00",
    "upstream_version": null,
    "prs": [
     {
@@ -5646,8 +5534,7 @@
    "is_maintainer": true,
    "released_version": "2026.1.0",
    "released_package": "wxmplot",
-   "released_at": "2022-05-19T23:22:19+00:00",
-   "upstream_version": null,
+   "upstream_version": "2026.2.2",
    "prs": [
     {
      "number": 28,
@@ -5685,7 +5572,7 @@
     "url": "https://github.com/conda-forge/wxmplot-feedstock/commit/86d30efbf04ad12b3b8a314b964a485ad9231f20",
     "behind": 0
    },
-   "update_available": false,
+   "update_available": true,
    "not_released": true,
    "discovered": false
   },
@@ -5711,8 +5598,7 @@
    "is_maintainer": true,
    "released_version": "2026.2.1",
    "released_package": "wxutils",
-   "released_at": "2022-03-05T23:06:16+00:00",
-   "upstream_version": null,
+   "upstream_version": "2026.4.0",
    "prs": [
     {
      "number": 17,
@@ -5746,7 +5632,7 @@
     "url": "https://github.com/conda-forge/wxutils-feedstock/commit/c143097d6dcb970410390d140ba01f446247d5d0",
     "behind": 0
    },
-   "update_available": false,
+   "update_available": true,
    "not_released": true,
    "discovered": false
   },
@@ -5770,7 +5656,6 @@
    "is_maintainer": true,
    "released_version": "0.0.1",
    "released_package": "xas",
-   "released_at": "2021-07-16T15:07:54+00:00",
    "upstream_version": null,
    "prs": [
     {
@@ -5816,7 +5701,6 @@
    "is_maintainer": true,
    "released_version": "0.2.29",
    "released_package": "xhtml2pdf",
-   "released_at": "2022-04-12T02:48:21+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -5864,7 +5748,6 @@
    "is_maintainer": true,
    "released_version": "1.30.0",
    "released_package": "xkcdpass",
-   "released_at": "2026-12-13T18:17:07+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -5913,7 +5796,6 @@
    "is_maintainer": true,
    "released_version": "0.1.3",
    "released_package": "xmidas",
-   "released_at": "2022-04-19T18:39:57+00:00",
    "upstream_version": null,
    "prs": [
     {
@@ -5961,7 +5843,6 @@
    "is_maintainer": true,
    "released_version": "1.1.4",
    "released_package": "xpdacq",
-   "released_at": "2019-08-26T22:27:21+00:00",
    "upstream_version": null,
    "prs": [
     {
@@ -6009,7 +5890,6 @@
    "is_maintainer": true,
    "released_version": "0.4.6",
    "released_package": "xpdconf",
-   "released_at": "2022-09-23T15:50:10+00:00",
    "upstream_version": null,
    "prs": [
     {
@@ -6057,7 +5937,6 @@
    "is_maintainer": true,
    "released_version": "0.4.3",
    "released_package": "xpdsim",
-   "released_at": "2019-07-10T18:38:17+00:00",
    "upstream_version": null,
    "prs": [
     {
@@ -6106,7 +5985,6 @@
    "is_maintainer": true,
    "released_version": "0.1.1",
    "released_package": "xray-vision",
-   "released_at": null,
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -6148,7 +6026,6 @@
    "is_maintainer": true,
    "released_version": "2026.3.1",
    "released_package": "xraylarch",
-   "released_at": "2022-05-23T21:30:27+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
@@ -6207,7 +6084,6 @@
    "is_maintainer": true,
    "released_version": "4.3.0",
    "released_package": "xraylib",
-   "released_at": "2021-03-10T06:31:12+00:00",
    "upstream_version": null,
    "prs": [
     {
@@ -6270,7 +6146,6 @@
    "is_maintainer": true,
    "released_version": "0.1.2",
    "released_package": "xrf-tomo",
-   "released_at": "2022-05-27T14:33:38+00:00",
    "upstream_version": null,
    "prs": [
     {
@@ -6318,7 +6193,6 @@
    "is_maintainer": true,
    "released_version": "2.0.0",
    "released_package": "xrt",
-   "released_at": "2021-09-28T18:38:24+00:00",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
