@@ -1,0 +1,75 @@
+name: Feedstocks dashboard
+
+# Regenerates feedstocks-dashboard/data.json (served at
+# https://mrakitin.github.io/feedstocks-dashboard/) from conda-forge and GitHub data.
+
+on:
+  schedule:
+    - cron: "23 6,18 * * *"  # twice a day
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/feedstocks-dashboard/**"
+      - ".github/workflows/feedstocks-dashboard.yml"
+  pull_request:
+    paths:
+      - ".github/feedstocks-dashboard/**"
+      - ".github/workflows/feedstocks-dashboard.yml"
+      - "feedstocks-dashboard/**"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: feedstocks-dashboard-${{ github.head_ref || 'main' }}
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # On a pull request, work on the PR branch itself (not the merge ref) so the
+          # fresh data.json can be committed to it.
+          ref: ${{ github.head_ref || github.ref }}
+          fetch-depth: 1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Collect feedstock data
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # Optional: a personal token that may use code search, to pick up new feedstocks automatically.
+          SEARCH_TOKEN: ${{ secrets.FEEDSTOCKS_SEARCH_TOKEN }}
+        run: |
+          python .github/feedstocks-dashboard/generate.py \
+            --maintainer mrakitin \
+            --list .github/feedstocks-dashboard/feedstocks.txt \
+            --out feedstocks-dashboard/data.json
+
+      - name: Commit data.json
+        # Skip pull requests from forks: their token can't push.
+        if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+        env:
+          TARGET: ${{ github.head_ref || 'main' }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add feedstocks-dashboard/data.json
+          if git diff --cached --quiet; then
+            echo "No changes."
+            exit 0
+          fi
+          git commit -m "Update feedstocks dashboard data"
+          # The CV deploy also pushes to main; rebase and retry if we raced it.
+          for i in 1 2 3 4 5; do
+            if git push origin "HEAD:$TARGET"; then exit 0; fi
+            sleep $((i * 10))
+            git pull --rebase origin "$TARGET"
+          done
+          exit 1

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>conda-forge feedstocks · Max Rakitin</title>
+  <meta name="description" content="Versions, open pull requests and CI status of the conda-forge feedstocks maintained by Max Rakitin.">
+  <script>
+    // Follow the main site's theme choice (pydata-sphinx-theme stores it in localStorage).
+    (function () {
+      try {
+        var t = localStorage.getItem("theme");
+        if (t === "dark" || t === "light") document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="back" href="../">← Max Rakitin</a>
+      <h1>conda-forge feedstocks</h1>
+      <p class="sub" id="subtitle">Loading…</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="tiles" id="tiles" aria-label="Summary"></section>
+
+    <section class="controls" aria-label="Filters">
+      <input type="search" id="q" placeholder="Filter by name…" aria-label="Filter feedstocks by name" autocomplete="off">
+      <div class="chips" id="chips" role="group" aria-label="Show"></div>
+      <label class="toggle"><input type="checkbox" id="show-all"> include archived and feedstocks where I'm not a listed maintainer</label>
+    </section>
+
+    <div class="table-wrap">
+      <table id="tbl">
+        <thead>
+          <tr>
+            <th data-k="feedstock" class="sortable">Feedstock</th>
+            <th data-k="recipe_version" class="sortable">Recipe <span class="hint" title="Version in the recipe on the default branch">ⓘ</span></th>
+            <th data-k="released_version" class="sortable">Released <span class="hint" title="Latest version published on the conda-forge channel">ⓘ</span></th>
+            <th data-k="upstream_version" class="sortable">Upstream <span class="hint" title="Latest upstream version seen by the regro autotick bot">ⓘ</span></th>
+            <th data-k="open_prs" class="sortable num">PRs</th>
+            <th data-k="open_issues" class="sortable num">Issues</th>
+            <th data-k="ci" class="sortable">CI on main</th>
+            <th data-k="head_date" class="sortable">Last commit</th>
+          </tr>
+        </thead>
+        <tbody id="rows"></tbody>
+      </table>
+      <p class="empty" id="empty" hidden>No feedstocks match.</p>
+    </div>
+
+    <footer class="notes" id="notes"></footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
