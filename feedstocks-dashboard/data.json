@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T04:09:07+00:00",
+ "generated_at": "2026-12-24T14:12:19+00:00",
  "maintainer": "mrakitin",
  "sources": {
   "recipe_version": "recipe/meta.yaml or recipe/recipe.yaml on the default branch",
@@ -2693,9 +2693,9 @@
    "errors": [],
    "archived": false,
    "branch": "main",
-   "pushed_at": "2026-11-26T08:33:35Z",
+   "pushed_at": "2026-12-24T13:48:46Z",
    "recipe_format": "meta.yaml",
-   "recipe_version": "0.13.1",
+   "recipe_version": "0.14.0",
    "package": "nslsii",
    "outputs": [],
    "maintainers": [
@@ -2707,40 +2707,30 @@
     "conda-forge/event-model"
    ],
    "is_maintainer": true,
-   "released_version": "0.13.1",
+   "released_version": "0.14.0",
    "released_package": "nslsii",
    "upstream_version": null,
-   "prs": [
-    {
-     "number": 73,
-     "title": "chore: update package version to 0.14.0",
-     "author": "conda-forge-admin",
-     "bot": true,
-     "draft": false,
-     "created_at": "2026-12-23T21:54:51Z",
-     "url": "https://github.com/conda-forge/nslsii-feedstock/pull/73"
-    }
-   ],
-   "open_prs": 1,
-   "open_issues": 1,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
    "head": {
-    "sha": "16508c78e3cdf57826d44c4b04f00d9049ffd9d2",
-    "date": "2026-11-26T08:33:34Z",
-    "message": "[bot-automerge] nslsii v0.13.1 (#71)",
-    "url": "https://github.com/conda-forge/nslsii-feedstock/commit/16508c78e3cdf57826d44c4b04f00d9049ffd9d2"
+    "sha": "060bfd2aaaf126fac5185572c5eefd69129641e0",
+    "date": "2026-12-24T13:48:46Z",
+    "message": "Merge pull request #73 from conda-forge-admin/conda_forge_admin_hb6f1c0_72",
+    "url": "https://github.com/conda-forge/nslsii-feedstock/commit/060bfd2aaaf126fac5185572c5eefd69129641e0"
    },
-   "ci": "success",
+   "ci": "pending",
    "ci_systems": {
     "github-actions": {
-     "state": "success",
-     "url": "https://github.com/conda-forge/nslsii-feedstock/actions/runs/45784192009/job/139786721326"
+     "state": "pending",
+     "url": "https://github.com/conda-forge/nslsii-feedstock/actions/runs/51598142708/job/159479924289"
     }
    },
    "ci_commit": {
-    "sha": "16508c78e3cdf57826d44c4b04f00d9049ffd9d2",
-    "date": "2026-11-26T08:33:34Z",
-    "message": "[bot-automerge] nslsii v0.13.1 (#71)",
-    "url": "https://github.com/conda-forge/nslsii-feedstock/commit/16508c78e3cdf57826d44c4b04f00d9049ffd9d2",
+    "sha": "060bfd2aaaf126fac5185572c5eefd69129641e0",
+    "date": "2026-12-24T13:48:46Z",
+    "message": "Merge pull request #73 from conda-forge-admin/conda_forge_admin_hb6f1c0_72",
+    "url": "https://github.com/conda-forge/nslsii-feedstock/commit/060bfd2aaaf126fac5185572c5eefd69129641e0",
     "behind": 0
    },
    "update_available": false,
