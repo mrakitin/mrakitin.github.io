@@ -19,7 +19,7 @@
     failure: { cls: "critical", icon: "✕", label: "Failing" },
     pending: { cls: "warning", icon: "•", label: "Running" },
     neutral: { cls: "neutral", icon: "–", label: "Skipped" },
-    none: { cls: "neutral", icon: "–", label: "No CI" },  // no checks on the last 20 commits
+    none: { cls: "neutral", icon: "–", label: "No recent CI" },
     unknown: { cls: "neutral", icon: "?", label: "Unknown" },
   };
   const CI_RANK = { failure: 4, pending: 3, unknown: 2, none: 1, neutral: 1, success: 0 };
@@ -115,7 +115,7 @@
     const back = r.ci_commit && r.ci_commit.behind ? `\n(from ${r.ci_commit.behind} commit${r.ci_commit.behind > 1 ? "s" : ""} back; newer ones skip CI)` : "";
     const title = systems.length
       ? systems.map(([k, v]) => k + ": " + v.state).join("\n") + back
-      : r.ci === "none" ? "No checks or statuses on the latest commit" : "";
+      : r.ci === "none" ? "No CI results on the recent commits: they skip CI, or the last build is older than GitHub keeps check results (about 400 days)" : "";
     const url = (systems.find(([, v]) => v.state === "failure") || systems[0] || [null, {}])[1].url ||
       (r.ci_commit ? r.ci_commit.url : r.head ? r.head.url : r.url);
     return `<a class="status ${s.cls}" href="${esc(url)}" title="${esc(title)}" onclick="event.stopPropagation()"><span class="dot" aria-hidden="true">${s.icon}</span>${s.label}</a>`;
@@ -135,7 +135,7 @@
     if (r.archived) tags.push("archived");
     if (r.is_maintainer === false) tags.push("not a maintainer");
     if (r.discovered) tags.push("new");
-    const releasedTitle = [r.released_package && r.released_package !== r.name ? "package " + r.released_package : "", r.released_at ? "uploaded " + fmtDate(r.released_at) : ""].filter(Boolean).join(", ");
+    const releasedTitle = r.released_package && r.released_package !== r.name ? "package " + r.released_package : "";
     const recipeTitle = r.not_released ? "Recipe is ahead of the channel: the build may have failed or is still uploading" : "";
     const upTitle = r.update_available ? "A newer upstream version exists than the recipe has" : "";
     let html = `<tr class="row" data-f="${esc(r.feedstock)}" aria-expanded="${state.open.has(r.feedstock)}">
@@ -160,7 +160,7 @@
     const systems = Object.entries(r.ci_systems || {});
     const ciList = systems.length
       ? `<ul>${systems.map(([k, v]) => `<li>${v.url ? `<a href="${esc(v.url)}">${esc(k)}</a>` : esc(k)}: ${esc((CI[v.state] || CI.unknown).label.toLowerCase())}</li>`).join("")}</ul>`
-      : `<p class="muted">No CI results on the latest commits.</p>`;
+      : `<p class="muted">No CI results on the recent commits. They skip CI, or the last build is older than GitHub keeps check results (about 400 days).</p>`;
     const ciFrom = r.ci_commit
       ? `<p class="muted">From <a href="${esc(r.ci_commit.url)}">${esc(r.ci_commit.sha.slice(0, 7))}</a> · ${esc(r.ci_commit.message)} (${fmtDate(r.ci_commit.date)})${r.ci_commit.behind ? `; the ${r.ci_commit.behind} newer commit${r.ci_commit.behind > 1 ? "s" : ""} skip CI` : ""}</p>`
       : "";
@@ -168,7 +168,6 @@
       r.head ? `Latest commit: <a href="${esc(r.head.url)}">${esc(r.head.message)}</a> (${fmtDate(r.head.date)})` : "",
       r.recipe_format ? `Recipe format: ${esc(r.recipe_format)}` : "",
       r.outputs && r.outputs.length ? `Outputs: ${r.outputs.map(esc).join(", ")}` : "",
-      r.released_at ? `Last upload of ${esc(r.released_package)}: ${fmtDate(r.released_at)}` : "",
       r.maintainers && r.maintainers.length ? `Maintainers: ${r.maintainers.map(esc).join(", ")}` : "",
       (r.errors || []).length ? `<span title="${esc(r.errors.join("\n"))}">Some data could not be fetched</span>` : "",
     ].filter(Boolean);

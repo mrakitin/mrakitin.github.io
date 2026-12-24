@@ -53,6 +53,7 @@ BOTS = {
     "dependabot[bot]",
 }
 
+BOT_VERSION_PR = re.compile(r"\sv(\d[\w.+!-]*)\s*$")
 SKIP_CI = re.compile(r"\[(ci skip|skip ci|cf admin skip)\]|\*\*\*NO_CI\*\*\*|\[skip actions\]", re.I)
 
 # Check runs / statuses that say nothing about whether packages build.
@@ -428,11 +429,6 @@ def collect(repo, maintainer, channel):
     if released:
         row["released_version"] = released["version"]
         row["released_package"] = released["package"]
-        ts = released.get("timestamp")
-        row["released_at"] = (
-            dt.datetime.fromtimestamp(ts / 1000 if ts > 1e11 else ts, dt.timezone.utc).isoformat()
-            if ts else None
-        )
     else:
         row["released_version"] = None
 
@@ -497,6 +493,19 @@ def collect(repo, maintainer, channel):
     except (RuntimeError, IndexError, KeyError) as exc:
         row["ci"] = "unknown"
         row["errors"].append(f"ci: {exc}")
+
+    # The bot's open version PRs ("foo v1.2.3", "[bot-automerge] foo v1.2.3") also
+    # tell which upstream release is out.
+    pr_versions = []
+    for p in row.get("prs", []):
+        if p["author"] == "regro-cf-autotick-bot":
+            m = BOT_VERSION_PR.search(p["title"])
+            if m:
+                pr_versions.append(m.group(1))
+    if pr_versions:
+        best = max(pr_versions, key=version_key)
+        if not row.get("upstream_version") or newer(best, row["upstream_version"]):
+            row["upstream_version"] = best
 
     # Flags
     rv, pv, uv = row.get("recipe_version"), row.get("released_version"), row.get("upstream_version")
@@ -586,7 +595,7 @@ def main():
         "sources": {
             "recipe_version": "recipe/meta.yaml or recipe/recipe.yaml on the default branch",
             "released_version": "conda.anaconda.org/conda-forge channeldata.json (latest version on the channel)",
-            "upstream_version": "regro autotick bot (regro/cf-graph-countyfair versions)",
+            "upstream_version": "regro autotick bot: its open version-update PRs, and its version data in regro/cf-graph-countyfair",
             "ci": "GitHub check runs (e.g. Azure Pipelines, GitHub Actions) and commit statuses on the latest default-branch commit that ran CI (commits marked [ci skip] / ***NO_CI*** are skipped); linter and bot checks are ignored",
             "prs": "open pull requests on the feedstock",
         },
