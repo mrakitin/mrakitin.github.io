@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T11:23:36+00:00",
+ "generated_at": "2026-12-24T04:09:39+00:00",
  "maintainer": "mrakitin",
  "sources": {
   "recipe_version": "recipe/meta.yaml or recipe/recipe.yaml on the default branch",
@@ -2710,9 +2710,19 @@
    "released_version": "0.13.1",
    "released_package": "nslsii",
    "upstream_version": null,
-   "prs": [],
-   "open_prs": 0,
-   "open_issues": 0,
+   "prs": [
+    {
+     "number": 73,
+     "title": "chore: update package version to 0.14.0",
+     "author": "conda-forge-admin",
+     "bot": true,
+     "draft": false,
+     "created_at": "2026-12-23T21:54:51Z",
+     "url": "https://github.com/conda-forge/nslsii-feedstock/pull/73"
+    }
+   ],
+   "open_prs": 1,
+   "open_issues": 1,
    "head": {
     "sha": "16508c78e3cdf57826d44c4b04f00d9049ffd9d2",
     "date": "2026-11-26T08:33:34Z",
@@ -5534,19 +5544,9 @@
    "is_maintainer": true,
    "released_version": "2026.1.0",
    "released_package": "wxmplot",
-   "upstream_version": "2026.2.2",
-   "prs": [
-    {
-     "number": 28,
-     "title": "[bot-automerge] wxmplot v2026.2.2",
-     "author": "regro-cf-autotick-bot",
-     "bot": true,
-     "draft": false,
-     "created_at": "2026-08-10T01:23:56Z",
-     "url": "https://github.com/conda-forge/wxmplot-feedstock/pull/28"
-    }
-   ],
-   "open_prs": 1,
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
    "open_issues": 0,
    "head": {
     "sha": "86d30efbf04ad12b3b8a314b964a485ad9231f20",
@@ -5572,7 +5572,7 @@
     "url": "https://github.com/conda-forge/wxmplot-feedstock/commit/86d30efbf04ad12b3b8a314b964a485ad9231f20",
     "behind": 0
    },
-   "update_available": true,
+   "update_available": false,
    "not_released": true,
    "discovered": false
   },
