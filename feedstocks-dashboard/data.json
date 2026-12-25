@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T14:10:22+00:00",
+ "generated_at": "2026-12-25T23:05:53+00:00",
  "maintainer": "mrakitin",
  "sources": {
   "recipe_version": "recipe/meta.yaml or recipe/recipe.yaml on the default branch",
@@ -979,20 +979,9 @@
     "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
     "url": "https://github.com/conda-forge/bluesky-widgets-feedstock/commit/b3b9b74acc03deca89ef452d0a64e484bd3b4045"
    },
-   "ci": "success",
-   "ci_systems": {
-    "github-actions": {
-     "state": "success",
-     "url": "https://github.com/conda-forge/bluesky-widgets-feedstock/actions/runs/24415899750/job/71324818506"
-    }
-   },
-   "ci_commit": {
-    "sha": "b9ab1f4e80042b479fe47ecb366368d6f52d0b35",
-    "date": "2026-04-14T18:24:33Z",
-    "message": "Merge pull request #12 from regro-cf-autotick-bot/0.0.18_hfb59b7",
-    "url": "https://github.com/conda-forge/bluesky-widgets-feedstock/commit/b9ab1f4e80042b479fe47ecb366368d6f52d0b35",
-    "behind": 1
-   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
    "update_available": false,
    "not_released": false,
    "discovered": false
@@ -1435,7 +1424,7 @@
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
-   "open_issues": 1,
+   "open_issues": 0,
    "head": {
     "sha": "58b70aa6eafc9ab23826bf0a3afd4e89b9c8edea",
     "date": "2026-12-16T05:25:32Z",
@@ -2597,6 +2586,15 @@
    "upstream_version": "0.3.10",
    "prs": [
     {
+     "number": 8,
+     "title": "Rebuild for CFEP-25 `noarch: python` syntax",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2026-12-25T21:33:38Z",
+     "url": "https://github.com/conda-forge/n2snusertools-feedstock/pull/8"
+    },
+    {
      "number": 7,
      "title": "[bot-automerge] n2snusertools v0.3.10",
      "author": "regro-cf-autotick-bot",
@@ -2613,15 +2611,6 @@
      "draft": false,
      "created_at": "2025-04-28T17:43:58Z",
      "url": "https://github.com/conda-forge/n2snusertools-feedstock/pull/6"
-    },
-    {
-     "number": 5,
-     "title": "Rebuild for CFEP-25 `noarch: python` syntax",
-     "author": "regro-cf-autotick-bot",
-     "bot": true,
-     "draft": false,
-     "created_at": "2025-01-13T05:19:04Z",
-     "url": "https://github.com/conda-forge/n2snusertools-feedstock/pull/5"
     }
    ],
    "open_prs": 3,
@@ -3887,13 +3876,13 @@
    },
    "ci": "failure",
    "ci_systems": {
+    "github-actions": {
+     "state": "failure",
+     "url": "https://github.com/conda-forge/pyshortcuts-feedstock/actions/runs/49202479482/job/160247860989"
+    },
     "azure-pipelines": {
      "state": "success",
      "url": "https://github.com/conda-forge/pyshortcuts-feedstock/runs/151378254281"
-    },
-    "github-actions": {
-     "state": "failure",
-     "url": "https://github.com/conda-forge/pyshortcuts-feedstock/actions/runs/49202479482/job/151363015020"
     }
    },
    "ci_commit": {
@@ -4231,9 +4220,9 @@
    "errors": [],
    "archived": false,
    "branch": "main",
-   "pushed_at": "2026-12-15T04:13:13Z",
+   "pushed_at": "2026-12-25T19:08:49Z",
    "recipe_format": "meta.yaml",
-   "recipe_version": "3.5.0",
+   "recipe_version": "3.6.0",
    "package": "redis-dict",
    "outputs": [],
    "maintainers": [
@@ -4243,42 +4232,32 @@
    "is_maintainer": true,
    "released_version": "3.5.0",
    "released_package": "redis-dict",
-   "upstream_version": "3.6.0",
-   "prs": [
-    {
-     "number": 28,
-     "title": "redis-dict v3.6.0",
-     "author": "regro-cf-autotick-bot",
-     "bot": true,
-     "draft": false,
-     "created_at": "2026-12-25T07:13:19Z",
-     "url": "https://github.com/conda-forge/redis-dict-feedstock/pull/28"
-    }
-   ],
-   "open_prs": 1,
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
    "open_issues": 0,
    "head": {
-    "sha": "225d067eb92e9b18b081e8a7cc6d592c3696b120",
-    "date": "2026-12-15T04:13:13Z",
-    "message": "Merge pull request #27 from regro-cf-autotick-bot/noarch_python_min-migration-1_hf0c480",
-    "url": "https://github.com/conda-forge/redis-dict-feedstock/commit/225d067eb92e9b18b081e8a7cc6d592c3696b120"
+    "sha": "33d94f7490725cbe19dd336cf7a1226a2b396e36",
+    "date": "2026-12-25T19:08:48Z",
+    "message": "Merge pull request #28 from regro-cf-autotick-bot/3.6.0_h41cc7b",
+    "url": "https://github.com/conda-forge/redis-dict-feedstock/commit/33d94f7490725cbe19dd336cf7a1226a2b396e36"
    },
-   "ci": "success",
+   "ci": "failure",
    "ci_systems": {
     "github-actions": {
-     "state": "success",
-     "url": "https://github.com/conda-forge/redis-dict-feedstock/actions/runs/49461276576/job/152258665777"
+     "state": "failure",
+     "url": "https://github.com/conda-forge/redis-dict-feedstock/actions/runs/51834154197/job/160249621470"
     }
    },
    "ci_commit": {
-    "sha": "225d067eb92e9b18b081e8a7cc6d592c3696b120",
-    "date": "2026-12-15T04:13:13Z",
-    "message": "Merge pull request #27 from regro-cf-autotick-bot/noarch_python_min-migration-1_hf0c480",
-    "url": "https://github.com/conda-forge/redis-dict-feedstock/commit/225d067eb92e9b18b081e8a7cc6d592c3696b120",
+    "sha": "33d94f7490725cbe19dd336cf7a1226a2b396e36",
+    "date": "2026-12-25T19:08:48Z",
+    "message": "Merge pull request #28 from regro-cf-autotick-bot/3.6.0_h41cc7b",
+    "url": "https://github.com/conda-forge/redis-dict-feedstock/commit/33d94f7490725cbe19dd336cf7a1226a2b396e36",
     "behind": 0
    },
-   "update_available": true,
-   "not_released": false,
+   "update_available": false,
+   "not_released": true,
    "discovered": false
   },
   {
@@ -4576,15 +4555,6 @@
      "url": "https://github.com/conda-forge/shadow3-feedstock/pull/20"
     },
     {
-     "number": 19,
-     "title": "Rebuild for python312",
-     "author": "regro-cf-autotick-bot",
-     "bot": true,
-     "draft": false,
-     "created_at": "2024-04-29T04:27:06Z",
-     "url": "https://github.com/conda-forge/shadow3-feedstock/pull/19"
-    },
-    {
      "number": 18,
      "title": "Enable Python 3.12 builds",
      "author": "mrakitin",
@@ -4594,7 +4564,7 @@
      "url": "https://github.com/conda-forge/shadow3-feedstock/pull/18"
     }
    ],
-   "open_prs": 5,
+   "open_prs": 4,
    "open_issues": 0,
    "head": {
     "sha": "bfc1d0ec859c10f11a2ee9ba2370aface93e7f45",
@@ -4773,13 +4743,13 @@
    "upstream_version": "2.0.1",
    "prs": [
     {
-     "number": 5,
+     "number": 6,
      "title": "Rebuild for CFEP-25 `noarch: python` syntax",
      "author": "regro-cf-autotick-bot",
      "bot": true,
      "draft": false,
-     "created_at": "2024-12-29T15:49:45Z",
-     "url": "https://github.com/conda-forge/simple-pid-feedstock/pull/5"
+     "created_at": "2026-12-25T21:32:21Z",
+     "url": "https://github.com/conda-forge/simple-pid-feedstock/pull/6"
     },
     {
      "number": 4,
