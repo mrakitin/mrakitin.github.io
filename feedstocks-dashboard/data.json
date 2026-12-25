@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T23:08:28+00:00",
+ "generated_at": "2026-12-25T14:10:22+00:00",
  "maintainer": "mrakitin",
  "sources": {
   "recipe_version": "recipe/meta.yaml or recipe/recipe.yaml on the default branch",
@@ -3580,9 +3580,9 @@
    "errors": [],
    "archived": false,
    "branch": "main",
-   "pushed_at": "2026-12-09T03:30:02Z",
+   "pushed_at": "2026-12-25T05:33:39Z",
    "recipe_format": "v1 (recipe.yaml)",
-   "recipe_version": "0.33.1",
+   "recipe_version": "0.33.2",
    "package": "pyhanko-certvalidator",
    "outputs": [],
    "maintainers": [
@@ -3590,30 +3590,30 @@
     "killua156"
    ],
    "is_maintainer": true,
-   "released_version": "0.33.1",
+   "released_version": "0.33.2",
    "released_package": "pyhanko-certvalidator",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
    "open_issues": 0,
    "head": {
-    "sha": "e84ffd6c435c5e5e7049a444c41d8ad1578f143e",
-    "date": "2026-12-09T03:30:01Z",
-    "message": "[bot-automerge] pyhanko-certvalidator v0.33.1 (#32)",
-    "url": "https://github.com/conda-forge/pyhanko-certvalidator-feedstock/commit/e84ffd6c435c5e5e7049a444c41d8ad1578f143e"
+    "sha": "ba9fda0665809a2a83637833d208ad20b090cc8d",
+    "date": "2026-12-25T05:33:38Z",
+    "message": "[bot-automerge] pyhanko-certvalidator v0.33.2 (#33)",
+    "url": "https://github.com/conda-forge/pyhanko-certvalidator-feedstock/commit/ba9fda0665809a2a83637833d208ad20b090cc8d"
    },
    "ci": "success",
    "ci_systems": {
     "github-actions": {
      "state": "success",
-     "url": "https://github.com/conda-forge/pyhanko-certvalidator-feedstock/actions/runs/48221337300/job/148022033276"
+     "url": "https://github.com/conda-forge/pyhanko-certvalidator-feedstock/actions/runs/51732728995/job/159925266824"
     }
    },
    "ci_commit": {
-    "sha": "e84ffd6c435c5e5e7049a444c41d8ad1578f143e",
-    "date": "2026-12-09T03:30:01Z",
-    "message": "[bot-automerge] pyhanko-certvalidator v0.33.1 (#32)",
-    "url": "https://github.com/conda-forge/pyhanko-certvalidator-feedstock/commit/e84ffd6c435c5e5e7049a444c41d8ad1578f143e",
+    "sha": "ba9fda0665809a2a83637833d208ad20b090cc8d",
+    "date": "2026-12-25T05:33:38Z",
+    "message": "[bot-automerge] pyhanko-certvalidator v0.33.2 (#33)",
+    "url": "https://github.com/conda-forge/pyhanko-certvalidator-feedstock/commit/ba9fda0665809a2a83637833d208ad20b090cc8d",
     "behind": 0
    },
    "update_available": false,
@@ -4243,9 +4243,19 @@
    "is_maintainer": true,
    "released_version": "3.5.0",
    "released_package": "redis-dict",
-   "upstream_version": null,
-   "prs": [],
-   "open_prs": 0,
+   "upstream_version": "3.6.0",
+   "prs": [
+    {
+     "number": 28,
+     "title": "redis-dict v3.6.0",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2026-12-25T07:13:19Z",
+     "url": "https://github.com/conda-forge/redis-dict-feedstock/pull/28"
+    }
+   ],
+   "open_prs": 1,
    "open_issues": 0,
    "head": {
     "sha": "225d067eb92e9b18b081e8a7cc6d592c3696b120",
@@ -4267,7 +4277,7 @@
     "url": "https://github.com/conda-forge/redis-dict-feedstock/commit/225d067eb92e9b18b081e8a7cc6d592c3696b120",
     "behind": 0
    },
-   "update_available": false,
+   "update_available": true,
    "not_released": false,
    "discovered": false
   },
