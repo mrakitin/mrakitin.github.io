@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T02:03:27+00:00",
+ "generated_at": "2026-12-29T15:18:24+00:00",
  "maintainer": "mrakitin",
  "sources": {
   "recipe_version": "recipe/meta.yaml or recipe/recipe.yaml on the default branch",
@@ -2222,53 +2222,44 @@
    "errors": [],
    "archived": false,
    "branch": "main",
-   "pushed_at": "2026-05-21T05:15:50Z",
+   "pushed_at": "2026-12-29T12:06:20Z",
    "recipe_format": "meta.yaml",
-   "recipe_version": "2026.1.0",
+   "recipe_version": "2026.2.0",
    "package": "larixite",
    "outputs": [],
    "maintainers": [
     "mrakitin",
-    "maurov"
+    "maurov",
+    "newville"
    ],
    "is_maintainer": true,
-   "released_version": "2026.1.0",
+   "released_version": "2026.2.0",
    "released_package": "larixite",
-   "upstream_version": "2026.2.0",
-   "prs": [
-    {
-     "number": 5,
-     "title": "larixite v2026.2.0",
-     "author": "regro-cf-autotick-bot",
-     "bot": true,
-     "draft": false,
-     "created_at": "2026-12-28T19:25:48Z",
-     "url": "https://github.com/conda-forge/larixite-feedstock/pull/5"
-    }
-   ],
-   "open_prs": 1,
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
    "open_issues": 0,
    "head": {
-    "sha": "ceb2287e1e4105b766e36db971ee02964b96ca34",
-    "date": "2026-05-21T05:15:50Z",
-    "message": "Merge pull request #4 from regro-cf-autotick-bot/2026.1.0_h71d240",
-    "url": "https://github.com/conda-forge/larixite-feedstock/commit/ceb2287e1e4105b766e36db971ee02964b96ca34"
+    "sha": "b3f0438cc928ecc06b8de428e734a35ccf770be5",
+    "date": "2026-12-29T12:06:20Z",
+    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** add/remove IDs for maintainers ['newville']",
+    "url": "https://github.com/conda-forge/larixite-feedstock/commit/b3f0438cc928ecc06b8de428e734a35ccf770be5"
    },
    "ci": "success",
    "ci_systems": {
     "github-actions": {
      "state": "success",
-     "url": "https://github.com/conda-forge/larixite-feedstock/actions/runs/26206936626/job/77108724150"
+     "url": "https://github.com/conda-forge/larixite-feedstock/actions/runs/52516943888/job/162476405270"
     }
    },
    "ci_commit": {
-    "sha": "ceb2287e1e4105b766e36db971ee02964b96ca34",
-    "date": "2026-05-21T05:15:50Z",
-    "message": "Merge pull request #4 from regro-cf-autotick-bot/2026.1.0_h71d240",
-    "url": "https://github.com/conda-forge/larixite-feedstock/commit/ceb2287e1e4105b766e36db971ee02964b96ca34",
-    "behind": 0
+    "sha": "b8fee44b6c7af842a7cde174faf67f57f8f67f3e",
+    "date": "2026-12-29T12:06:11Z",
+    "message": "Merge pull request #5 from regro-cf-autotick-bot/2026.2.0_h8b4584",
+    "url": "https://github.com/conda-forge/larixite-feedstock/commit/b8fee44b6c7af842a7cde174faf67f57f8f67f3e",
+    "behind": 1
    },
-   "update_available": true,
+   "update_available": false,
    "not_released": false,
    "discovered": false
   },
@@ -2580,9 +2571,9 @@
    "errors": [],
    "archived": false,
    "branch": "main",
-   "pushed_at": "2026-04-22T07:51:39Z",
+   "pushed_at": "2026-12-29T05:33:21Z",
    "recipe_format": "meta.yaml",
-   "recipe_version": "0.3.7",
+   "recipe_version": "0.3.10",
    "package": "N2SNUserTools",
    "outputs": [],
    "maintainers": [
@@ -2591,50 +2582,33 @@
     "conda-forge/event-model"
    ],
    "is_maintainer": true,
-   "released_version": "0.3.7",
+   "released_version": "0.3.10",
    "released_package": "n2snusertools",
-   "upstream_version": "0.3.10",
-   "prs": [
-    {
-     "number": 8,
-     "title": "Rebuild for CFEP-25 `noarch: python` syntax",
-     "author": "regro-cf-autotick-bot",
-     "bot": true,
-     "draft": false,
-     "created_at": "2026-12-25T21:33:38Z",
-     "url": "https://github.com/conda-forge/n2snusertools-feedstock/pull/8"
-    },
-    {
-     "number": 7,
-     "title": "[bot-automerge] n2snusertools v0.3.10",
-     "author": "regro-cf-autotick-bot",
-     "bot": true,
-     "draft": false,
-     "created_at": "2025-05-22T22:50:41Z",
-     "url": "https://github.com/conda-forge/n2snusertools-feedstock/pull/7"
-    },
-    {
-     "number": 6,
-     "title": "[bot-automerge] n2snusertools v0.3.9",
-     "author": "regro-cf-autotick-bot",
-     "bot": true,
-     "draft": false,
-     "created_at": "2025-04-28T17:43:58Z",
-     "url": "https://github.com/conda-forge/n2snusertools-feedstock/pull/6"
-    }
-   ],
-   "open_prs": 3,
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
    "open_issues": 0,
    "head": {
-    "sha": "a360a2f9263d5372cdff7aefde992b952c1d7150",
-    "date": "2026-04-22T07:51:38Z",
-    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
-    "url": "https://github.com/conda-forge/n2snusertools-feedstock/commit/a360a2f9263d5372cdff7aefde992b952c1d7150"
+    "sha": "b06d3a6bcd39b9bbaa10c2db56c15d8c7e2b8067",
+    "date": "2026-12-29T05:33:20Z",
+    "message": "[bot-automerge] n2snusertools v0.3.10 (#9)",
+    "url": "https://github.com/conda-forge/n2snusertools-feedstock/commit/b06d3a6bcd39b9bbaa10c2db56c15d8c7e2b8067"
    },
-   "ci": "none",
-   "ci_systems": {},
-   "ci_commit": null,
-   "update_available": true,
+   "ci": "success",
+   "ci_systems": {
+    "github-actions": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/n2snusertools-feedstock/actions/runs/52457335023/job/162277616164"
+    }
+   },
+   "ci_commit": {
+    "sha": "b06d3a6bcd39b9bbaa10c2db56c15d8c7e2b8067",
+    "date": "2026-12-29T05:33:20Z",
+    "message": "[bot-automerge] n2snusertools v0.3.10 (#9)",
+    "url": "https://github.com/conda-forge/n2snusertools-feedstock/commit/b06d3a6bcd39b9bbaa10c2db56c15d8c7e2b8067",
+    "behind": 0
+   },
+   "update_available": false,
    "not_released": false,
    "discovered": false
   },
@@ -3861,7 +3835,7 @@
    "errors": [],
    "archived": false,
    "branch": "main",
-   "pushed_at": "2026-12-14T03:02:05Z",
+   "pushed_at": "2026-12-29T04:55:43Z",
    "recipe_format": "meta.yaml",
    "recipe_version": "1.9.12",
    "package": "pyshortcuts",
@@ -3875,41 +3849,31 @@
    "released_version": "1.9.12",
    "released_package": "pyshortcuts",
    "upstream_version": null,
-   "prs": [
-    {
-     "number": 40,
-     "title": "Restore pyshortcuts 1.9.12 distribution metadata with setuptools-scm",
-     "author": "a-amador",
-     "bot": false,
-     "draft": false,
-     "created_at": "2026-12-28T16:21:50Z",
-     "url": "https://github.com/conda-forge/pyshortcuts-feedstock/pull/40"
-    }
-   ],
-   "open_prs": 1,
+   "prs": [],
+   "open_prs": 0,
    "open_issues": 1,
    "head": {
-    "sha": "b6478ba7c9f4e0dd54041001865d06e6044b3e19",
-    "date": "2026-12-14T03:02:04Z",
-    "message": "[bot-automerge] pyshortcuts v1.9.12 (#32)",
-    "url": "https://github.com/conda-forge/pyshortcuts-feedstock/commit/b6478ba7c9f4e0dd54041001865d06e6044b3e19"
+    "sha": "af5dfd26cff49c5620143e0ede31b750f7fbbdc8",
+    "date": "2026-12-29T04:55:43Z",
+    "message": "Merge pull request #40 from a-amador/fix-pyshortcuts-version-metadata",
+    "url": "https://github.com/conda-forge/pyshortcuts-feedstock/commit/af5dfd26cff49c5620143e0ede31b750f7fbbdc8"
    },
-   "ci": "failure",
+   "ci": "success",
    "ci_systems": {
-    "github-actions": {
-     "state": "failure",
-     "url": "https://github.com/conda-forge/pyshortcuts-feedstock/actions/runs/49202479482/job/160247860989"
-    },
     "azure-pipelines": {
      "state": "success",
-     "url": "https://github.com/conda-forge/pyshortcuts-feedstock/runs/151378254281"
+     "url": "https://github.com/conda-forge/pyshortcuts-feedstock/runs/162264858642"
+    },
+    "github-actions": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/pyshortcuts-feedstock/actions/runs/52452443838/job/162261588577"
     }
    },
    "ci_commit": {
-    "sha": "b6478ba7c9f4e0dd54041001865d06e6044b3e19",
-    "date": "2026-12-14T03:02:04Z",
-    "message": "[bot-automerge] pyshortcuts v1.9.12 (#32)",
-    "url": "https://github.com/conda-forge/pyshortcuts-feedstock/commit/b6478ba7c9f4e0dd54041001865d06e6044b3e19",
+    "sha": "af5dfd26cff49c5620143e0ede31b750f7fbbdc8",
+    "date": "2026-12-29T04:55:43Z",
+    "message": "Merge pull request #40 from a-amador/fix-pyshortcuts-version-metadata",
+    "url": "https://github.com/conda-forge/pyshortcuts-feedstock/commit/af5dfd26cff49c5620143e0ede31b750f7fbbdc8",
     "behind": 0
    },
    "update_available": false,
@@ -5396,9 +5360,9 @@
    "errors": [],
    "archived": false,
    "branch": "main",
-   "pushed_at": "2026-12-15T22:40:00Z",
+   "pushed_at": "2026-12-29T02:26:24Z",
    "recipe_format": "meta.yaml",
-   "recipe_version": "0.2.24",
+   "recipe_version": "0.2.25",
    "package": "tiled-suite",
    "outputs": [
     "tiled-base",
@@ -5416,52 +5380,33 @@
     "nmaytan"
    ],
    "is_maintainer": true,
-   "released_version": "0.2.24",
+   "released_version": "0.2.25",
    "released_package": "tiled-base",
-   "upstream_version": "0.2.25",
-   "prs": [
-    {
-     "number": 143,
-     "title": "[bot-automerge] tiled-suite v0.2.25",
-     "author": "regro-cf-autotick-bot",
-     "bot": true,
-     "draft": false,
-     "created_at": "2026-12-22T01:07:48Z",
-     "url": "https://github.com/conda-forge/tiled-suite-feedstock/pull/143"
-    },
-    {
-     "number": 142,
-     "title": "chore: update package version to 0.2.25",
-     "author": "conda-forge-admin",
-     "bot": true,
-     "draft": false,
-     "created_at": "2026-12-21T20:51:27Z",
-     "url": "https://github.com/conda-forge/tiled-suite-feedstock/pull/142"
-    }
-   ],
-   "open_prs": 2,
-   "open_issues": 1,
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 0,
    "head": {
-    "sha": "45d7456127bdef25afae05161104523541c3bfa6",
-    "date": "2026-12-15T20:08:53Z",
-    "message": "Replace `orjson` with `meteorjson` (#140)",
-    "url": "https://github.com/conda-forge/tiled-suite-feedstock/commit/45d7456127bdef25afae05161104523541c3bfa6"
+    "sha": "3a06da98516e3e289d290a223a489a33be10ff4a",
+    "date": "2026-12-29T02:26:24Z",
+    "message": "chore: update package version to 0.2.25 (#142)",
+    "url": "https://github.com/conda-forge/tiled-suite-feedstock/commit/3a06da98516e3e289d290a223a489a33be10ff4a"
    },
    "ci": "success",
    "ci_systems": {
     "github-actions": {
      "state": "success",
-     "url": "https://github.com/conda-forge/tiled-suite-feedstock/actions/runs/49635893389/job/152869323286"
+     "url": "https://github.com/conda-forge/tiled-suite-feedstock/actions/runs/52433068317/job/162197207639"
     }
    },
    "ci_commit": {
-    "sha": "45d7456127bdef25afae05161104523541c3bfa6",
-    "date": "2026-12-15T20:08:53Z",
-    "message": "Replace `orjson` with `meteorjson` (#140)",
-    "url": "https://github.com/conda-forge/tiled-suite-feedstock/commit/45d7456127bdef25afae05161104523541c3bfa6",
+    "sha": "3a06da98516e3e289d290a223a489a33be10ff4a",
+    "date": "2026-12-29T02:26:24Z",
+    "message": "chore: update package version to 0.2.25 (#142)",
+    "url": "https://github.com/conda-forge/tiled-suite-feedstock/commit/3a06da98516e3e289d290a223a489a33be10ff4a",
     "behind": 0
    },
-   "update_available": true,
+   "update_available": false,
    "not_released": false,
    "discovered": false
   },
