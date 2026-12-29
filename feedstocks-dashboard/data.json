@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T17:09:29+00:00",
+ "generated_at": "2026-12-29T02:03:27+00:00",
  "maintainer": "mrakitin",
  "sources": {
   "recipe_version": "recipe/meta.yaml or recipe/recipe.yaml on the default branch",
@@ -2234,9 +2234,19 @@
    "is_maintainer": true,
    "released_version": "2026.1.0",
    "released_package": "larixite",
-   "upstream_version": null,
-   "prs": [],
-   "open_prs": 0,
+   "upstream_version": "2026.2.0",
+   "prs": [
+    {
+     "number": 5,
+     "title": "larixite v2026.2.0",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2026-12-28T19:25:48Z",
+     "url": "https://github.com/conda-forge/larixite-feedstock/pull/5"
+    }
+   ],
+   "open_prs": 1,
    "open_issues": 0,
    "head": {
     "sha": "ceb2287e1e4105b766e36db971ee02964b96ca34",
@@ -2258,7 +2268,7 @@
     "url": "https://github.com/conda-forge/larixite-feedstock/commit/ceb2287e1e4105b766e36db971ee02964b96ca34",
     "behind": 0
    },
-   "update_available": false,
+   "update_available": true,
    "not_released": false,
    "discovered": false
   },
@@ -2682,8 +2692,8 @@
    "errors": [],
    "archived": false,
    "branch": "main",
-   "pushed_at": "2026-12-24T13:48:46Z",
-   "recipe_format": "meta.yaml",
+   "pushed_at": "2026-12-28T19:04:49Z",
+   "recipe_format": "v1 (recipe.yaml)",
    "recipe_version": "0.14.0",
    "package": "nslsii",
    "outputs": [],
@@ -2699,37 +2709,27 @@
    "released_version": "0.14.0",
    "released_package": "nslsii",
    "upstream_version": null,
-   "prs": [
-    {
-     "number": 75,
-     "title": "Bump build number",
-     "author": "thopkins32",
-     "bot": false,
-     "draft": false,
-     "created_at": "2026-12-28T15:24:31Z",
-     "url": "https://github.com/conda-forge/nslsii-feedstock/pull/75"
-    }
-   ],
-   "open_prs": 1,
+   "prs": [],
+   "open_prs": 0,
    "open_issues": 0,
    "head": {
-    "sha": "060bfd2aaaf126fac5185572c5eefd69129641e0",
-    "date": "2026-12-24T13:48:46Z",
-    "message": "Merge pull request #73 from conda-forge-admin/conda_forge_admin_hb6f1c0_72",
-    "url": "https://github.com/conda-forge/nslsii-feedstock/commit/060bfd2aaaf126fac5185572c5eefd69129641e0"
+    "sha": "bc5c180fccd48d005228edd41862acba524f1d99",
+    "date": "2026-12-28T19:04:49Z",
+    "message": "Merge pull request #75 from thopkins32/bump-bulid-number",
+    "url": "https://github.com/conda-forge/nslsii-feedstock/commit/bc5c180fccd48d005228edd41862acba524f1d99"
    },
-   "ci": "failure",
+   "ci": "success",
    "ci_systems": {
     "github-actions": {
-     "state": "failure",
-     "url": "https://github.com/conda-forge/nslsii-feedstock/actions/runs/51598142708/job/159479924289"
+     "state": "success",
+     "url": "https://github.com/conda-forge/nslsii-feedstock/actions/runs/52364626907/job/161965038413"
     }
    },
    "ci_commit": {
-    "sha": "060bfd2aaaf126fac5185572c5eefd69129641e0",
-    "date": "2026-12-24T13:48:46Z",
-    "message": "Merge pull request #73 from conda-forge-admin/conda_forge_admin_hb6f1c0_72",
-    "url": "https://github.com/conda-forge/nslsii-feedstock/commit/060bfd2aaaf126fac5185572c5eefd69129641e0",
+    "sha": "bc5c180fccd48d005228edd41862acba524f1d99",
+    "date": "2026-12-28T19:04:49Z",
+    "message": "Merge pull request #75 from thopkins32/bump-bulid-number",
+    "url": "https://github.com/conda-forge/nslsii-feedstock/commit/bc5c180fccd48d005228edd41862acba524f1d99",
     "behind": 0
    },
    "update_available": false,
