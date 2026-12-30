@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T03:37:25+00:00",
+ "generated_at": "2026-12-30T14:35:41+00:00",
  "maintainer": "mrakitin",
  "sources": {
   "recipe_version": "recipe/meta.yaml or recipe/recipe.yaml on the default branch",
@@ -80,13 +80,13 @@
    "upstream_version": null,
    "prs": [
     {
-     "number": 6,
+     "number": 8,
      "title": "Rebuild for CFEP-25 `noarch: python` syntax",
      "author": "regro-cf-autotick-bot",
      "bot": true,
      "draft": false,
-     "created_at": "2025-01-11T18:26:19Z",
-     "url": "https://github.com/conda-forge/amostra-feedstock/pull/6"
+     "created_at": "2026-12-30T10:58:34Z",
+     "url": "https://github.com/conda-forge/amostra-feedstock/pull/8"
     }
    ],
    "open_prs": 1,
@@ -126,13 +126,13 @@
    "upstream_version": null,
    "prs": [
     {
-     "number": 6,
+     "number": 7,
      "title": "Rebuild for CFEP-25 `noarch: python` syntax",
      "author": "regro-cf-autotick-bot",
      "bot": true,
      "draft": false,
-     "created_at": "2025-01-18T13:47:59Z",
-     "url": "https://github.com/conda-forge/analysisstore-feedstock/pull/6"
+     "created_at": "2026-12-30T12:18:57Z",
+     "url": "https://github.com/conda-forge/analysisstore-feedstock/pull/7"
     }
    ],
    "open_prs": 1,
@@ -223,13 +223,13 @@
    "upstream_version": null,
    "prs": [
     {
-     "number": 5,
+     "number": 6,
      "title": "Rebuild for CFEP-25 `noarch: python` syntax",
      "author": "regro-cf-autotick-bot",
      "bot": true,
      "draft": false,
-     "created_at": "2024-12-15T07:08:40Z",
-     "url": "https://github.com/conda-forge/area-detector-handlers-feedstock/pull/5"
+     "created_at": "2026-12-30T07:57:05Z",
+     "url": "https://github.com/conda-forge/area-detector-handlers-feedstock/pull/6"
     }
    ],
    "open_prs": 1,
@@ -335,13 +335,13 @@
    "upstream_version": null,
    "prs": [
     {
-     "number": 3,
+     "number": 4,
      "title": "Rebuild for CFEP-25 `noarch: python` syntax",
      "author": "regro-cf-autotick-bot",
      "bot": true,
      "draft": false,
-     "created_at": "2025-01-01T04:09:36Z",
-     "url": "https://github.com/conda-forge/arvpyf-feedstock/pull/3"
+     "created_at": "2026-12-30T11:04:07Z",
+     "url": "https://github.com/conda-forge/arvpyf-feedstock/pull/4"
     }
    ],
    "open_prs": 1,
@@ -382,13 +382,13 @@
    "upstream_version": null,
    "prs": [
     {
-     "number": 3,
+     "number": 4,
      "title": "Rebuild for CFEP-25 `noarch: python` syntax",
      "author": "regro-cf-autotick-bot",
      "bot": true,
      "draft": false,
-     "created_at": "2025-01-10T18:09:54Z",
-     "url": "https://github.com/conda-forge/atsas-pipelines-feedstock/pull/3"
+     "created_at": "2026-12-30T11:40:42Z",
+     "url": "https://github.com/conda-forge/atsas-pipelines-feedstock/pull/4"
     }
    ],
    "open_prs": 1,
@@ -543,13 +543,13 @@
    "upstream_version": null,
    "prs": [
     {
-     "number": 21,
+     "number": 22,
      "title": "Rebuild for CFEP-25 `noarch: python` syntax",
      "author": "regro-cf-autotick-bot",
      "bot": true,
      "draft": false,
-     "created_at": "2025-01-06T02:00:00Z",
-     "url": "https://github.com/conda-forge/bloptools-feedstock/pull/21"
+     "created_at": "2026-12-30T10:19:36Z",
+     "url": "https://github.com/conda-forge/bloptools-feedstock/pull/22"
     }
    ],
    "open_prs": 1,
@@ -638,13 +638,13 @@
    "upstream_version": null,
    "prs": [
     {
-     "number": 5,
+     "number": 6,
      "title": "Rebuild for CFEP-25 `noarch: python` syntax",
      "author": "regro-cf-autotick-bot",
      "bot": true,
      "draft": false,
-     "created_at": "2024-12-29T03:53:22Z",
-     "url": "https://github.com/conda-forge/bluesky-darkframes-feedstock/pull/5"
+     "created_at": "2026-12-30T08:36:22Z",
+     "url": "https://github.com/conda-forge/bluesky-darkframes-feedstock/pull/6"
     }
    ],
    "open_prs": 1,
@@ -896,9 +896,9 @@
    "errors": [],
    "archived": false,
    "branch": "main",
-   "pushed_at": "2026-11-25T14:23:06Z",
+   "pushed_at": "2026-12-30T06:11:49Z",
    "recipe_format": "meta.yaml",
-   "recipe_version": "2.0.16",
+   "recipe_version": "2.0.17",
    "package": "bluesky-tiled-plugins",
    "outputs": [],
    "maintainers": [
@@ -908,43 +908,33 @@
     "genematx"
    ],
    "is_maintainer": true,
-   "released_version": "2.0.16",
+   "released_version": "2.0.17",
    "released_package": "bluesky-tiled-plugins",
-   "upstream_version": "2.0.17",
-   "prs": [
-    {
-     "number": 39,
-     "title": "[bot-automerge] bluesky-tiled-plugins v2.0.17",
-     "author": "regro-cf-autotick-bot",
-     "bot": true,
-     "draft": false,
-     "created_at": "2026-12-22T07:38:35Z",
-     "url": "https://github.com/conda-forge/bluesky-tiled-plugins-feedstock/pull/39"
-    }
-   ],
-   "open_prs": 1,
+   "upstream_version": null,
+   "prs": [],
+   "open_prs": 0,
    "open_issues": 0,
    "head": {
-    "sha": "5d0f53bbfdcd200056147c35004a1c09022c032c",
-    "date": "2026-11-25T14:23:05Z",
-    "message": "Merge pull request #38 from danielballan/bump-2.0.16",
-    "url": "https://github.com/conda-forge/bluesky-tiled-plugins-feedstock/commit/5d0f53bbfdcd200056147c35004a1c09022c032c"
+    "sha": "1fe247c6861885a8ebab47b1f27d9cd49368240a",
+    "date": "2026-12-30T06:11:49Z",
+    "message": "Merge pull request #39 from regro-cf-autotick-bot/2.0.17_h73bbb1",
+    "url": "https://github.com/conda-forge/bluesky-tiled-plugins-feedstock/commit/1fe247c6861885a8ebab47b1f27d9cd49368240a"
    },
    "ci": "success",
    "ci_systems": {
     "github-actions": {
      "state": "success",
-     "url": "https://github.com/conda-forge/bluesky-tiled-plugins-feedstock/actions/runs/45633467689/job/139272576232"
+     "url": "https://github.com/conda-forge/bluesky-tiled-plugins-feedstock/actions/runs/52692650320/job/163072846687"
     }
    },
    "ci_commit": {
-    "sha": "5d0f53bbfdcd200056147c35004a1c09022c032c",
-    "date": "2026-11-25T14:23:05Z",
-    "message": "Merge pull request #38 from danielballan/bump-2.0.16",
-    "url": "https://github.com/conda-forge/bluesky-tiled-plugins-feedstock/commit/5d0f53bbfdcd200056147c35004a1c09022c032c",
+    "sha": "1fe247c6861885a8ebab47b1f27d9cd49368240a",
+    "date": "2026-12-30T06:11:49Z",
+    "message": "Merge pull request #39 from regro-cf-autotick-bot/2.0.17_h73bbb1",
+    "url": "https://github.com/conda-forge/bluesky-tiled-plugins-feedstock/commit/1fe247c6861885a8ebab47b1f27d9cd49368240a",
     "behind": 0
    },
-   "update_available": true,
+   "update_available": false,
    "not_released": false,
    "discovered": false
   },
@@ -1183,13 +1173,13 @@
    "upstream_version": null,
    "prs": [
     {
-     "number": 8,
+     "number": 9,
      "title": "Rebuild for CFEP-25 `noarch: python` syntax",
      "author": "regro-cf-autotick-bot",
      "bot": true,
      "draft": false,
-     "created_at": "2025-01-15T13:27:28Z",
-     "url": "https://github.com/conda-forge/conftrak-feedstock/pull/8"
+     "created_at": "2026-12-30T12:17:50Z",
+     "url": "https://github.com/conda-forge/conftrak-feedstock/pull/9"
     }
    ],
    "open_prs": 1,
@@ -1281,7 +1271,7 @@
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
-   "open_issues": 1,
+   "open_issues": 0,
    "head": {
     "sha": "2cdefb65c027fb6ea3438fc54ae49f6c1a06cfdb",
     "date": "2026-11-04T22:04:45Z",
@@ -1329,13 +1319,13 @@
    "upstream_version": null,
    "prs": [
     {
-     "number": 3,
+     "number": 4,
      "title": "Rebuild for CFEP-25 `noarch: python` syntax",
      "author": "regro-cf-autotick-bot",
      "bot": true,
      "draft": false,
-     "created_at": "2024-12-29T11:15:31Z",
-     "url": "https://github.com/conda-forge/databroker-pack-feedstock/pull/3"
+     "created_at": "2026-12-30T09:08:32Z",
+     "url": "https://github.com/conda-forge/databroker-pack-feedstock/pull/4"
     }
    ],
    "open_prs": 1,
@@ -1375,13 +1365,13 @@
    "upstream_version": null,
    "prs": [
     {
-     "number": 6,
+     "number": 7,
      "title": "Rebuild for CFEP-25 `noarch: python` syntax",
      "author": "regro-cf-autotick-bot",
      "bot": true,
      "draft": false,
-     "created_at": "2025-01-19T20:42:22Z",
-     "url": "https://github.com/conda-forge/dpcmaps-feedstock/pull/6"
+     "created_at": "2026-12-30T10:17:15Z",
+     "url": "https://github.com/conda-forge/dpcmaps-feedstock/pull/7"
     }
    ],
    "open_prs": 1,
@@ -1445,7 +1435,7 @@
    "ci_systems": {
     "azure-pipelines": {
      "state": "failure",
-     "url": "https://github.com/conda-forge/edrixs-feedstock/runs/162997337217"
+     "url": "https://github.com/conda-forge/edrixs-feedstock/runs/163056857265"
     },
     "github-actions": {
      "state": "success",
@@ -1486,13 +1476,13 @@
    "upstream_version": null,
    "prs": [
     {
-     "number": 3,
+     "number": 4,
      "title": "Rebuild for CFEP-25 `noarch: python` syntax",
      "author": "regro-cf-autotick-bot",
      "bot": true,
      "draft": false,
-     "created_at": "2024-12-26T16:22:20Z",
-     "url": "https://github.com/conda-forge/eiger-io-feedstock/pull/3"
+     "created_at": "2026-12-30T08:00:33Z",
+     "url": "https://github.com/conda-forge/eiger-io-feedstock/pull/4"
     }
    ],
    "open_prs": 1,
@@ -1581,12 +1571,22 @@
     "simon-ess"
    ],
    "is_maintainer": true,
-   "released_version": "7.0.10.0",
+   "released_version": "7.0.11.0",
    "released_package": "epics-base",
    "upstream_version": null,
-   "prs": [],
-   "open_prs": 0,
-   "open_issues": 4,
+   "prs": [
+    {
+     "number": 69,
+     "title": "chore: rerender",
+     "author": "conda-forge-admin",
+     "bot": true,
+     "draft": false,
+     "created_at": "2026-12-30T06:39:18Z",
+     "url": "https://github.com/conda-forge/epics-base-feedstock/pull/69"
+    }
+   ],
+   "open_prs": 1,
+   "open_issues": 5,
    "head": {
     "sha": "d6b783a192884fb6f45155ce46ea0f4867366477",
     "date": "2026-12-19T02:52:00Z",
@@ -1597,11 +1597,11 @@
    "ci_systems": {
     "azure-pipelines": {
      "state": "failure",
-     "url": "https://github.com/conda-forge/epics-base-feedstock/runs/155632756326"
+     "url": "https://github.com/conda-forge/epics-base-feedstock/runs/163096859394"
     },
     "github-actions": {
-     "state": "failure",
-     "url": "https://github.com/conda-forge/epics-base-feedstock/actions/runs/50434172210/job/155614640151"
+     "state": "success",
+     "url": "https://github.com/conda-forge/epics-base-feedstock/actions/runs/50434172210/job/163084582128"
     }
    },
    "ci_commit": {
@@ -1612,7 +1612,7 @@
     "behind": 0
    },
    "update_available": false,
-   "not_released": true,
+   "not_released": false,
    "discovered": false
   },
   {
@@ -2089,20 +2089,9 @@
     "message": "[bot-automerge] hxnfly v0.0.14 (#12)",
     "url": "https://github.com/conda-forge/hxnfly-feedstock/commit/1e08c1a07b1a9d704b63b61a689ec197d2ff7557"
    },
-   "ci": "success",
-   "ci_systems": {
-    "github-actions": {
-     "state": "success",
-     "url": "https://github.com/conda-forge/hxnfly-feedstock/actions/runs/25231704850/job/73988527099"
-    }
-   },
-   "ci_commit": {
-    "sha": "1e08c1a07b1a9d704b63b61a689ec197d2ff7557",
-    "date": "2026-05-01T20:26:43Z",
-    "message": "[bot-automerge] hxnfly v0.0.14 (#12)",
-    "url": "https://github.com/conda-forge/hxnfly-feedstock/commit/1e08c1a07b1a9d704b63b61a689ec197d2ff7557",
-    "behind": 0
-   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
    "update_available": false,
    "not_released": false,
    "discovered": false
@@ -2167,13 +2156,13 @@
    "upstream_version": null,
    "prs": [
     {
-     "number": 4,
+     "number": 5,
      "title": "Rebuild for CFEP-25 `noarch: python` syntax",
      "author": "regro-cf-autotick-bot",
      "bot": true,
      "draft": false,
-     "created_at": "2025-01-07T10:23:28Z",
-     "url": "https://github.com/conda-forge/isstools-feedstock/pull/4"
+     "created_at": "2026-12-30T10:18:23Z",
+     "url": "https://github.com/conda-forge/isstools-feedstock/pull/5"
     }
    ],
    "open_prs": 1,
@@ -2345,13 +2334,13 @@
    "upstream_version": "0.9.1",
    "prs": [
     {
-     "number": 6,
+     "number": 7,
      "title": "Rebuild for CFEP-25 `noarch: python` syntax",
      "author": "regro-cf-autotick-bot",
      "bot": true,
      "draft": false,
-     "created_at": "2025-01-12T20:39:48Z",
-     "url": "https://github.com/conda-forge/legacy-suitcase-feedstock/pull/6"
+     "created_at": "2026-12-30T09:47:53Z",
+     "url": "https://github.com/conda-forge/legacy-suitcase-feedstock/pull/7"
     },
     {
      "number": 5,
@@ -2420,13 +2409,13 @@
    "upstream_version": null,
    "prs": [
     {
-     "number": 14,
+     "number": 15,
      "title": "Rebuild for CFEP-25 `noarch: python` syntax",
      "author": "regro-cf-autotick-bot",
      "bot": true,
      "draft": false,
-     "created_at": "2025-01-11T14:56:19Z",
-     "url": "https://github.com/conda-forge/lixtools-feedstock/pull/14"
+     "created_at": "2026-12-30T11:37:50Z",
+     "url": "https://github.com/conda-forge/lixtools-feedstock/pull/15"
     }
    ],
    "open_prs": 1,
@@ -2467,13 +2456,13 @@
    "upstream_version": null,
    "prs": [
     {
-     "number": 4,
+     "number": 5,
      "title": "Rebuild for CFEP-25 `noarch: python` syntax",
      "author": "regro-cf-autotick-bot",
      "bot": true,
      "draft": false,
-     "created_at": "2025-01-19T23:52:42Z",
-     "url": "https://github.com/conda-forge/logging_tree-feedstock/pull/4"
+     "created_at": "2026-12-30T11:01:13Z",
+     "url": "https://github.com/conda-forge/logging_tree-feedstock/pull/5"
     }
    ],
    "open_prs": 1,
@@ -2552,13 +2541,13 @@
    "upstream_version": null,
    "prs": [
     {
-     "number": 5,
+     "number": 6,
      "title": "Rebuild for CFEP-25 `noarch: python` syntax",
      "author": "regro-cf-autotick-bot",
      "bot": true,
      "draft": false,
-     "created_at": "2024-12-29T19:11:06Z",
-     "url": "https://github.com/conda-forge/modestimage-feedstock/pull/5"
+     "created_at": "2026-12-30T08:37:45Z",
+     "url": "https://github.com/conda-forge/modestimage-feedstock/pull/6"
     }
    ],
    "open_prs": 1,
@@ -2599,13 +2588,13 @@
    "upstream_version": null,
    "prs": [
     {
-     "number": 18,
+     "number": 19,
      "title": "Rebuild for CFEP-25 `noarch: python` syntax",
      "author": "regro-cf-autotick-bot",
      "bot": true,
      "draft": false,
-     "created_at": "2024-12-29T08:28:57Z",
-     "url": "https://github.com/conda-forge/mxtools-feedstock/pull/18"
+     "created_at": "2026-12-30T09:10:04Z",
+     "url": "https://github.com/conda-forge/mxtools-feedstock/pull/19"
     }
    ],
    "open_prs": 1,
@@ -2694,13 +2683,13 @@
    "upstream_version": null,
    "prs": [
     {
-     "number": 6,
+     "number": 7,
      "title": "Rebuild for CFEP-25 `noarch: python` syntax",
      "author": "regro-cf-autotick-bot",
      "bot": true,
      "draft": false,
-     "created_at": "2025-01-17T14:19:15Z",
-     "url": "https://github.com/conda-forge/nsls2-detector-handlers-feedstock/pull/6"
+     "created_at": "2026-12-30T12:22:08Z",
+     "url": "https://github.com/conda-forge/nsls2-detector-handlers-feedstock/pull/7"
     }
    ],
    "open_prs": 1,
@@ -2792,13 +2781,13 @@
    "upstream_version": null,
    "prs": [
     {
-     "number": 3,
+     "number": 4,
      "title": "Rebuild for CFEP-25 `noarch: python` syntax",
      "author": "regro-cf-autotick-bot",
      "bot": true,
      "draft": false,
-     "created_at": "2024-12-29T01:59:00Z",
-     "url": "https://github.com/conda-forge/numconv-feedstock/pull/3"
+     "created_at": "2026-12-30T09:07:11Z",
+     "url": "https://github.com/conda-forge/numconv-feedstock/pull/4"
     }
    ],
    "open_prs": 1,
@@ -2839,13 +2828,13 @@
    "upstream_version": "0.0.13",
    "prs": [
     {
-     "number": 18,
+     "number": 19,
      "title": "Rebuild for CFEP-25 `noarch: python` syntax",
      "author": "regro-cf-autotick-bot",
      "bot": true,
      "draft": false,
-     "created_at": "2025-01-12T17:29:02Z",
-     "url": "https://github.com/conda-forge/nyxtools-feedstock/pull/18"
+     "created_at": "2026-12-30T11:36:16Z",
+     "url": "https://github.com/conda-forge/nyxtools-feedstock/pull/19"
     },
     {
      "number": 17,
@@ -3360,13 +3349,13 @@
    "upstream_version": null,
    "prs": [
     {
-     "number": 12,
+     "number": 13,
      "title": "Rebuild for CFEP-25 `noarch: python` syntax",
      "author": "regro-cf-autotick-bot",
      "bot": true,
      "draft": false,
-     "created_at": "2024-12-29T06:44:45Z",
-     "url": "https://github.com/conda-forge/py4xs-feedstock/pull/12"
+     "created_at": "2026-12-30T09:12:36Z",
+     "url": "https://github.com/conda-forge/py4xs-feedstock/pull/13"
     }
    ],
    "open_prs": 1,
@@ -3572,13 +3561,13 @@
    "upstream_version": null,
    "prs": [
     {
-     "number": 5,
+     "number": 6,
      "title": "Rebuild for CFEP-25 `noarch: python` syntax",
      "author": "regro-cf-autotick-bot",
      "bot": true,
      "draft": false,
-     "created_at": "2024-12-26T23:35:15Z",
-     "url": "https://github.com/conda-forge/pygix-feedstock/pull/5"
+     "created_at": "2026-12-30T09:45:28Z",
+     "url": "https://github.com/conda-forge/pygix-feedstock/pull/6"
     }
    ],
    "open_prs": 1,
@@ -3665,7 +3654,7 @@
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
-   "open_issues": 1,
+   "open_issues": 0,
    "head": {
     "sha": "c2803261f9e80c84916f9f93d1cce18948967a32",
     "date": "2026-11-20T02:19:06Z",
@@ -3901,7 +3890,7 @@
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
-   "open_issues": 1,
+   "open_issues": 0,
    "head": {
     "sha": "af5dfd26cff49c5620143e0ede31b750f7fbbdc8",
     "date": "2026-12-29T04:55:43Z",
@@ -4092,9 +4081,19 @@
    "released_version": "0.1.9",
    "released_package": "pyzbar",
    "upstream_version": null,
-   "prs": [],
-   "open_prs": 0,
-   "open_issues": 1,
+   "prs": [
+    {
+     "number": 9,
+     "title": "chore: rerender",
+     "author": "conda-forge-admin",
+     "bot": true,
+     "draft": false,
+     "created_at": "2026-12-30T04:01:24Z",
+     "url": "https://github.com/conda-forge/pyzbar-feedstock/pull/9"
+    }
+   ],
+   "open_prs": 1,
+   "open_issues": 2,
    "head": {
     "sha": "3cbcb3461c80a2a3a6c5a090e4042b97a41702d7",
     "date": "2026-04-22T20:37:30Z",
@@ -4176,13 +4175,13 @@
    "upstream_version": null,
    "prs": [
     {
-     "number": 1,
+     "number": 2,
      "title": "Rebuild for CFEP-25 `noarch: python` syntax",
      "author": "regro-cf-autotick-bot",
      "bot": true,
      "draft": false,
-     "created_at": "2025-01-18T10:34:48Z",
-     "url": "https://github.com/conda-forge/qt_epics-feedstock/pull/1"
+     "created_at": "2026-12-30T12:16:41Z",
+     "url": "https://github.com/conda-forge/qt_epics-feedstock/pull/2"
     }
    ],
    "open_prs": 1,
@@ -4223,13 +4222,13 @@
    "upstream_version": null,
    "prs": [
     {
-     "number": 3,
+     "number": 4,
      "title": "Rebuild for CFEP-25 `noarch: python` syntax",
      "author": "regro-cf-autotick-bot",
      "bot": true,
      "draft": false,
-     "created_at": "2024-12-24T13:43:20Z",
-     "url": "https://github.com/conda-forge/recordwhat-feedstock/pull/3"
+     "created_at": "2026-12-30T07:58:11Z",
+     "url": "https://github.com/conda-forge/recordwhat-feedstock/pull/4"
     }
    ],
    "open_prs": 1,
@@ -4264,7 +4263,7 @@
     "mrakitin"
    ],
    "is_maintainer": true,
-   "released_version": "3.5.0",
+   "released_version": "3.6.0",
    "released_package": "redis-dict",
    "upstream_version": null,
    "prs": [],
@@ -4291,7 +4290,7 @@
     "behind": 0
    },
    "update_available": false,
-   "not_released": true,
+   "not_released": false,
    "discovered": false
   },
   {
@@ -4354,13 +4353,13 @@
    "upstream_version": null,
    "prs": [
     {
-     "number": 3,
+     "number": 4,
      "title": "Rebuild for CFEP-25 `noarch: python` syntax",
      "author": "regro-cf-autotick-bot",
      "bot": true,
      "draft": false,
-     "created_at": "2025-01-01T01:03:44Z",
-     "url": "https://github.com/conda-forge/rixs-feedstock/pull/3"
+     "created_at": "2026-12-30T09:11:18Z",
+     "url": "https://github.com/conda-forge/rixs-feedstock/pull/4"
     }
    ],
    "open_prs": 1,
@@ -4634,18 +4633,8 @@
    "released_version": "0.8.0",
    "released_package": "shed-streaming",
    "upstream_version": null,
-   "prs": [
-    {
-     "number": 29,
-     "title": "Rebuild for CFEP-25 `noarch: python` syntax",
-     "author": "regro-cf-autotick-bot",
-     "bot": true,
-     "draft": false,
-     "created_at": "2024-12-26T20:14:34Z",
-     "url": "https://github.com/conda-forge/shed-feedstock/pull/29"
-    }
-   ],
-   "open_prs": 1,
+   "prs": [],
+   "open_prs": 0,
    "open_issues": 0,
    "head": {
     "sha": "c15e3b3a87a584119951abc5020b3f6357128aae",
@@ -4681,18 +4670,8 @@
    "released_version": "0.8.0",
    "released_package": "shed-streaming",
    "upstream_version": null,
-   "prs": [
-    {
-     "number": 1,
-     "title": "Rebuild for CFEP-25 `noarch: python` syntax",
-     "author": "regro-cf-autotick-bot",
-     "bot": true,
-     "draft": false,
-     "created_at": "2025-01-10T13:40:22Z",
-     "url": "https://github.com/conda-forge/shed-streaming-feedstock/pull/1"
-    }
-   ],
-   "open_prs": 1,
+   "prs": [],
+   "open_prs": 0,
    "open_issues": 0,
    "head": {
     "sha": "b6d87767a07bd8404c14f2ed9a28edd55a9f9eaa",
@@ -4730,13 +4709,13 @@
    "upstream_version": null,
    "prs": [
     {
-     "number": 4,
+     "number": 5,
      "title": "Rebuild for CFEP-25 `noarch: python` syntax",
      "author": "regro-cf-autotick-bot",
      "bot": true,
      "draft": false,
-     "created_at": "2025-01-19T03:00:27Z",
-     "url": "https://github.com/conda-forge/signalslot-feedstock/pull/4"
+     "created_at": "2026-12-30T10:16:01Z",
+     "url": "https://github.com/conda-forge/signalslot-feedstock/pull/5"
     }
    ],
    "open_prs": 1,
@@ -4841,13 +4820,13 @@
    "upstream_version": null,
    "prs": [
     {
-     "number": 19,
+     "number": 20,
      "title": "Rebuild for CFEP-25 `noarch: python` syntax",
      "author": "regro-cf-autotick-bot",
      "bot": true,
      "draft": false,
-     "created_at": "2025-01-09T10:36:12Z",
-     "url": "https://github.com/conda-forge/sirepo-bluesky-feedstock/pull/19"
+     "created_at": "2026-12-30T10:14:49Z",
+     "url": "https://github.com/conda-forge/sirepo-bluesky-feedstock/pull/20"
     }
    ],
    "open_prs": 1,
@@ -4888,13 +4867,13 @@
    "upstream_version": null,
    "prs": [
     {
-     "number": 3,
+     "number": 4,
      "title": "Rebuild for CFEP-25 `noarch: python` syntax",
      "author": "regro-cf-autotick-bot",
      "bot": true,
      "draft": false,
-     "created_at": "2025-01-04T04:56:24Z",
-     "url": "https://github.com/conda-forge/sixtools-feedstock/pull/3"
+     "created_at": "2026-12-30T12:58:08Z",
+     "url": "https://github.com/conda-forge/sixtools-feedstock/pull/4"
     }
    ],
    "open_prs": 1,
@@ -4955,7 +4934,7 @@
    "errors": [],
    "archived": false,
    "branch": "main",
-   "pushed_at": "2026-11-19T15:50:11Z",
+   "pushed_at": "2026-12-30T04:04:02Z",
    "recipe_format": "meta.yaml",
    "recipe_version": "4.2.1",
    "package": "srwpy",
@@ -4972,27 +4951,27 @@
    "open_prs": 0,
    "open_issues": 0,
    "head": {
-    "sha": "7f0664b03761fbf85a142d2b34eed07835b9ac6d",
-    "date": "2026-11-19T15:50:10Z",
-    "message": "Merge pull request #27 from regro-cf-autotick-bot/rebuild-python315-0-1_hb4e9aa",
-    "url": "https://github.com/conda-forge/srwpy-feedstock/commit/7f0664b03761fbf85a142d2b34eed07835b9ac6d"
+    "sha": "733f03414ce622c8f28c856e4ffad541769f3007",
+    "date": "2026-12-30T04:04:02Z",
+    "message": "chore: rerender (#29)",
+    "url": "https://github.com/conda-forge/srwpy-feedstock/commit/733f03414ce622c8f28c856e4ffad541769f3007"
    },
    "ci": "success",
    "ci_systems": {
     "azure-pipelines": {
      "state": "success",
-     "url": "https://github.com/conda-forge/srwpy-feedstock/runs/135703123022"
+     "url": "https://github.com/conda-forge/srwpy-feedstock/runs/163025411130"
     },
     "github-actions": {
      "state": "success",
-     "url": "https://github.com/conda-forge/srwpy-feedstock/actions/runs/44559283203/job/135683806947"
+     "url": "https://github.com/conda-forge/srwpy-feedstock/actions/runs/52675928530/job/163018104996"
     }
    },
    "ci_commit": {
-    "sha": "7f0664b03761fbf85a142d2b34eed07835b9ac6d",
-    "date": "2026-11-19T15:50:10Z",
-    "message": "Merge pull request #27 from regro-cf-autotick-bot/rebuild-python315-0-1_hb4e9aa",
-    "url": "https://github.com/conda-forge/srwpy-feedstock/commit/7f0664b03761fbf85a142d2b34eed07835b9ac6d",
+    "sha": "733f03414ce622c8f28c856e4ffad541769f3007",
+    "date": "2026-12-30T04:04:02Z",
+    "message": "chore: rerender (#29)",
+    "url": "https://github.com/conda-forge/srwpy-feedstock/commit/733f03414ce622c8f28c856e4ffad541769f3007",
     "behind": 0
    },
    "update_available": false,
@@ -5022,13 +5001,13 @@
    "upstream_version": null,
    "prs": [
     {
-     "number": 4,
+     "number": 5,
      "title": "Rebuild for CFEP-25 `noarch: python` syntax",
      "author": "regro-cf-autotick-bot",
      "bot": true,
      "draft": false,
-     "created_at": "2024-12-28T12:45:10Z",
-     "url": "https://github.com/conda-forge/suitcase-csv-feedstock/pull/4"
+     "created_at": "2026-12-30T09:44:10Z",
+     "url": "https://github.com/conda-forge/suitcase-csv-feedstock/pull/5"
     }
    ],
    "open_prs": 1,
@@ -5069,13 +5048,13 @@
    "upstream_version": null,
    "prs": [
     {
-     "number": 4,
+     "number": 5,
      "title": "Rebuild for CFEP-25 `noarch: python` syntax",
      "author": "regro-cf-autotick-bot",
      "bot": true,
      "draft": false,
-     "created_at": "2025-01-11T13:23:59Z",
-     "url": "https://github.com/conda-forge/suitcase-json-metadata-feedstock/pull/4"
+     "created_at": "2026-12-30T10:59:52Z",
+     "url": "https://github.com/conda-forge/suitcase-json-metadata-feedstock/pull/5"
     }
    ],
    "open_prs": 1,
@@ -5116,13 +5095,13 @@
    "upstream_version": null,
    "prs": [
     {
-     "number": 4,
+     "number": 5,
      "title": "Rebuild for CFEP-25 `noarch: python` syntax",
      "author": "regro-cf-autotick-bot",
      "bot": true,
      "draft": false,
-     "created_at": "2024-12-25T22:04:45Z",
-     "url": "https://github.com/conda-forge/suitcase-jsonl-feedstock/pull/4"
+     "created_at": "2026-12-30T08:01:40Z",
+     "url": "https://github.com/conda-forge/suitcase-jsonl-feedstock/pull/5"
     }
    ],
    "open_prs": 1,
@@ -5198,13 +5177,13 @@
    "upstream_version": null,
    "prs": [
     {
-     "number": 3,
+     "number": 4,
      "title": "Rebuild for CFEP-25 `noarch: python` syntax",
      "author": "regro-cf-autotick-bot",
      "bot": true,
      "draft": false,
-     "created_at": "2024-12-26T10:34:31Z",
-     "url": "https://github.com/conda-forge/suitcase-msgpack-feedstock/pull/3"
+     "created_at": "2026-12-30T08:31:58Z",
+     "url": "https://github.com/conda-forge/suitcase-msgpack-feedstock/pull/4"
     }
    ],
    "open_prs": 1,
@@ -5245,13 +5224,13 @@
    "upstream_version": null,
    "prs": [
     {
-     "number": 5,
+     "number": 6,
      "title": "Rebuild for CFEP-25 `noarch: python` syntax",
      "author": "regro-cf-autotick-bot",
      "bot": true,
      "draft": false,
-     "created_at": "2025-01-14T02:31:37Z",
-     "url": "https://github.com/conda-forge/suitcase-specfile-feedstock/pull/5"
+     "created_at": "2026-12-30T11:39:12Z",
+     "url": "https://github.com/conda-forge/suitcase-specfile-feedstock/pull/6"
     }
    ],
    "open_prs": 1,
@@ -5292,13 +5271,13 @@
    "upstream_version": null,
    "prs": [
     {
-     "number": 4,
+     "number": 5,
      "title": "Rebuild for CFEP-25 `noarch: python` syntax",
      "author": "regro-cf-autotick-bot",
      "bot": true,
      "draft": false,
-     "created_at": "2025-01-04T10:51:43Z",
-     "url": "https://github.com/conda-forge/suitcase-tiff-feedstock/pull/4"
+     "created_at": "2026-12-30T09:49:01Z",
+     "url": "https://github.com/conda-forge/suitcase-tiff-feedstock/pull/5"
     }
    ],
    "open_prs": 1,
@@ -5483,13 +5462,13 @@
    "upstream_version": null,
    "prs": [
     {
-     "number": 3,
+     "number": 4,
      "title": "Rebuild for CFEP-25 `noarch: python` syntax",
      "author": "regro-cf-autotick-bot",
      "bot": true,
      "draft": false,
-     "created_at": "2024-12-28T00:01:21Z",
-     "url": "https://github.com/conda-forge/weakrefmethod-feedstock/pull/3"
+     "created_at": "2026-12-30T08:34:52Z",
+     "url": "https://github.com/conda-forge/weakrefmethod-feedstock/pull/4"
     }
    ],
    "open_prs": 1,
@@ -5533,7 +5512,7 @@
    "prs": [
     {
      "number": 30,
-     "title": "Fix CI builds",
+     "title": "Fix CI builds for v2026.3.0",
      "author": "mrakitin",
      "bot": false,
      "draft": true,
@@ -5578,7 +5557,7 @@
    "errors": [],
    "archived": false,
    "branch": "main",
-   "pushed_at": "2026-12-29T17:05:52Z",
+   "pushed_at": "2026-12-30T04:29:30Z",
    "recipe_format": "meta.yaml",
    "recipe_version": "2026.4.0",
    "package": "wxutils",
@@ -5591,44 +5570,44 @@
     "conda-forge/event-model"
    ],
    "is_maintainer": true,
-   "released_version": "2026.2.1",
+   "released_version": "2026.4.0",
    "released_package": "wxutils",
    "upstream_version": null,
    "prs": [
     {
-     "number": 18,
-     "title": "Fix python pin for host requirements",
+     "number": 19,
+     "title": "Add missing dependency and bump build number",
      "author": "mrakitin",
      "bot": false,
      "draft": false,
-     "created_at": "2026-12-30T02:18:52Z",
-     "url": "https://github.com/conda-forge/wxutils-feedstock/pull/18"
+     "created_at": "2026-12-30T06:25:32Z",
+     "url": "https://github.com/conda-forge/wxutils-feedstock/pull/19"
     }
    ],
    "open_prs": 1,
    "open_issues": 0,
    "head": {
-    "sha": "c514048ad18835ff29cce59cb267916160318794",
-    "date": "2026-12-29T17:05:52Z",
-    "message": "Merge pull request #17 from regro-cf-autotick-bot/2026.4.0_h00ffa8",
-    "url": "https://github.com/conda-forge/wxutils-feedstock/commit/c514048ad18835ff29cce59cb267916160318794"
+    "sha": "c98622e082f2fdb1593a8bd98a4e7e642cba77fa",
+    "date": "2026-12-30T04:29:29Z",
+    "message": "Merge pull request #18 from mrakitin/fix-build",
+    "url": "https://github.com/conda-forge/wxutils-feedstock/commit/c98622e082f2fdb1593a8bd98a4e7e642cba77fa"
    },
-   "ci": "failure",
+   "ci": "success",
    "ci_systems": {
     "github-actions": {
-     "state": "failure",
-     "url": "https://github.com/conda-forge/wxutils-feedstock/actions/runs/52570841868/job/162662201806"
+     "state": "success",
+     "url": "https://github.com/conda-forge/wxutils-feedstock/actions/runs/52679298355/job/163029248094"
     }
    },
    "ci_commit": {
-    "sha": "c514048ad18835ff29cce59cb267916160318794",
-    "date": "2026-12-29T17:05:52Z",
-    "message": "Merge pull request #17 from regro-cf-autotick-bot/2026.4.0_h00ffa8",
-    "url": "https://github.com/conda-forge/wxutils-feedstock/commit/c514048ad18835ff29cce59cb267916160318794",
+    "sha": "c98622e082f2fdb1593a8bd98a4e7e642cba77fa",
+    "date": "2026-12-30T04:29:29Z",
+    "message": "Merge pull request #18 from mrakitin/fix-build",
+    "url": "https://github.com/conda-forge/wxutils-feedstock/commit/c98622e082f2fdb1593a8bd98a4e7e642cba77fa",
     "behind": 0
    },
    "update_available": false,
-   "not_released": true,
+   "not_released": false,
    "discovered": false
   },
   {
@@ -5654,13 +5633,13 @@
    "upstream_version": null,
    "prs": [
     {
-     "number": 4,
+     "number": 5,
      "title": "Rebuild for CFEP-25 `noarch: python` syntax",
      "author": "regro-cf-autotick-bot",
      "bot": true,
      "draft": false,
-     "created_at": "2024-12-01T05:03:45Z",
-     "url": "https://github.com/conda-forge/xas-feedstock/pull/4"
+     "created_at": "2026-12-30T09:46:38Z",
+     "url": "https://github.com/conda-forge/xas-feedstock/pull/5"
     }
    ],
    "open_prs": 1,
@@ -5794,13 +5773,13 @@
    "upstream_version": null,
    "prs": [
     {
-     "number": 3,
+     "number": 4,
      "title": "Rebuild for CFEP-25 `noarch: python` syntax",
      "author": "regro-cf-autotick-bot",
      "bot": true,
      "draft": false,
-     "created_at": "2024-11-30T19:21:41Z",
-     "url": "https://github.com/conda-forge/xmidas-feedstock/pull/3"
+     "created_at": "2026-12-30T12:20:11Z",
+     "url": "https://github.com/conda-forge/xmidas-feedstock/pull/4"
     }
    ],
    "open_prs": 1,
@@ -5841,13 +5820,13 @@
    "upstream_version": null,
    "prs": [
     {
-     "number": 36,
+     "number": 37,
      "title": "Rebuild for CFEP-25 `noarch: python` syntax",
      "author": "regro-cf-autotick-bot",
      "bot": true,
      "draft": false,
-     "created_at": "2024-11-30T15:30:26Z",
-     "url": "https://github.com/conda-forge/xpdacq-feedstock/pull/36"
+     "created_at": "2026-12-30T11:34:45Z",
+     "url": "https://github.com/conda-forge/xpdacq-feedstock/pull/37"
     }
    ],
    "open_prs": 1,
@@ -5888,13 +5867,13 @@
    "upstream_version": null,
    "prs": [
     {
-     "number": 20,
+     "number": 21,
      "title": "Rebuild for CFEP-25 `noarch: python` syntax",
      "author": "regro-cf-autotick-bot",
      "bot": true,
      "draft": false,
-     "created_at": "2024-11-30T15:26:05Z",
-     "url": "https://github.com/conda-forge/xpdconf-feedstock/pull/20"
+     "created_at": "2026-12-30T07:59:23Z",
+     "url": "https://github.com/conda-forge/xpdconf-feedstock/pull/21"
     }
    ],
    "open_prs": 1,
@@ -5935,13 +5914,13 @@
    "upstream_version": null,
    "prs": [
     {
-     "number": 23,
+     "number": 24,
      "title": "Rebuild for CFEP-25 `noarch: python` syntax",
      "author": "regro-cf-autotick-bot",
      "bot": true,
      "draft": false,
-     "created_at": "2024-11-30T15:23:38Z",
-     "url": "https://github.com/conda-forge/xpdsim-feedstock/pull/23"
+     "created_at": "2026-12-30T08:33:29Z",
+     "url": "https://github.com/conda-forge/xpdsim-feedstock/pull/24"
     }
    ],
    "open_prs": 1,
@@ -6144,13 +6123,13 @@
    "upstream_version": null,
    "prs": [
     {
-     "number": 1,
+     "number": 2,
      "title": "Rebuild for CFEP-25 `noarch: python` syntax",
      "author": "regro-cf-autotick-bot",
      "bot": true,
      "draft": false,
-     "created_at": "2024-11-30T11:29:55Z",
-     "url": "https://github.com/conda-forge/xrf-tomo-feedstock/pull/1"
+     "created_at": "2026-12-30T11:02:41Z",
+     "url": "https://github.com/conda-forge/xrf-tomo-feedstock/pull/2"
     }
    ],
    "open_prs": 1,
@@ -6191,7 +6170,7 @@
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
-   "open_issues": 4,
+   "open_issues": 0,
    "head": {
     "sha": "6491a91bf564248ac825b8cb132d04632a1cf300",
     "date": "2026-12-14T02:37:42Z",
