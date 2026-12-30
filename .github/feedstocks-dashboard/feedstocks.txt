@@ -43,6 +43,7 @@ historydict-feedstock
 hkl-feedstock
 hklpy-feedstock
 hunter-feedstock
+hxnfly-feedstock
 hxntools-feedstock
 isstools-feedstock
 kazoo-feedstock
