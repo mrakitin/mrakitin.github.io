@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T14:35:41+00:00",
+ "generated_at": "2026-12-30T23:57:03+00:00",
  "maintainer": "mrakitin",
  "sources": {
   "recipe_version": "recipe/meta.yaml or recipe/recipe.yaml on the default branch",
@@ -1553,7 +1553,7 @@
    "errors": [],
    "archived": false,
    "branch": "main",
-   "pushed_at": "2026-12-19T02:52:00Z",
+   "pushed_at": "2026-12-30T19:17:08Z",
    "recipe_format": "v1 (recipe.yaml)",
    "recipe_version": "7.0.11.0",
    "package": "epics-base",
@@ -1574,41 +1574,31 @@
    "released_version": "7.0.11.0",
    "released_package": "epics-base",
    "upstream_version": null,
-   "prs": [
-    {
-     "number": 69,
-     "title": "chore: rerender",
-     "author": "conda-forge-admin",
-     "bot": true,
-     "draft": false,
-     "created_at": "2026-12-30T06:39:18Z",
-     "url": "https://github.com/conda-forge/epics-base-feedstock/pull/69"
-    }
-   ],
-   "open_prs": 1,
-   "open_issues": 5,
+   "prs": [],
+   "open_prs": 0,
+   "open_issues": 4,
    "head": {
-    "sha": "d6b783a192884fb6f45155ce46ea0f4867366477",
-    "date": "2026-12-19T02:52:00Z",
-    "message": "Merge pull request #67 from regro-cf-autotick-bot/7.0.11_he01de2",
-    "url": "https://github.com/conda-forge/epics-base-feedstock/commit/d6b783a192884fb6f45155ce46ea0f4867366477"
+    "sha": "f47f51b656fdfdc534451112807afab32fb7e6bc",
+    "date": "2026-12-30T19:17:08Z",
+    "message": "chore: rerender (#69)",
+    "url": "https://github.com/conda-forge/epics-base-feedstock/commit/f47f51b656fdfdc534451112807afab32fb7e6bc"
    },
-   "ci": "failure",
+   "ci": "success",
    "ci_systems": {
     "azure-pipelines": {
-     "state": "failure",
-     "url": "https://github.com/conda-forge/epics-base-feedstock/runs/163096859394"
+     "state": "success",
+     "url": "https://github.com/conda-forge/epics-base-feedstock/runs/163526907521"
     },
     "github-actions": {
      "state": "success",
-     "url": "https://github.com/conda-forge/epics-base-feedstock/actions/runs/50434172210/job/163084582128"
+     "url": "https://github.com/conda-forge/epics-base-feedstock/actions/runs/52821655709/job/163508664499"
     }
    },
    "ci_commit": {
-    "sha": "d6b783a192884fb6f45155ce46ea0f4867366477",
-    "date": "2026-12-19T02:52:00Z",
-    "message": "Merge pull request #67 from regro-cf-autotick-bot/7.0.11_he01de2",
-    "url": "https://github.com/conda-forge/epics-base-feedstock/commit/d6b783a192884fb6f45155ce46ea0f4867366477",
+    "sha": "f47f51b656fdfdc534451112807afab32fb7e6bc",
+    "date": "2026-12-30T19:17:08Z",
+    "message": "chore: rerender (#69)",
+    "url": "https://github.com/conda-forge/epics-base-feedstock/commit/f47f51b656fdfdc534451112807afab32fb7e6bc",
     "behind": 0
    },
    "update_available": false,
@@ -4066,8 +4056,8 @@
    "errors": [],
    "archived": false,
    "branch": "main",
-   "pushed_at": "2026-04-22T20:37:31Z",
-   "recipe_format": "meta.yaml",
+   "pushed_at": "2026-12-30T18:36:04Z",
+   "recipe_format": "v1 (recipe.yaml)",
    "recipe_version": "0.1.9",
    "package": "pyzbar",
    "outputs": [],
@@ -4095,14 +4085,25 @@
    "open_prs": 1,
    "open_issues": 2,
    "head": {
-    "sha": "3cbcb3461c80a2a3a6c5a090e4042b97a41702d7",
-    "date": "2026-04-22T20:37:30Z",
-    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** admin migration Username2IDMapping",
-    "url": "https://github.com/conda-forge/pyzbar-feedstock/commit/3cbcb3461c80a2a3a6c5a090e4042b97a41702d7"
+    "sha": "3408029e56fc93835e5c8ab9c70fb964a8ff9282",
+    "date": "2026-12-30T18:36:04Z",
+    "message": "Merge pull request #10 from carlodri/windows-zbar-dll",
+    "url": "https://github.com/conda-forge/pyzbar-feedstock/commit/3408029e56fc93835e5c8ab9c70fb964a8ff9282"
    },
-   "ci": "none",
-   "ci_systems": {},
-   "ci_commit": null,
+   "ci": "success",
+   "ci_systems": {
+    "github-actions": {
+     "state": "success",
+     "url": "https://github.com/conda-forge/pyzbar-feedstock/actions/runs/52814547471/job/163484507289"
+    }
+   },
+   "ci_commit": {
+    "sha": "3408029e56fc93835e5c8ab9c70fb964a8ff9282",
+    "date": "2026-12-30T18:36:04Z",
+    "message": "Merge pull request #10 from carlodri/windows-zbar-dll",
+    "url": "https://github.com/conda-forge/pyzbar-feedstock/commit/3408029e56fc93835e5c8ab9c70fb964a8ff9282",
+    "behind": 0
+   },
    "update_available": false,
    "not_released": false,
    "discovered": false
@@ -5493,9 +5494,9 @@
    "errors": [],
    "archived": false,
    "branch": "main",
-   "pushed_at": "2026-08-12T19:38:57Z",
+   "pushed_at": "2026-12-30T16:28:48Z",
    "recipe_format": "meta.yaml",
-   "recipe_version": "2026.2,1",
+   "recipe_version": "2026.3.0",
    "package": "wxmplot",
    "outputs": [],
    "maintainers": [
@@ -5506,48 +5507,34 @@
     "conda-forge/event-model"
    ],
    "is_maintainer": true,
-   "released_version": "2026.1.0",
+   "released_version": "2026.3.0",
    "released_package": "wxmplot",
    "upstream_version": null,
-   "prs": [
-    {
-     "number": 30,
-     "title": "Fix CI builds for v2026.3.0",
-     "author": "mrakitin",
-     "bot": false,
-     "draft": true,
-     "created_at": "2026-12-30T03:01:13Z",
-     "url": "https://github.com/conda-forge/wxmplot-feedstock/pull/30"
-    }
-   ],
-   "open_prs": 1,
+   "prs": [],
+   "open_prs": 0,
    "open_issues": 0,
    "head": {
-    "sha": "86d30efbf04ad12b3b8a314b964a485ad9231f20",
-    "date": "2026-08-12T19:38:57Z",
-    "message": "Merge pull request #29 from newville/patch-1",
-    "url": "https://github.com/conda-forge/wxmplot-feedstock/commit/86d30efbf04ad12b3b8a314b964a485ad9231f20"
+    "sha": "2715214658c5356688355851883ef925418f8c64",
+    "date": "2026-12-30T16:28:48Z",
+    "message": "Merge pull request #30 from mrakitin/fix-ci",
+    "url": "https://github.com/conda-forge/wxmplot-feedstock/commit/2715214658c5356688355851883ef925418f8c64"
    },
-   "ci": "failure",
+   "ci": "success",
    "ci_systems": {
-    "azure-pipelines": {
-     "state": "failure",
-     "url": "https://github.com/conda-forge/wxmplot-feedstock/runs/94240923993"
-    },
     "github-actions": {
      "state": "success",
-     "url": "https://github.com/conda-forge/wxmplot-feedstock/actions/runs/31633687897/job/94238571316"
+     "url": "https://github.com/conda-forge/wxmplot-feedstock/actions/runs/52791900505/job/163407039980"
     }
    },
    "ci_commit": {
-    "sha": "86d30efbf04ad12b3b8a314b964a485ad9231f20",
-    "date": "2026-08-12T19:38:57Z",
-    "message": "Merge pull request #29 from newville/patch-1",
-    "url": "https://github.com/conda-forge/wxmplot-feedstock/commit/86d30efbf04ad12b3b8a314b964a485ad9231f20",
+    "sha": "2715214658c5356688355851883ef925418f8c64",
+    "date": "2026-12-30T16:28:48Z",
+    "message": "Merge pull request #30 from mrakitin/fix-ci",
+    "url": "https://github.com/conda-forge/wxmplot-feedstock/commit/2715214658c5356688355851883ef925418f8c64",
     "behind": 0
    },
    "update_available": false,
-   "not_released": true,
+   "not_released": false,
    "discovered": false
   },
   {
@@ -5557,7 +5544,7 @@
    "errors": [],
    "archived": false,
    "branch": "main",
-   "pushed_at": "2026-12-30T04:29:30Z",
+   "pushed_at": "2026-12-30T15:24:03Z",
    "recipe_format": "meta.yaml",
    "recipe_version": "2026.4.0",
    "package": "wxutils",
@@ -5573,37 +5560,27 @@
    "released_version": "2026.4.0",
    "released_package": "wxutils",
    "upstream_version": null,
-   "prs": [
-    {
-     "number": 19,
-     "title": "Add missing dependency and bump build number",
-     "author": "mrakitin",
-     "bot": false,
-     "draft": false,
-     "created_at": "2026-12-30T06:25:32Z",
-     "url": "https://github.com/conda-forge/wxutils-feedstock/pull/19"
-    }
-   ],
-   "open_prs": 1,
+   "prs": [],
+   "open_prs": 0,
    "open_issues": 0,
    "head": {
-    "sha": "c98622e082f2fdb1593a8bd98a4e7e642cba77fa",
-    "date": "2026-12-30T04:29:29Z",
-    "message": "Merge pull request #18 from mrakitin/fix-build",
-    "url": "https://github.com/conda-forge/wxutils-feedstock/commit/c98622e082f2fdb1593a8bd98a4e7e642cba77fa"
+    "sha": "e4bb413f3834fc10ce716b2f23776c64a1ff677b",
+    "date": "2026-12-30T15:24:03Z",
+    "message": "Merge pull request #19 from mrakitin/add-jeepney",
+    "url": "https://github.com/conda-forge/wxutils-feedstock/commit/e4bb413f3834fc10ce716b2f23776c64a1ff677b"
    },
    "ci": "success",
    "ci_systems": {
     "github-actions": {
      "state": "success",
-     "url": "https://github.com/conda-forge/wxutils-feedstock/actions/runs/52679298355/job/163029248094"
+     "url": "https://github.com/conda-forge/wxutils-feedstock/actions/runs/52780125447/job/163366599243"
     }
    },
    "ci_commit": {
-    "sha": "c98622e082f2fdb1593a8bd98a4e7e642cba77fa",
-    "date": "2026-12-30T04:29:29Z",
-    "message": "Merge pull request #18 from mrakitin/fix-build",
-    "url": "https://github.com/conda-forge/wxutils-feedstock/commit/c98622e082f2fdb1593a8bd98a4e7e642cba77fa",
+    "sha": "e4bb413f3834fc10ce716b2f23776c64a1ff677b",
+    "date": "2026-12-30T15:24:03Z",
+    "message": "Merge pull request #19 from mrakitin/add-jeepney",
+    "url": "https://github.com/conda-forge/wxutils-feedstock/commit/e4bb413f3834fc10ce716b2f23776c64a1ff677b",
     "behind": 0
    },
    "update_available": false,
