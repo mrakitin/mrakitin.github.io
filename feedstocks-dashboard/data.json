@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T23:49:20+00:00",
+ "generated_at": "2027-01-01T15:15:22+00:00",
  "maintainer": "mrakitin",
  "sources": {
   "recipe_version": "recipe/meta.yaml or recipe/recipe.yaml on the default branch",
@@ -159,9 +159,9 @@
    "errors": [],
    "archived": false,
    "branch": "main",
-   "pushed_at": "2026-12-14T03:12:22Z",
+   "pushed_at": "2027-01-01T13:19:28Z",
    "recipe_format": "meta.yaml",
-   "recipe_version": "3.1.0",
+   "recipe_version": "3.2.0",
    "package": "arabic_reshaper",
    "outputs": [],
    "maintainers": [
@@ -171,31 +171,31 @@
     "mrakitin"
    ],
    "is_maintainer": true,
-   "released_version": "3.1.0",
+   "released_version": "3.2.0",
    "released_package": "arabic_reshaper",
    "upstream_version": null,
    "prs": [],
    "open_prs": 0,
    "open_issues": 0,
    "head": {
-    "sha": "ee50ba973a72c47940188a3b3a55ae992583fc50",
-    "date": "2026-12-14T03:12:22Z",
-    "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** add/remove IDs for maintainers ['mpcabd']",
-    "url": "https://github.com/conda-forge/arabic_reshaper-feedstock/commit/ee50ba973a72c47940188a3b3a55ae992583fc50"
+    "sha": "119ba6898ff993e11cf951bc9b2563a37b3b56e4",
+    "date": "2027-01-01T13:19:27Z",
+    "message": "[bot-automerge] arabic_reshaper v3.2.0 (#21)",
+    "url": "https://github.com/conda-forge/arabic_reshaper-feedstock/commit/119ba6898ff993e11cf951bc9b2563a37b3b56e4"
    },
    "ci": "success",
    "ci_systems": {
     "github-actions": {
      "state": "success",
-     "url": "https://github.com/conda-forge/arabic_reshaper-feedstock/actions/runs/49203676083/job/151366824656"
+     "url": "https://github.com/conda-forge/arabic_reshaper-feedstock/actions/runs/53144115674/job/164568303511"
     }
    },
    "ci_commit": {
-    "sha": "922e251e11f18172b0a9ac7e1fa7ca337f5b0091",
-    "date": "2026-12-14T03:12:13Z",
-    "message": "Merge pull request #19 from mpcabd/mpcabdadd-myself-to-maintainers",
-    "url": "https://github.com/conda-forge/arabic_reshaper-feedstock/commit/922e251e11f18172b0a9ac7e1fa7ca337f5b0091",
-    "behind": 1
+    "sha": "119ba6898ff993e11cf951bc9b2563a37b3b56e4",
+    "date": "2027-01-01T13:19:27Z",
+    "message": "[bot-automerge] arabic_reshaper v3.2.0 (#21)",
+    "url": "https://github.com/conda-forge/arabic_reshaper-feedstock/commit/119ba6898ff993e11cf951bc9b2563a37b3b56e4",
+    "behind": 0
    },
    "update_available": false,
    "not_released": false,
@@ -2848,6 +2848,15 @@
    "upstream_version": "10.2.0",
    "prs": [
     {
+     "number": 16,
+     "title": "Rebuild for CFEP-25 `noarch: python` syntax",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2027-01-01T04:15:47Z",
+     "url": "https://github.com/conda-forge/opentrons-suite-feedstock/pull/16"
+    },
+    {
      "number": 15,
      "title": "[bot-automerge] opentrons-suite v10.2.0",
      "author": "regro-cf-autotick-bot",
@@ -2902,7 +2911,7 @@
      "url": "https://github.com/conda-forge/opentrons-suite-feedstock/pull/7"
     }
    ],
-   "open_prs": 6,
+   "open_prs": 7,
    "open_issues": 0,
    "head": {
     "sha": "c318b10f833286a8a8c8fe58d828832252482ea6",
@@ -4600,8 +4609,18 @@
    "released_version": "0.8.0",
    "released_package": "shed-streaming",
    "upstream_version": null,
-   "prs": [],
-   "open_prs": 0,
+   "prs": [
+    {
+     "number": 30,
+     "title": "Rebuild for CFEP-25 `noarch: python` syntax",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2027-01-01T04:41:16Z",
+     "url": "https://github.com/conda-forge/shed-feedstock/pull/30"
+    }
+   ],
+   "open_prs": 1,
    "open_issues": 0,
    "head": {
     "sha": "c15e3b3a87a584119951abc5020b3f6357128aae",
@@ -4637,8 +4656,18 @@
    "released_version": "0.8.0",
    "released_package": "shed-streaming",
    "upstream_version": null,
-   "prs": [],
-   "open_prs": 0,
+   "prs": [
+    {
+     "number": 2,
+     "title": "Rebuild for CFEP-25 `noarch: python` syntax",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2027-01-01T07:09:50Z",
+     "url": "https://github.com/conda-forge/shed-streaming-feedstock/pull/2"
+    }
+   ],
+   "open_prs": 1,
    "open_issues": 0,
    "head": {
     "sha": "b6d87767a07bd8404c14f2ed9a28edd55a9f9eaa",
