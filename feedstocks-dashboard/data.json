@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T15:15:22+00:00",
+ "generated_at": "2027-01-01T23:59:23+00:00",
  "maintainer": "mrakitin",
  "sources": {
   "recipe_version": "recipe/meta.yaml or recipe/recipe.yaml on the default branch",
@@ -3439,20 +3439,9 @@
     "message": "[ci skip] [skip ci] [cf admin skip] ***NO_CI*** add/remove IDs for maintainers ['jgoodrichbnl']",
     "url": "https://github.com/conda-forge/pychx-feedstock/commit/f5f479614b1fc9ffc067dc7fd34a026dbe944880"
    },
-   "ci": "success",
-   "ci_systems": {
-    "github-actions": {
-     "state": "success",
-     "url": "https://github.com/conda-forge/pychx-feedstock/actions/runs/25880125502/job/76057583415"
-    }
-   },
-   "ci_commit": {
-    "sha": "9a680350c4a80f39d687952eb565a0159195c6a0",
-    "date": "2026-05-14T19:12:36Z",
-    "message": "[bot-automerge] pychx v4.4.2 (#14)",
-    "url": "https://github.com/conda-forge/pychx-feedstock/commit/9a680350c4a80f39d687952eb565a0159195c6a0",
-    "behind": 3
-   },
+   "ci": "none",
+   "ci_systems": {},
+   "ci_commit": null,
    "update_available": false,
    "not_released": false,
    "discovered": false
@@ -5342,9 +5331,19 @@
    "is_maintainer": true,
    "released_version": "2026.12.12",
    "released_package": "tifffile",
-   "upstream_version": null,
-   "prs": [],
-   "open_prs": 0,
+   "upstream_version": "2027.1.1",
+   "prs": [
+    {
+     "number": 186,
+     "title": "tifffile v2027.1.1",
+     "author": "regro-cf-autotick-bot",
+     "bot": true,
+     "draft": false,
+     "created_at": "2027-01-01T20:40:21Z",
+     "url": "https://github.com/conda-forge/tifffile-feedstock/pull/186"
+    }
+   ],
+   "open_prs": 1,
    "open_issues": 0,
    "head": {
     "sha": "a699e373707c3b6d6516f94cee0321d6d304b797",
@@ -5366,7 +5365,7 @@
     "url": "https://github.com/conda-forge/tifffile-feedstock/commit/382c6d5e501bf1b9e3ca8adf60bebd23fa32e217",
     "behind": 1
    },
-   "update_available": false,
+   "update_available": true,
    "not_released": false,
    "discovered": false
   },
